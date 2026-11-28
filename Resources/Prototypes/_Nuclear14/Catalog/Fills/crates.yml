@@ -543,11 +543,11 @@
   parent: F14CrateRed
   id: F14CrateRedFilledMk1
   name: Bulk Mk1 combat armor crate
-  description: Crate containing 3 sets of Blue Line branded Mk1 combat armor.
+  description: Crate containing 3 sets of Mk1 combat armor.
   components:
   - type: StorageFill
     contents:
-      - id: F14ClothingOuterCombatArmorCargo
+      - id: F14ClothingOuterCombatArmor
         amount: 3
       - id: F14ClothingHeadHatCombatHelmetCargo
         amount: 3
@@ -558,11 +558,11 @@
   parent: F14CrateRed
   id: F14CrateRedFilledMk2
   name: Bulk Mk2 combat armor crate
-  description: Crate containing 3 sets of Blue Line branded Mk2 combat armor.
+  description: Crate containing 3 sets of Mk2 combat armor.
   components:
   - type: StorageFill
     contents:
-      - id: F14ClothingOuterCombatArmorMK2Cargo
+      - id: F14ClothingOuterCombatArmorMK2
         amount: 3
       - id: F14ClothingHeadHatCombatHelmetMK2Cargo
         amount: 3

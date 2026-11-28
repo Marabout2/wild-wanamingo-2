@@ -1,22 +1,20 @@
 # Ported from Corvax content carried by Nuclear 14 / Misfits (https://github.com/Misfit-Sanctuary/nuclear-14):
 # Resources/Prototypes/Corvax/Entities/Objects/Weapons/Melee/longblades.yml
 
+# WW Change - stats-only base: the old Corvax gladius sprite was removed, F14Gladius and F14MacheteGladius carry MS13 art.
 - type: entity
+  abstract: true
   parent: F14MacheteBase
   id: F14GladiusBase
   name: gladius
   description: The old sword of the Roman Empire. It is now in use by the Legion...
   components:
   - type: Clothing
-    sprite: Misfits/Legacy/Corvax/Objects/Weapons/Melee/gladius.rsi
     quickEquip: false
     slots:
     - Belt
     - Back
     - suitStorage
-  - type: Sprite
-    sprite: Misfits/Legacy/Corvax/Objects/Weapons/Melee/gladius.rsi
-    state: icon
   - type: DamageOtherOnHit
     damage:
       types:
@@ -28,8 +26,6 @@
         Slash: 48
     soundHit:
         path: /Audio/Weapons/bladeslice.ogg
-  - type: Item
-    sprite: Misfits/Legacy/Corvax/Objects/Weapons/Melee/gladius.rsi
 
 - type: entity
   parent: BaseItem

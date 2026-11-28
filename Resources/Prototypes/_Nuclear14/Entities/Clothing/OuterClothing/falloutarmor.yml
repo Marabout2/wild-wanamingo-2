@@ -191,21 +191,6 @@
     damageCoefficient: 0.8
 
 - type: entity
-  parent: F14ClothingOuterCombatArmor
-  id: F14ClothingOuterCombatArmorCargo
-  name: combat armor
-  description: A suit of combat armor that's used in combat. This one bears a hastily added trade mark of the Blue Line Caravan corp.
-  components:
-  - type: Armor
-    modifiers:
-      coefficients:
-        Blunt: 0.75
-        Slash: 0.75
-        Piercing: 0.7
-        Heat: 0.7
-    priceMultiplier: 0
-
-- type: entity
   parent: F14FalloutArmorBase
   id: F14ClothingOuterCombatArmorMK2
   name: combat armor mk2
@@ -225,21 +210,6 @@
     priceMultiplier: 0.5
   - type: ExplosionResistance
     damageCoefficient: 0.75
-
-- type: entity
-  parent: F14ClothingOuterCombatArmorMK2
-  id: F14ClothingOuterCombatArmorMK2Cargo
-  name: combat armor mk2
-  description: A suit of combat armor that's used in combat. It looks stronger than basic combat armor. This one bears a hastily added trade mark of the Blue Line Caravan corp.
-  components:
-  - type: Armor
-    modifiers:
-      coefficients:
-        Blunt: 0.7
-        Slash: 0.7
-        Piercing: 0.65
-        Heat: 0.65
-    priceMultiplier: 0
 
 - type: entity
   parent: F14FalloutArmorBase
@@ -1424,41 +1394,6 @@
   - type: ExplosionResistance
     damageCoefficient: 0.8
 
-- type: entity
-  parent: F14FalloutArmorBase
-  id: F14ClothingOuterWBoSPaladinArmor
-  name: Paladin Armor
-  description: A suit of sturdy armor used by the Washington Brotherhood's Paladins. Seems to cover almost every inch of one's torso.
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/OuterClothing/Armor/BoS_Wash/PaladinArmor.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/OuterClothing/Armor/BoS_Wash/PaladinArmor.rsi
-  - type: Armor
-    modifiers:
-      coefficients:
-        Blunt: 0.65
-        Slash: 0.65
-        Piercing: 0.60 # mk2 parity
-        Heat: 0.60
-        Caustic: 0.85
-    priceMultiplier: 0.5
-  - type: FireProtection
-    reduction: 0.2
-  - type: ExplosionResistance
-    damageCoefficient: 0.8
-  - type: Storage
-    grid:
-    - 0,0,2,1
-  - type: ContainerContainer
-    containers:
-      storagebase: !type:Container
-        ents: []
-  - type: UserInterface
-    interfaces:
-      enum.StorageUiKey.Key:
-        type: StorageBoundUserInterface
-
 #MARK: midwest BoS
 
 - type: entity
@@ -1600,40 +1535,6 @@
     reduction: 0.2
   - type: ExplosionResistance
     damageCoefficient: 0.8
-
-- type: entity
-  parent: F14FalloutArmorBase
-  id: F14ClothingOuterMBoSPaladinArmor
-  name: Paladin Armor
-  description: A suit of sturdy armor used by the Brotherhood's Paladins. Seems to have been forged by artificers for WAR!
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/OuterClothing/Armor/BoS_Midw/PaladinArmor.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/OuterClothing/Armor/BoS_Midw/PaladinArmor.rsi
-  - type: Armor
-    modifiers:
-      coefficients:
-        Blunt: 0.7
-        Slash: 0.7
-        Piercing: 0.65
-        Heat: 0.65
-    priceMultiplier: 0.5
-  - type: FireProtection
-    reduction: 0.2
-  - type: ExplosionResistance
-    damageCoefficient: 0.8
-  - type: Storage
-    grid:
-    - 0,0,2,1
-  - type: ContainerContainer
-    containers:
-      storagebase: !type:Container
-        ents: []
-  - type: UserInterface
-    interfaces:
-      enum.StorageUiKey.Key:
-        type: StorageBoundUserInterface
 
 #MARK: craftable armors
 

@@ -32,35 +32,7 @@
 
 # --- Gloves ---
 
-- type: entity
-  parent: ClothingHandsBase
-  id: F14ClothingSuperMutantGloves
-  name: Large Leather Wraps
-  description: Meant to keep you safe, so you can keep others safe. Wrap your hands tight, and wrap your hands around the throats of those who threaten your family even tighter yet.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/SuperMutant/gloves.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/SuperMutant/gloves.rsi
-  - type: Tag
-    tags:
-    - F14SuperMutantWearable
-
 # --- Shoes ---
-
-- type: entity
-  parent: ClothingShoesBase
-  id: F14ClothingSuperMutantShoes
-  name: Large Rawhide Boots
-  description: Made from thick hide long ago, these are hand-me-downs from a mutant who likely met an unfortunate end. Will they outlive you as well?
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/SuperMutant/shoes.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/SuperMutant/shoes.rsi
-  - type: Tag
-    tags:
-    - F14SuperMutantWearable
 
 # --- Head ---
 
@@ -79,20 +51,6 @@
     - F14SuperMutantWearable
 
 # --- Mask ---
-
-- type: entity
-  parent: ClothingMaskBase
-  id: F14ClothingSuperMutantMask
-  name: Large Leather Mask
-  description: Meant to hide your identity and intimidate non-mutants, it sadly doesn't help keep you very anonymous when there are so few super mutants around.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/SuperMutant/mask.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/SuperMutant/mask.rsi
-  - type: Tag
-    tags:
-    - F14SuperMutantWearable
 
 # --- Neck ---
 
@@ -270,20 +228,6 @@
     sprite: Misfits/Clothing/SuperMutant/customized_duster.rsi
   - type: Clothing
     sprite: Misfits/Clothing/SuperMutant/customized_duster.rsi
-  - type: Tag
-    tags:
-    - F14SuperMutantWearable
-
-- type: entity
-  parent: ClothingShoesBase
-  id: F14ClothingSuperMutantLeatherBoots
-  name: Great Leather Boots
-  description: These boots were made for walking, and they'll walk right over anyone who stands in your way.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/SuperMutant/leatherboots.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/SuperMutant/leatherboots.rsi
   - type: Tag
     tags:
     - F14SuperMutantWearable

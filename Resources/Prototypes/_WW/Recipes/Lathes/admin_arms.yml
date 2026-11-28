@@ -1641,13 +1641,6 @@
   completetime: 0.5
 
 - type: latheRecipe
-  id: F14AdminGladiusBase
-  result: F14GladiusBase
-  categories:
-  - F14WeaponMelee
-  completetime: 0.5
-
-- type: latheRecipe
   id: F14AdminGolfClub
   result: F14GolfClub
   categories:
@@ -3998,7 +3991,6 @@
   - F14AdminDryAxe
   - F14AdminFireAxe
   - F14AdminGladius
-  - F14AdminGladiusBase
   - F14AdminGolfClub
   - F14AdminHatchet
   - F14AdminHatchetBroad

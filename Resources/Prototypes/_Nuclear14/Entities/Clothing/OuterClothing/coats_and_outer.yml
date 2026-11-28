@@ -28,19 +28,6 @@
 
 - type: entity
   parent: F14ClothingOuterBase
-  id: F14ClothingOuterGhostEchoes
-  name: Ghost Echoes
-  description: A coat filled with bullets holes... Seems like his previous owner wasn't so lucky
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/OuterClothing/Coats/falloutghostechoes.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/OuterClothing/Coats/falloutghostechoes.rsi
- # - type: ClothingSpecialModifier
-  #  luckModifier: 1
-
-- type: entity
-  parent: F14ClothingOuterBase
   id: F14ClothingOuterHarperCoat
   name: Harper Coat
   description: A dark coat with some red lining.

@@ -148,14 +148,3 @@
     sprite: Nuclear14/Clothing/Uniforms/FalloutSkirts/Brotherhood/bosgold.rsi
   - type: Clothing
     sprite: Nuclear14/Clothing/Uniforms/FalloutSkirts/Brotherhood/bosgold.rsi
-
-- type: entity
-  parent: F14ClothingUniformSkirtBase
-  id: F14ClothingUniformJumpskirtAsylumDress
-  name: Red asylum dress
-  description: A red insane asylum nurse dress.
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSkirts/asylumdress.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSkirts/asylumdress.rsi

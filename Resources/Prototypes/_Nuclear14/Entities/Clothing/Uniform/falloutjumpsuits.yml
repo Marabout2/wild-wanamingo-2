@@ -712,17 +712,6 @@
 
 # Vancouver preventor
 
-- type: entity
-  parent: F14ClothingUniformBase
-  id: F14ClothingUniformJumpsuitVancouver
-  name: vancouver preventor uniform
-  description: A nice piece of cargo pants with a blue long shirt and yellow markings, usually worm by the vancouver prevenetors.
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/vancouver.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/vancouver.rsi
-
 #Blue Line Caravan Co
 
 - type: entity
