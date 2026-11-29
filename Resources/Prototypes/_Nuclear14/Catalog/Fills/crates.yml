@@ -634,7 +634,7 @@
   parent: F14CrateRed
   id: F14CrateRedFilledBluelineUniforms
   name: Uniform crate
-  description: Enterprising are we? Crate contains 3 Blue Line worker uniforms.
+  description: Enterprising are we? Crate contains 3 caravan worker uniforms. # WW Change - Blue Line removed
   components:
   - type: StorageFill
     contents:

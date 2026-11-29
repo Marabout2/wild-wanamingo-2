@@ -25,42 +25,6 @@
     Plastic: 40
 
 - type: latheRecipe
-  id: F14BPC27ArmorMediumZAX
-  result: F14ClothingC27ArmorMediumZAX
-  categories:
-  - F14BlueprintZAXEquipment
-  completetime: 10
-  materials:
-    Steel: 1500
-    Cloth: 200
-    F14Thread: 150
-    Plastic: 750
-
-- type: latheRecipe
-  id: F14BPC27HelmetMediumZAX
-  result: F14ClothingC27HelmetMediumZAX
-  categories:
-  - F14BlueprintZAXEquipment
-  completetime: 6
-  materials:
-    Steel: 150
-    Cloth: 75
-    F14Thread: 50
-    Plastic: 40
-
-- type: latheRecipe
-  id: F14BPWeaponZAXPulseRifle
-  result: F14WeaponZAXPulseRifle
-  categories:
-  - F14BlueprintZAXEquipment
-  completetime: 14
-  materials:
-    Steel: 5000
-    Glass: 575
-    Circuitry: 400
-    Plastic: 750
-
-- type: latheRecipe
   id: F14BPC27ArmorHeavyGeneric
   result: F14ClothingC27ArmorHeavyGeneric
   categories:

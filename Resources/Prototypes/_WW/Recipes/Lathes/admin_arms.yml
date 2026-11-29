@@ -1508,13 +1508,6 @@
   completetime: 0.5
 
 - type: latheRecipe
-  id: F14AdminWeaponZAXPulseRifle
-  result: F14WeaponZAXPulseRifle
-  categories:
-  - F14Weapons
-  completetime: 0.5
-
-- type: latheRecipe
   id: F14AdminAutoAxe
   result: F14AutoAxe
   categories:
@@ -3972,7 +3965,6 @@
   - F14AdminWeaponSniperPaciencia
   - F14AdminWeaponSniperRatslayer
   - F14AdminWeaponTeslaCannon
-  - F14AdminWeaponZAXPulseRifle
   - F14AdminAutoAxe
   - F14AdminBaseAxe
   - F14AdminBaseBallBat

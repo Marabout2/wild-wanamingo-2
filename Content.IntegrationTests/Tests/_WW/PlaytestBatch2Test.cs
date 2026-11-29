@@ -86,7 +86,6 @@ public sealed class PlaytestBatch2Test : GameTest
 
     [TestCase("F14WeaponPulseRifle")]
     [TestCase("F14WeaponPulseCarbine")]
-    [TestCase("F14WeaponZAXPulseRifle")]
     [TestCase("F14WeaponSniper50AntiMateriel")]
     public async Task TwoHandedGuns(string id)
     {

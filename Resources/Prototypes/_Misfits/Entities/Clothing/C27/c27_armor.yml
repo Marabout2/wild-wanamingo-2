@@ -175,17 +175,6 @@
   - type: Clothing
     sprite: Misfits/Clothing/OuterClothing/Armor/c27_medium_bos.rsi
 
-- type: entity
-  parent: F14BaseC27ArmorMedium
-  id: F14ClothingC27ArmorMediumZAX
-  name: c-27 z.a.x augmented medium armor plating
-  description: Reinforced C-27 medium armor plating refit for Z.A.X-linked chassis units. It carries the same protection profile as standard medium plating.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/OuterClothing/Armor/c27_medium_zax.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/OuterClothing/Armor/c27_medium_zax.rsi
-
 # === Concrete: Heavy tier (PA-marker) ===
 
 - type: entity

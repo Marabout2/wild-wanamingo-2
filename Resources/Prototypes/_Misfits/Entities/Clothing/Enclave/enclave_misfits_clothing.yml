@@ -38,7 +38,7 @@
   - type: Clothing
     sprite: Misfits/Clothing/OuterClothing/Armor/enclave_combat_armor.rsi
 
-# --- Enclave Mk2 Combat Armor (regular, non-Zulu) ---
+# --- Enclave Mk2 Combat Armor (regular) ---
 # Standalone spawnable prototype. Inherits MK2 combat armor stats from F14ClothingOuterEnclaveArmor parent.
 
 - type: entity
@@ -52,46 +52,7 @@
   - type: Clothing
     sprite: Misfits/Clothing/OuterClothing/Armor/enclave_mk2_combat_armor.rsi
 
-# --- Zulu Squad Combat Armor (Mk2 / mid armor) ---
-
-- type: entity
-  parent: F14ClothingOuterEnclaveArmor
-  id: F14ClothingOuterEnclaveZuluCombatArmorMK2
-  name: Zulu U.S. Army combat armor mk2
-  description: A Mk2 combat armor worn by U.S. Army Zulu Squad operators. Painted with Zulu Squad markings.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_combat_armor.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_combat_armor.rsi
-
-# --- Zulu Squad Advanced Combat Armor ---
-
-- type: entity
-  parent: F14ClothingOuterEnclaveArmor
-  id: F14ClothingOuterEnclaveZuluAdvancedCombatArmor
-  name: Zulu U.S. Army advanced combat armor
-  description: An advanced combat armor worn by U.S. Army Zulu Squad operators. Painted with Zulu Squad markings.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_advanced_combat_armor.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_advanced_combat_armor.rsi
-
-# --- Zulu Squad Grunt Combat Armor ---
-
-- type: entity
-  parent: F14ClothingOuterEnclaveArmor
-  id: F14ClothingOuterEnclaveZuluGruntCombatArmor
-  name: Zulu U.S. Army grunt combat armor
-  description: A combat armor worn by U.S. Army Zulu Squad grunts. The Zulu Squad's entry-level trooper kit.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_grunt_armor.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/OuterClothing/Armor/enclave_zulu_grunt_armor.rsi
-
-# --- Enclave Combat Helmet (regular, non-Zulu) ---
+# --- Enclave Combat Helmet (regular) ---
 # Standalone spawnable prototype. Inherits MK2 helmet stats from F14ClothingHeadHatBaseHelmetMK2 parent.
 
 - type: entity
@@ -105,15 +66,3 @@
   - type: Clothing
     sprite: Misfits/Clothing/Head/FalloutHelmets/enclave_combat_helmet.rsi
 
-# --- Zulu Squad Combat Helmet ---
-
-- type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
-  id: F14ClothingHeadHatEnclaveZuluCombatHelmet
-  name: Zulu U.S. Army combat helmet
-  description: A combat helmet worn by U.S. Army Zulu Squad operators. Painted with Zulu Squad markings.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/Head/FalloutHelmets/enclave_zulu_combat_helmet.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/Head/FalloutHelmets/enclave_zulu_combat_helmet.rsi

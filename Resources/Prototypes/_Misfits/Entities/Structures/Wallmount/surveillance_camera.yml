@@ -59,20 +59,3 @@
     networkSet: true
   - type: Sprite
     drawdepth: Overdoors
-
-- type: entity
-  parent: SurveillanceCameraBase
-  id: F14SurveillanceCameraZAX
-  name: camera
-  suffix: ZAX
-  components:
-  - type: DeviceNetwork
-    deviceNetId: Wired
-    receiveFrequencyId: SurveillanceCamera
-    transmitFrequencyId: F14SurveillanceCameraZAX
-  - type: SurveillanceCamera
-    networkSet: true
-  - type: StationAiVision
-  - type: StationAiWhitelist
-  - type: Sprite
-    drawdepth: Overdoors

@@ -4,14 +4,12 @@
   parent: F14BlueprintBase
   id: F14BlueprintEnclaveArmor
   name: Enclave Advanced Armor Schematics
-  description: Classified Enclave fabrication plans for X-series advanced power armor and Zulu Squad combat gear. Covers the full power armor rig - shell, servo assemblies, helmet and power systems. Restricted distribution.
+  description: Classified Enclave fabrication plans for X-series advanced power armor. Covers the full power armor rig - shell, servo assemblies, helmet and power systems. Restricted distribution.
   components:
   - type: Blueprint
     providedRecipes:
     - F14BPEnclaveArmorPowerArmorX01
     - F14BPEnclaveArmorPowerArmorX02Tesla
-    - F14BPEnclaveArmorZuluAdvancedCombatArmor
-    - F14BPEnclaveArmorZuluCombatHelmet
 
 # --- Enclave Weapons ---
 # Recipes in Misfits/Recipes/Lathes/blueprint_recipes_enclave_weapons.yml

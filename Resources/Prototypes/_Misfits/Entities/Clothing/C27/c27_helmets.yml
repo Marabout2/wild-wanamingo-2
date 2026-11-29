@@ -146,17 +146,6 @@
   - type: Clothing
     sprite: Misfits/Clothing/Head/Helmets/c27_medium_bos.rsi
 
-- type: entity
-  parent: F14BaseC27HelmetMedium
-  id: F14ClothingC27HelmetMediumZAX
-  name: c-27 z.a.x augmented medium helmet
-  description: A reinforced C-27 medium helmet refit for Z.A.X-linked chassis units. It carries the same protection profile as the standard medium helmet.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/Head/Helmets/c27_medium_zax.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/Head/Helmets/c27_medium_zax.rsi
-
 # === Concrete: Heavy tier ===
 
 - type: entity

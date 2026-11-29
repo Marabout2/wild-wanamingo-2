@@ -1,6 +1,0 @@
-# Ported from Misfits (https://github.com/Misfit-Sanctuary/nuclear-14): Resources/Prototypes/_Nuclear14/devicenet_frequencies.yml
-
-- type: deviceFrequency
-  id: F14SurveillanceCameraZAX
-  name: device-frequency-prototype-name-surveillance-camera
-  frequency: 4600

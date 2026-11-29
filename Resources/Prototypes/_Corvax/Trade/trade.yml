@@ -34,18 +34,16 @@
         - MachineMask
         layer:
         - MachineLayer
-  - type: Sprite
-    sprite: Structures/Machines/VendingMachines/ammo.rsi
+  - type: Sprite # WW Change - MS13 terminal replaces the Wizden ammo vendor placeholder
+    sprite: Nuclear14/Structures/Machines/Terminals/terminal.rsi
     layers:
-    - state: "off"
-      map: ["enum.VendingMachineVisualLayers.Base"]
-    - state: "normal-unshaded"
-      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+    - state: computer
+    - state: screens
       shader: unshaded
   - type: PointLight
-    radius: 2.5
-    energy: 1
-    color: "#b34747"
+    radius: 1.5
+    energy: 0.8
+    color: "#3fbf5f"
     lightMask: ConeSingle # WW Change - was the removed mask field
     autoRot: true
 
