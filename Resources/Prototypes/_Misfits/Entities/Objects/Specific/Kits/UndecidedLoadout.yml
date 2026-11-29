@@ -1,94 +1,6 @@
 # Ported from Misfits (https://github.com/Misfit-Sanctuary/nuclear-14): Resources/Prototypes/_Misfits/Entities/Objects/Specific/Kits/UndecidedLoadout.yml, Resources/Prototypes/_Nuclear14/Entities/Objects/Specific/Kits/UndecidedLoadout.yml
 
 - type: entity
-  id: F14LegionPriestessLoadoutKits
-  name: kit
-  description: "please only take one."
-  parent: F14LegionCenturionloadoutkits
-  components:
-  - type: Sprite
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  - type: ThiefUndeterminedBackpack
-    maxSelectedSets: 1
-    toolName: n14-loadout-kit-window-title
-    toolDesc: n14-loadout-kit-window-description
-    possibleSets:
-    - PriestessHealingSet
-    - PriestessZealotSet
-    - PriestessPurifierSet
-
-- type: thiefBackpackSet
-  id: PriestessHealingSet
-  name: n14-loadout-kit-priestesshealingset-name
-  description: n14-loadout-kit-priestesshealingset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitPriestessHealing
-
-- type: thiefBackpackSet
-  id: PriestessZealotSet
-  name: n14-loadout-kit-priestesszealotset-name
-  description: n14-loadout-kit-priestesszealotset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitPriestessZealot
-
-- type: thiefBackpackSet
-  id: PriestessPurifierSet
-  name: n14-loadout-kit-priestesspurifierset-name
-  description: n14-loadout-kit-priestesspurifierset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitPriestessPurifier
-
-  # acolyte kits
-
-- type: entity
-  id: F14LegionAcolyteLoadoutKits
-  name: kit
-  description: "please only take one."
-  parent: F14LegionCenturionloadoutkits
-  components:
-  - type: Sprite
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  - type: ThiefUndeterminedBackpack
-    maxSelectedSets: 1
-    toolName: n14-loadout-kit-window-title
-    toolDesc: n14-loadout-kit-window-description
-    possibleSets:
-    - AcolyteHealingSet
-    - AcolyteZealotSet
-    - AcolyteSlaverSet
-
-- type: thiefBackpackSet
-  id: AcolyteHealingSet
-  name: n14-loadout-kit-acolytehealingset-name
-  description: n14-loadout-kit-acolytehealingset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitAcolyteHealing
-
-- type: thiefBackpackSet
-  id: AcolyteZealotSet
-  name: n14-loadout-kit-acolytezealotset-name
-  description: n14-loadout-kit-acolytezealotset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitAcolyteZealot
-
-- type: entity
   id: F14NCRstaffsergeantloadoutkits
   name: Undecided NCRA Staff Sergeant Loadout Kit
   parent: F14NCRcadetloadoutkits
@@ -107,36 +19,6 @@
     - NCRA_StaffSergeantLineSet
     - NCRA_FirstSergeantVeteranSet
 
-- type: thiefBackpackSet
-  id: AcolyteSlaverSet
-  name: n14-loadout-kit-acolyteslaverset-name
-  description: n14-loadout-kit-acolyteslaverset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitAcolyteSlaver
-
-# temple guard kits
-
-- type: entity
-  id: F14LegionTempleGuardLoadoutKits
-  name: kit
-  description: "please only take one."
-  parent: F14LegionCenturionloadoutkits
-  components:
-  - type: Sprite
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  - type: ThiefUndeterminedBackpack
-    maxSelectedSets: 1
-    toolName: n14-loadout-kit-window-title
-    toolDesc: n14-loadout-kit-window-description
-    possibleSets:
-    - TempleGuardProtectorSet
-    - TempleGuardEnforcerSet
-    - TempleGuardExecutorSet
-
 - type: entity
   id: F14NCRfirstsergeantloadoutkits
   name: Undecided NCRA Sergeant First Class Loadout Kit
@@ -154,16 +36,6 @@
     - NCRA_SGTPointSet
     - NCRA_StaffSergeantLineSet
     - NCRA_FirstSergeantVeteranSet
-
-- type: thiefBackpackSet
-  id: TempleGuardProtectorSet
-  name: n14-loadout-kit-templeguardprotectorset-name
-  description: n14-loadout-kit-templeguardprotectorset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitTempleGuardProtector
 
 - type: entity
   id: F14NCRcaptainloadoutkits
@@ -185,16 +57,6 @@
 
 # New California Republic Rangers
 
-- type: thiefBackpackSet
-  id: TempleGuardEnforcerSet
-  name: n14-loadout-kit-templeguardenforcerset-name
-  description: n14-loadout-kit-templeguardenforcerset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitTempleGuardEnforcer
-
 - type: entity
   id: F14NCRpatrolrangerloadoutkits
   name: Undecided NCR Patrol Ranger Loadout Kit
@@ -210,16 +72,6 @@
     - RangerServiceSet
     - RangerRiflemanSet
     - RangerCQBSet
-
-- type: thiefBackpackSet
-  id: TempleGuardExecutorSet
-  name: n14-loadout-kit-templeguardexecutorset-name
-  description: n14-loadout-kit-templeguardexecutorset-description
-  sprite:
-    sprite: Misfits/Legacy/Corvax/Objects/Misc/kits.rsi
-    state: base
-  content:
-  - F14KitTempleGuardExecutor
 
 - type: entity
   id: F14NCRfieldrangerloadoutkits

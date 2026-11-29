@@ -89,12 +89,13 @@
 
 # In Use
 
+# WW Change - Midwest camera display replaces the removed Washington BoS one
 - type: entity
   parent: F14ComputerCameraDisplay
-  id: F14ComputerCameraDisplayBrotherhoodWashington
-  suffix: BOS Washington
+  id: F14ComputerCameraDisplayBrotherhoodMidwest
+  suffix: BOS Midwest
   components:
   - type: DeviceNetwork
     deviceNetId: Wired
     receiveFrequencyId: SurveillanceCamera
-    transmitFrequencyId: F14SurveillanceCameraBrotherhoodWashington
+    transmitFrequencyId: F14SurveillanceCameraBrotherhoodMidwest

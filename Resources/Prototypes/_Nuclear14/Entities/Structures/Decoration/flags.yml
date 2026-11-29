@@ -114,18 +114,6 @@
 
 - type: entity
   parent: F14DecorationFlagFlammable
-  id: F14DecorationFlagBrotherhoodWashington
-  name: Flag of the Washington Brotherhood of Steel
-  description: The banner of the Washington Brotherhood of Steel, a chapter that split off from the Midwest Brotherhood and settled into Seattle, turning to conscription, slavery, and violent oppression of the locals under the rule of the Elder Immortal.
-  components:
-  - type: Physics  # spawn state
-    canCollide: False
-  - type: Sprite
-    sprite: Nuclear14/Structures/Decoration/flags2.rsi
-    state: wbosflag
-
-- type: entity
-  parent: F14DecorationFlagFlammable
   id: F14DecorationFlagBrotherhoodMidwest
   name: Flag of the Brotherhood of Steel
   description: The banner of the Brotherhood of Steel, descendents of the United States military who now attempt to confiscate and safeguard dangerous technology to prevent another apocalypse.

@@ -43,12 +43,6 @@
     - !type:EntSelector
       id: F14WeaponTurretBrotherhoodMidwestSpawnpoint
     - !type:EntSelector
-      id: F14WeaponTurretBrotherhoodWashington
-    - !type:EntSelector
-      id: F14WeaponTurretBrotherhoodWashingtonSecureArea
-    - !type:EntSelector
-      id: F14WeaponTurretBrotherhoodWashingtonSpawnpoint
-    - !type:EntSelector
       id: F14WeaponTurretCaravan
     - !type:EntSelector
       id: F14WeaponTurretMobileBroken

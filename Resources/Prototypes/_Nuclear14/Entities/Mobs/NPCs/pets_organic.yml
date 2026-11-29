@@ -189,32 +189,6 @@
       storagebase: !type:Container
 
 - type: entity
-  name: Washington BoS Mutt
-  id: F14MobPetDogWBoS
-  parent: F14MobPetDog
-  description: A butchered but overall not-too-rusted cybernetic dog with a name engraved into it.
-  components: #This dog is intentionally missing the RadiationReceiver due cybernetic shenanigans
-  - type: RandomMetadata
-    nameSegments: [names_N14pet_dog]
-  - type: NpcFactionMember
-    factions:
-      - F14BrotherhoodOfSteel
-  - type: Sprite
-    drawdepth: Mobs
-    layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: dog
-      sprite: Nuclear14/Mobs/Pets/dog_wbos.rsi
-  - type: DamageStateVisuals
-    states:
-      Alive:
-        Base: dog
-      Critical:
-        Base: dead
-      Dead:
-        Base: dead
-
-- type: entity
   name: NCR Mutt
   id: F14MobPetDogNCR
   parent: F14MobPetDog

@@ -327,7 +327,7 @@
     back: F14ClothingBackpackMilitary
     shoes: F14ClothingShoesKaligi
     head: F14ClothingHeadHatLightBaseballHelmet
-    outerClothing: F14LegionWarriorArmor
+    outerClothing: F14ClothingOuterLegionnaireBaseArmor # WW Change - Misfits warrior armor removed
     gloves: F14ClothingHandsGlovesTribal
     pocket1: F14KitSelectLegionPrime
     id: F14IDLegionaryMedalSilver

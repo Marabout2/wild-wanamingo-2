@@ -25,39 +25,6 @@
 
 - type: entity
   parent: ClothingNeckBase
-  id: F14ClothingNeckMS13Legion
-  name: red half cloak
-  description: "A red half cloak worn by certain Legionaries. It's got the symbol of the bull on its back."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Neck/leg_redhalf.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Neck/leg_redhalf.rsi
-
-- type: entity
-  parent: ClothingNeckBase
-  id: F14ClothingNeckMS13LegionBrownhalfcloak
-  name: brown half cloak
-  description: "A brown half cloak worn by certain Legionaries. It's got the symbol of the bull on its back."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Neck/leg_brownhalf.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Neck/leg_brownhalf.rsi
-
-- type: entity
-  parent: ClothingNeckBase
-  id: F14ClothingNeckMS13LegionSpeculatore
-  name: speculatore cloak
-  description: "A hooded cloak worn by the elusive Speculatores of Caesar's Legion. It's good at blocking the sun's rays."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Neck/leg_speccloak.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Neck/leg_speccloak.rsi
-
-- type: entity
-  parent: ClothingNeckBase
   id: F14ClothingNeckMS13Mantle
   name: draped mantle
   description: "A shoddy cape...mantle...thing. You're not quite sure what it is, but it looks pretty slick. Doubt it'll block out the elements as well as it blocks the haters, though."

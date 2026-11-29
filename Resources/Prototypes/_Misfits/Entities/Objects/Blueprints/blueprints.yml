@@ -605,7 +605,7 @@
   components:
   - type: Blueprint
     providedRecipes:
-    - F14BPBoSArmorWBoSInitiateArmor
+    - F14BPBoSArmorMBoSInitiateArmor # WW Change - Washington BoS armor removed
     # #Misfits Add - paired initiate helmet
     - F14BPBoSArmorHelmetBrotherhood
 
@@ -617,7 +617,6 @@
   components:
   - type: Blueprint
     providedRecipes:
-    - F14BPBoSArmorWBoSSquireArmor
     - F14BPBoSArmorMBoSSquireArmor
     - F14BPBoSArmorMidwestArmor
     # #Misfits Add - paired knight and midwest helmets
@@ -632,9 +631,7 @@
   components:
   - type: Blueprint
     providedRecipes:
-    - F14BPBoSArmorWBoSKnightArmor
     - F14BPBoSArmorMBoSKnightArmor
-    - F14BPBoSArmorWBoSSeniorKArmor
     - F14BPBoSArmorMBoSSeniorKArmor
     - F14BPBoSArmorMidwestArmorMK2
     # #Misfits Add - paired captain / paladin / MK2 / midwest veteran helmets

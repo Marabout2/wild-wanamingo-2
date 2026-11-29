@@ -610,13 +610,13 @@
 #  - type: ClothingSpecialModifier
 #    intelligenceModifier: 1
 
-# Washington BoS
+# BoS
 
 - type: entity
   parent: F14ClothingHeadHatBaseHelmetMK2
   id: F14ClothingHeadHatBrotherhoodHelmetMK3
   name: BoS Helmet MK3
-  description: A helmet continuosly upgraded by the Washington Brotherhood, any pre-war components barely remaining.
+  description: A helmet continuously upgraded by the Brotherhood, any pre-war components barely remaining.
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Head/FalloutHelmets/brotherhoodhelmetmk3.rsi

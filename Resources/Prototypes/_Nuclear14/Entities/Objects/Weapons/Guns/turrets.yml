@@ -160,26 +160,6 @@
     factions:
     - F14BrotherhoodOfSteel
 
-#Misfits Change: Washington BoS turrets re-enabled using consolidated BrotherhoodOfSteel faction.
-#Original used BrotherhoodOfSteelWashington/SecureArea which no longer exist.
-
-- type: entity
-  parent: F14BaseWeaponTurret
-  id: F14WeaponTurretBrotherhoodWashingtonSecureArea
-  suffix: BOS Washington, Hostile
-  components:
-  - type: NpcFactionMember
-    factions:
-    - F14BrotherhoodOfSteelSecureArea
-
-- type: entity
-  parent: F14BaseWeaponTurret
-  id: F14WeaponTurretBrotherhoodWashington
-  suffix: BOS Washington
-  components:
-  - type: NpcFactionMember
-    factions:
-    - F14BrotherhoodOfSteel
 
 - type: entity
   parent: F14BaseWeaponTurret
@@ -307,15 +287,6 @@
   parent: F14BaseWeaponTurretMeta
   id: F14WeaponTurretBrotherhoodMidwestSpawnpoint
   suffix: BOS Midwest, Spawnpoint
-  components:
-  - type: NpcFactionMember
-    factions:
-    - F14BrotherhoodOfSteelSecureArea
-
-- type: entity
-  parent: F14BaseWeaponTurretMeta
-  id: F14WeaponTurretBrotherhoodWashingtonSpawnpoint
-  suffix: BOS Washington, Spawnpoint
   components:
   - type: NpcFactionMember
     factions:

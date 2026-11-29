@@ -259,19 +259,3 @@
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: icon
     - state: shadow_eyebot
-
-- type: entity
-  name: Washington BoS Eyebot
-  id: F14MobPetEyebotWBoS
-  parent: F14MobPetEyebot
-  description: A military Eyebot in the colours of the Washington Brotherhood!
-  components:
-  - type: NpcFactionMember
-    factions:
-    - SimpleNeutral
-  - type: Sprite
-    sprite: Nuclear14/Mobs/Pets/eyebot_wbos.rsi
-    layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
-      state: icon
-    - state: shadow_eyebot

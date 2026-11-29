@@ -55,51 +55,6 @@
     - MBoS_ScrFld_Set
     - MBoS_ScrEng_Set
 
-#Misfits Change /Comment-out/: Washington BoS Paladin kits removed — will create new prototypes.
-#- type: entity
-#  id: BoSBrotherhoodPaladinKits
-#  name: Undecided Brotherhood Paladin Kit
-#  parent: BaseLoadoutKit
-#  components:
-#  - type: Sprite
-#    sprite: Nuclear14/Objects/Misc/kits.rsi
-#    state: rifleman
-#  - type: UndecidedLoadoutBackpack
-#    possibleSets:
-#    - WBoS_PalPla_Set
-#    - WBoS_PalBal_Set
-#    - WBoS_PalSni_Set
-#    - WBoS_PalLas_Set
-
-#Misfits Change /Comment-out/: Washington BoS Knight kits removed — will create new prototypes.
-#- type: entity
-#  id: BoSBrotherhoodKnightKits
-#  name: Undecided Brotherhood Knight Kit
-#  parent: BaseLoadoutKit
-#  components:
-#  - type: Sprite
-#    sprite: Nuclear14/Objects/Misc/kits.rsi
-#    state: rifleman
-#  - type: UndecidedLoadoutBackpack
-#    possibleSets:
-#    - WBoS_KniPla_Set
-#    - WBoS_KniBal_Set
-
-#Misfits Change /Comment-out/: Washington BoS Scribe kits removed — will create new prototypes.
-#- type: entity
-#  id: BoSBrotherhoodScribeKits
-#  name: Undecided Brotherhood Scribe Kit
-#  parent: BaseLoadoutKit
-#  components:
-#  - type: Sprite
-#    sprite: Nuclear14/Objects/Misc/kits.rsi
-#    state: rifleman
-#  - type: UndecidedLoadoutBackpack
-#    possibleSets:
-#    - WBoS_ScrMed_Set
-#    - WBoS_ScrFld_Set
-#    - WBoS_ScrEng_Set
-
 - type: entity
   id: F14BoSBrotherhoodSquireKits
   name: Undecided Brotherhood Squire Kit
@@ -115,22 +70,6 @@
     possibleSets:
     #Misfits Change /Tweak/: Squire gets wattz pistol + combat knife kit instead of initiate rifle kits.
     - F14SqrBasicSet
-
-#Misfits Change /Comment-out/: Washington BoS Initiate kits removed — will create new prototypes.
-#- type: entity
-#  id: BoSBrotherhoodInitiateKits
-#  name: Undecided Brotherhood Initiate Kit
-#  parent: BaseLoadoutKit
-#  components:
-#  - type: Sprite
-#    sprite: Nuclear14/Objects/Misc/kits.rsi
-#    state: rifleman
-#  - type: UndecidedLoadoutBackpack
-#    possibleSets:
-#    - WBoS_IniPla_Set
-#    - WBoS_IniBal_Set
-
-#Misfits Change /Add/: New consolidated Brotherhood loadout kit entities using MBoS weapon sets.
 
 - type: entity
   id: F14BoSBrotherhoodElderKits

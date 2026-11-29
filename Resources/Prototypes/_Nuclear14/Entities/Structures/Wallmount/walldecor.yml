@@ -145,20 +145,6 @@
 
 - type: entity
   parent: F14FlagWallUS
-  id: F14FlagWallWashingtonBrotherhood
-  name: Flag of the Washington Brotherhood of Steel
-  suffix: Washington BOS
-  description: The banner of the Washington Brotherhood of Steel, a chapter that split off from the Midwest Brotherhood and settled into Seattle, turning to conscription, slavery, and violent oppression of the locals under the rule of the Elder Immortal.
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Structures/Wallmounts/walldecor3.rsi
-    state: flag_washing
-  - type: Construction
-    graph: F14FlagBOSE
-    node: flagbose
-
-- type: entity
-  parent: F14FlagWallUS
   id: F14FlagWallColorado
   name: Flag of the State of Colorado
   suffix: colorado

@@ -531,7 +531,7 @@
   parent: F14ClothingOuterPowerArmorT45
   id: F14ClothingOuterPowerArmorWashT51
   name: Modified T-51 Power Armor
-  description: A modified set of T-51 power armor, it seems to have some slight upgrades over the pre-war model and is in the colours of the Washington Brotherhood. These suits bring a feeling of terror to those local to Seattle.
+  description: A modified set of T-51 power armor, it seems to have some slight upgrades over the pre-war model. These suits bring a feeling of terror to all who face them. # WW Change - Washington BoS reference removed
   components:
   - type: Injurable # power armor integrity is stored as the armor's damage
     damageContainer: Inorganic
@@ -552,7 +552,7 @@
         Caustic: 0.75
         Radiation: 0.6
   - type: ExplosionResistance
-    damageCoefficient: 0.12 # #Misfits Tweak: Washington BoS T-51 blast resistance — ~14 HP at ground zero
+    damageCoefficient: 0.12 # #Misfits Tweak: Modified T-51 blast resistance — ~14 HP at ground zero
   - type: UserInterface
     interfaces:
       enum.MultiToggleClothingUiKey.Key:
@@ -563,7 +563,7 @@
       gloves: F14ClothingPAGauntlets
       shoes: F14ClothingPABoots
       back: F14ClothingPowerSystemsBack
-  - type: Reflect # #Misfits Change Tweak: Washington BoS T-51 ricochets small-caliber rounds at 30% (innate).
+  - type: Reflect # #Misfits Change Tweak: Modified T-51 ricochets small-caliber rounds at 30% (innate).
     reflects: [ SmallCaliber ] # WW Change - Misfits caliber classes
     reflectingInHands: false # WW Change - armor deflects only when worn
     reflectProb: 0.3

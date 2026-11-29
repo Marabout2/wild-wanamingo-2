@@ -61,11 +61,6 @@
     toolDesc: n14-loadout-kit-window-description
     possibleSets:
     - CenturionArmorStandardSet
-    - CenturionArmorWarforgedSet
-    - CenturionArmorWarlordSet
-    - CenturionArmorCinderSet
-    - CenturionArmorSaltColumnSet
-    - CenturionArmorUnbrokenSet
 
 - type: entity
   id: F14LegionVenatorloadoutkits

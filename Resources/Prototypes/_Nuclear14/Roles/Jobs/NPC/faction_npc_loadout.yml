@@ -38,29 +38,6 @@
     head: F14ClothingHeadHatArmyCap
     gloves: F14ClothingHandsGlovesBrownBiker
 
-#Misfits Change /Comment-out/: Washington chapter NPCs removed — will create new prototypes.
-## Washington chapter NPCs
-#- type: startingGear
-#  id: WBoSInitiateNPC
-#  equipment:
-#    jumpsuit: F14ClothingUniformJumpsuitMechanic
-#    outerClothing: F14ClothingOuterWBoSInitiateArmor
-#    shoes: F14ClothingBootsBlack
-#    mask: F14ClothingMaskBrownBalaclava
-#    belt: ClothingBeltRope
-#
-#- type: startingGear
-#  id: WBoSKnightNPC
-#  equipment:
-#    jumpsuit: F14ClothingUniformJumpsuitBOSRed
-#    outerClothing: F14ClothingOuterWBoSKnightArmor
-#    shoes: F14ClothingBootsBlack
-#    head: F14ClothingHeadHatBrotherhoodBeret
-#    mask: F14ClothingMaskBlackBalaclava
-#    gloves: F14ClothingHandsGlovesBlackBiker
-
-# NCR Army NPCs
-
 - type: startingGear
   id: F14NCRAGuardNPC
   equipment:

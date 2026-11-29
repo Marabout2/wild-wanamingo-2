@@ -323,20 +323,12 @@
     price: 1 #to know the will of Mars is free
   - proto: F14DecorationFlagpoleLegion
     price: 5
-  - proto: F14ClothingNeckLegionForgemaster
-    price: 10
-  - proto: F14ClothingNeckLegionMedicus
-    price: 10
   - proto: F14ClothingNeckCloakLegionBlack
     price: 10
   - proto: F14ClothingNeckCloakLegionWhite
     price: 10
   - proto: F14ClothingUniformJumpsuitLegionnaire
     price: 1
-  - proto: F14LegionBackpackCapeBlack
-    price: 25
-  - proto: F14LegionBackpackCapeRed
-    price: 25
 
 - type: storeCategoryStructured
   id: F14LegionBuy2Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH
@@ -791,20 +783,12 @@
     price: 1
   - proto: F14DecorationFlagpoleLegion
     price: 3
-  - proto: F14ClothingNeckLegionForgemaster
-    price: 5
-  - proto: F14ClothingNeckLegionMedicus
-    price: 5
   - proto: F14ClothingNeckCloakLegionBlack
     price: 5
   - proto: F14ClothingNeckCloakLegionWhite
     price: 5
   - proto: F14ClothingUniformJumpsuitLegionnaire
     price: 1
-  - proto: F14LegionBackpackCapeBlack
-    price: 13
-  - proto: F14LegionBackpackCapeRed
-    price: 13
 
 - type: storeCategoryStructured
   id: F14LegionSell2Currency # IF YOU CHANGE ONE EXCHANGE RATE, YOU MUST CHANGE ALL OTHERS ACROSS ALL FOUR FILES TO MATCH, OR YOU WILL CREATE AN INFINITE MONEY GLITCH

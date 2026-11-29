@@ -2,11 +2,6 @@
 # Resources/Prototypes/_Nuclear14/devicenet_frequencies.yml
 
 - type: deviceFrequency
-  id: F14SurveillanceCameraBrotherhoodWashington
-  name: device-frequency-prototype-name-surveillance-camera
-  frequency: 4100
-
-- type: deviceFrequency
   id: F14SurveillanceCameraBrotherhoodMidwest
   name: device-frequency-prototype-name-surveillance-camera
   frequency: 4200

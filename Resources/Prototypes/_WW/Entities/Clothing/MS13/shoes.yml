@@ -181,7 +181,7 @@
   parent: ClothingShoesBase
   id: F14ClothingShoesMS13MilitaryLegionTanboots
   name: tan leather boots
-  description: "A crude pair of leather boots commonly worn by members of Caesar's Legion."
+  description: "A crude pair of tan leather boots." # WW Change - Legion reference removed
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Shoes/leg_tanboot.rsi
@@ -192,7 +192,7 @@
   parent: ClothingShoesBase
   id: F14ClothingShoesMS13MilitaryLegionDarkboots
   name: dark leather boots
-  description: "A crude pair of dark leather boots commonly worn by members of Caesar's Legion."
+  description: "A crude pair of dark leather boots." # WW Change - Legion reference removed
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Shoes/leg_darkboot.rsi
@@ -203,7 +203,7 @@
   parent: ClothingShoesBase
   id: F14ClothingShoesMS13MilitaryLegionCleats
   name: cleats
-  description: "A pair of cleats, often sported by mobility focused Legionaries."
+  description: "A pair of cleats, favoured by those who need sure footing on the move." # WW Change - Legion reference removed
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Shoes/leg_cleats.rsi

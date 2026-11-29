@@ -637,23 +637,12 @@
 
 
 
-#washington BoS
-
-- type: entity
-  parent: F14ClothingUniformBase
-  id: F14ClothingUniformJumpsuitBOSWashingtonFieldScribe
-  name: Washington BoS Scribe Uniform
-  description: A maroon jumper and black combat trousers, the uniform worn by field-scribes of Washington's Brotherhood of Steel.
-  components:
-  - type: Sprite
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/Brotherhood/bosfieldscribe.rsi
-  - type: Clothing
-    sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/Brotherhood/bosfieldscribe.rsi
+#BoS
 
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitBOSRed
-  name: Washington BoS Undersuit
+  name: BoS Undersuit
   description: A piece of undersuit modified to be comfy with the use of power armor.
   components:
   - type: Sprite
@@ -664,8 +653,8 @@
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitBOSBlack
-  name: Black Washington BoS Uniform
-  description: A uniform worn by members of The Washington Brotherhood of Steel. This one is black.
+  name: Black BoS Uniform
+  description: A uniform worn by members of the Brotherhood of Steel. This one is black.
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/Brotherhood/bosbasic.rsi
@@ -675,7 +664,7 @@
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitBOSSilver
-  name: Washington BoS Uniform
+  name: BoS Uniform
   suffix: silver rank
   description: A uniform worn by members of The Brotherhood of Steel. This one has silver rank-markings.
   components:

@@ -432,8 +432,8 @@
 # --- BoS Tier 1 Armor ---
 
 - type: latheRecipe
-  id: F14BPBoSArmorWBoSInitiateArmor
-  result: F14ClothingOuterWBoSInitiateArmor
+  id: F14BPBoSArmorMBoSInitiateArmor # WW Change - Washington BoS armor removed
+  result: F14ClothingOuterMBoSInitiateArmor
   categories:
   - F14BlueprintBoSArmorT1
   completetime: 7
@@ -445,21 +445,6 @@
     Steel: 1000
 
     F14Leather: 200
-
-- type: latheRecipe
-  id: F14BPBoSArmorWBoSSquireArmor
-  result: F14ClothingOuterWBoSSquireArmor
-  categories:
-  - F14BlueprintBoSArmorT2
-  completetime: 10
-  materials:
-    Steel: 3500
-
-    Cloth: 1500
-
-    F14Thread: 1000
-
-    F14Leather: 700
 
 - type: latheRecipe
   id: F14BPBoSArmorMBoSSquireArmor
@@ -495,23 +480,6 @@
 # --- BoS Tier 3 Armor ---
 
 - type: latheRecipe
-  id: F14BPBoSArmorWBoSKnightArmor
-  result: F14ClothingOuterWBoSKnightArmor
-  categories:
-  - F14BlueprintBoSArmorT3
-  completetime: 15
-  materials:
-    Steel: 6000
-
-    Cloth: 700
-
-    F14Thread: 500
-
-    F14Leather: 800
-
-    Circuitry: 400
-
-- type: latheRecipe
   id: F14BPBoSArmorMBoSKnightArmor
   result: F14ClothingOuterMBoSKnightArmor
   categories:
@@ -525,23 +493,6 @@
     F14Thread: 500
 
     F14Leather: 800
-
-    Circuitry: 400
-
-- type: latheRecipe
-  id: F14BPBoSArmorWBoSSeniorKArmor
-  result: F14ClothingOuterWBoSSeniorKArmor
-  categories:
-  - F14BlueprintBoSArmorT3
-  completetime: 17
-  materials:
-    Steel: 7000
-
-    Cloth: 1000
-
-    F14Thread: 700
-
-    F14Leather: 1200
 
     Circuitry: 400
 

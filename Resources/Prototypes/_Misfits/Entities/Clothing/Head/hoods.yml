@@ -20,17 +20,3 @@
         Slash: 0.9
         Piercing: 0.9
         Heat: 0.9
-
-- type: entity
-  parent: ClothingHeadBase
-  id: F14ClothingHeadAcolyteCloakHood
-  name: Acolyte's hood
-  description: The hood of an Acolyte's cloak.
-  components:
-  - type: Sprite
-    sprite: Misfits/Clothing/CaesarLegion/acolytehood.rsi
-  - type: Clothing
-    sprite: Misfits/Clothing/CaesarLegion/acolytehood.rsi
-  - type: HideLayerClothing
-    slots:
-    - Hair

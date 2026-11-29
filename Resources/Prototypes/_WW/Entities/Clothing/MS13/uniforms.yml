@@ -80,31 +80,9 @@
 
 - type: entity
   parent: ClothingUniformBase
-  id: F14ClothingUniformMS13LegionFatigues
-  name: Legion fatigues
-  description: "A standard uniform worn by members of Caesar's Legion."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Uniforms/leg_skirt.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Uniforms/leg_skirt.rsi
-
-- type: entity
-  parent: ClothingUniformBase
-  id: F14ClothingUniformMS13LegionFatiguesDark
-  name: scouting Legion fatigues
-  description: "A dark uniform worn by members of Caesar's Legion. Normally worn by Legion Explorers."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Uniforms/leg_exp.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Uniforms/leg_exp.rsi
-
-- type: entity
-  parent: ClothingUniformBase
   id: F14ClothingUniformMS13LegionFatiguesSlaverags
-  name: slave rags
-  description: "Rags indicating you've been given the highest honor the Legion can bestow upon you - servitude. Ave Caesar!"
+  name: tattered rags # WW Change - Legion reference removed
+  description: "Filthy, threadbare rags. Better than nothing, barely."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Uniforms/leg_slave.rsi

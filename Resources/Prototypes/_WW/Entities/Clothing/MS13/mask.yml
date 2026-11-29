@@ -190,28 +190,6 @@
 
 - type: entity
   parent: ClothingMaskBase
-  id: F14ClothingMaskMS13Legion
-  name: Legion cloth mask
-  description: "A simple dark cloth mask often used by members of Caesar's Legion."
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Mask/leg_mask.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Mask/leg_mask.rsi
-
-- type: entity
-  parent: ClothingMaskBase
-  id: F14ClothingMaskMS13LegionSpeculatore
-  name: Legion speculatore mask
-  description: A mask only worn by the near unheard of Speculatores of the Legion.
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Clothing/Mask/leg_spec.rsi
-  - type: Clothing
-    sprite: MojaveSun/Clothing/Mask/leg_spec.rsi
-
-- type: entity
-  parent: ClothingMaskBase
   id: F14ClothingMaskMS13Ncr
   name: NCR cowl
   description: A universal NCR cowl. Suitable for any region for an assortment of purposes.

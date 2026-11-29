@@ -54,8 +54,6 @@
   - type: AccessReader
     access: [["F14BOS"], ["F14BOSOffDuty"]]
 
-# BoS Washington
-
 - type: entity
   parent: DoorElectronics
   id: F14DoorElectronicsEnclaveRoleHeadScientist

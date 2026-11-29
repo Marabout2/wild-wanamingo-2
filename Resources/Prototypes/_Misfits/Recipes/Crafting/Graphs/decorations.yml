@@ -226,31 +226,6 @@
             - !type:DeleteEntity
 
 - type: constructionGraph
-  id: F14FlagBOSE
-  start: start
-  graph:
-    - node: start
-      edges:
-        - to: flagbose
-          steps:
-            - material: Cloth
-              amount: 2
-              doAfter: 3
-
-    - node: flagbose
-      entity: F14FlagWallWashingtonBrotherhood
-      edges:
-        - to: start
-          steps:
-            - tool: Cutting
-              doAfter: 3
-          completed:
-            - !type:SpawnPrototype
-              prototype: MaterialCloth1
-              amount: 2
-            - !type:DeleteEntity
-
-- type: constructionGraph
   id: F14FlagCL
   start: start
   graph:

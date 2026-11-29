@@ -355,14 +355,6 @@
 
 - type: entity
   parent: F14MachineRackCameraRouterBase
-  id: F14MachineRackCameraRouterBrotherhoodWashington
-  suffix: BOS Washington
-  components:
-    - type: SurveillanceCameraRouter
-      subnetFrequency: F14SurveillanceCameraBrotherhoodWashington
-
-- type: entity
-  parent: F14MachineRackCameraRouterBase
   id: F14MachineRackCameraRouterBrotherhoodMidwest
   suffix: BOS Midwest
   components:
@@ -411,16 +403,6 @@
       key_slots: !type:Container
       machine_board: !type:Container
       machine_parts: !type:Container
-
-- type: entity
-  parent: F14MachineRackTelecomsServer
-  id: F14MachineRackTelecomsServerWBOS
-  suffix: WBOS
-  components:
-  - type: ContainerFill
-    containers:
-      key_slots:
-      - F14EncryptionKeyBrotherhoodOfSteel
 
 - type: entity
   parent: F14MachineRackTelecomsServer

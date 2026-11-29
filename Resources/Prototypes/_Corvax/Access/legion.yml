@@ -54,14 +54,6 @@
   name: id-card-access-level-legion-veteran-decanus
 
 - type: accessLevel
-  id: F14CaesarLegionPriestessOfMars
-  name: id-card-access-level-legion-priestess-of-mars
-
-- type: accessLevel
-  id: F14CaesarLegionAcolyteOfMars
-  name: id-card-access-level-legion-acolyte-of-mars
-
-- type: accessLevel
   id: F14CaesarLegionOptio
   name: id-card-access-level-legion-optio
 
@@ -152,5 +144,3 @@
   - F14CaesarLegionDean
   - F14CaesarLegionVeteranDecanus
   - F14CaesarLegionCenturion
-  - F14CaesarLegionAcolyteOfMars
-  - F14CaesarLegionPriestessOfMars
