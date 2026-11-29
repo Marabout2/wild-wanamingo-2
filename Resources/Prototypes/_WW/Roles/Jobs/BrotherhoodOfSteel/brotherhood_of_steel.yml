@@ -35,8 +35,8 @@
     outerClothing: F14ClothingOuterBrotherhoodElderCoat
     hands: F14ClothingHandsGlovesCombat
     pocket1: F14BoSBrotherhoodElderKits
+    pocket2: F14WalkieTalkieBrotherhoodOfSteel # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDBrotherhoodOfSteelHolotagElder
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltBoSWebbing
   storage:
     back:
@@ -74,8 +74,8 @@
     outerClothing: F14ClothingOuterPowerArmorWashT51Elite
     hands: F14ClothingHandsGlovesCombat
     pocket1: F14BoSBrotherhoodHeadPaladinKits
+    pocket2: F14WalkieTalkieBrotherhoodOfSteel # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14HeadPaladinPipBoy
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltPaladinWebbing
   storage:
     back:
@@ -114,8 +114,8 @@
     outerClothing: F14BoSHeadKnightArmor
     hands: F14ClothingHandsGlovesCombat
     pocket1: F14BoSBrotherhoodHeadKnightKits
+    pocket2: F14WalkieTalkieBrotherhoodOfSteel # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14HeadKnightPipBoy
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltBoSCarrier
   storage:
     back:
@@ -152,7 +152,6 @@
     head: F14ClothingScribeBeret
     pocket1: F14BoSBrotherhoodHeadScribeKits
     id: F14HeadScribePipBoy
-    ears: F14ClothingHeadsetBrotherhoodOfSteelScribe
     belt: F14ClothingBeltMilitary
   storage:
     back:
@@ -187,7 +186,6 @@
     shoes: F14ClothingBootsLeatherFilled
     pocket1: F14BoSBrotherhoodScribeKits
     id: F14IDBrotherhoodOfSteelHolotagScribe
-    ears: F14ClothingHeadsetBrotherhoodOfSteelScribe
     belt: F14ClothingBeltMilitary
   storage:
     back:
@@ -226,7 +224,6 @@
     hands: F14ClothingHandsGlovesCombat
     pocket1: F14BoSBrotherhoodPaladinKits
     id: F14IDBrotherhoodOfSteelHolotagPaladin
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltPaladinWebbing
   storage:
     back:
@@ -265,7 +262,6 @@
     hands: F14ClothingHandsGlovesCombat
     pocket1: F14BoSBrotherhoodKnightKits
     id: F14IDBrotherhoodOfSteelHolotagKnight
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltBoSCarrier
   storage:
     back:
@@ -304,7 +300,6 @@
     outerClothing: F14ClothingOuterMBoSInitiateArmor
     pocket1: F14BoSBrotherhoodInitiateKits
     id: F14IDBrotherhoodOfSteelHolotagInitiate
-    ears: F14ClothingHeadsetBrotherhoodOfSteel
     belt: F14ClothingBeltMilitary
   storage:
     back:

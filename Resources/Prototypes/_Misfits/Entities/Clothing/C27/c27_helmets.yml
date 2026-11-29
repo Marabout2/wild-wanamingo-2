@@ -184,7 +184,7 @@
 # === Concrete: Combat Set ===
 
 - type: entity
-  parent: F14BaseC27HelmetCombat
+  parent: [ F14BaseC27HelmetCombat, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingC27HelmetCombatGeneric
   name: c-27 combat helmet
   description: Reinforced composite helmet for C-27 units with full-face visor and integrated optics, designed to pair with combat plating.

@@ -31,18 +31,18 @@
     head: F14ClothingHeadHatRangerHelmetFox
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformRangerV3
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsCombatFilled
     gloves: F14ClothingHandsGlovesCombat
     belt: F14ClothingBeltRevolvervetfilled
     mask: F14ClothingMaskGasRangerElite
     pocket1: F14MagazineBox4570
-    pocket2: F14NCRveteranrangerloadoutkits
+    pocket2: F14WalkieTalkieNCRRanger # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     eyes: ClothingEyesGlassesSunglasses
     outerClothing: F14ClothingOuterPowerArmorRanger
     id: F14IDBadgeNCRDesertRangerElite
   storage:
     back:
+    - F14NCRveteranrangerloadoutkits
     - F14IFAKMilitary
     - FlashlightSeclite
     - F14Binoculars
@@ -72,7 +72,6 @@
 - type: startingGear
   id: F14NCRCitizenGear
   equipment:
-    ears: F14ClothingHeadsetWastelandScrap
     jumpsuit: F14ClothingUniformJumpsuitCaravan
     back: F14ClothingBackpackHiking
     shoes: F14ClothingBootsLeather
@@ -112,7 +111,6 @@
     jumpsuit: F14ClothingUniformNCRDesert
     outerClothing: F14ClothingOuterNCREngineerVest
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     hands: F14ClothingHandsGlovesCombat
     eyes: F14ClothingEyesGlassesWelding
     id: F14IDNCRDogtagEngineer
@@ -158,9 +156,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRLTloadoutkits
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagOfficer
   storage:
     back:
@@ -196,7 +193,6 @@
     head: F14ClothingHeadHatRangerB
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformRangerV2
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsCombatFilled
     gloves: F14ClothingHandsGlovesBlackLeather
     belt: F14ClothingBeltRevolverdesertfilled
@@ -242,12 +238,11 @@
     hands: F14ClothingHandsGlovesCombat
     jumpsuit: F14ClothingOfficerUniformNCRDesert
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCR
     neck: F14ClothingNeckPinNCRSergeant1st
     belt: F14ClothingBeltNCR
     outerClothing: F14NCRCommandArmor
     pocket1: F14NCRfirstsergeantloadoutkits
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagFirstSergeant
   storage:
     back:
@@ -283,7 +278,6 @@
     jumpsuit: F14ClothingOfficerUniformNCRDesert
     outerClothing: F14NCRHeavyTrooperSalvagedPowerArmorT45
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCR
     belt: F14ClothingBeltNCR
     pocket1: F14NCRHeavyTrooperLoadoutKits
     pocket2: RadioHandheld
@@ -323,10 +317,9 @@
     jumpsuit: F14ClothingOfficerUniformNCRDesert
     outerClothing: F14NCRHeavyTrooperLeadPowerArmorT51
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCR
     belt: F14ClothingBeltNCR
     pocket1: F14NCRHeavyTrooperLeadLoadoutKits
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagWS
   storage:
     back:
@@ -370,12 +363,12 @@
     neck: F14ClothingNeckPinNCRLtColonel
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRcaptainloadoutkits
-    pocket2: BoxFolderClipboard
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagltcol
   storage:
     back:
+    - BoxFolderClipboard
     - F14IFAKMilitary
     - RadioHandheld
 
@@ -414,7 +407,6 @@
     pocket1: F14NCRMPinvestigatorKits
     hands: F14ClothingHandsGlovesCombat
     id: F14IDNCRDogtagMPInvestigator
-    ears: F14ClothingHeadsetNCR
     eyes: ClothingEyesGlassesSunglasses
 
 - type: job
@@ -456,9 +448,8 @@
     neck: F14ClothingNeckPinNCRMajor
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRcaptainloadoutkits
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagMajor
   storage:
     back:
@@ -499,8 +490,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRMPKitSet
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagMPCaptain
   storage:
     back:
@@ -543,7 +534,6 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRMPKitSet
     id: F14IDNCRDogtagMPRecruit
   storage:
@@ -587,8 +577,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRMPKitSet
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagMPSergeant
   storage:
     back:
@@ -658,7 +648,6 @@
     jumpsuit: F14ClothingUniformNCRDesert
     outerClothing: F14NCREnhancedVest
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     neck: F14ClothingNeckPinNCRPrivate1st
     belt: F14ClothingBeltNCR
     id: F14IDNCRDogtagPrivateFirstClass
@@ -705,8 +694,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
-    pocket2: F14NCRMPKitSet
+    pocket1: F14NCRMPKitSet
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagProvost
   storage:
     back:
@@ -743,7 +732,6 @@
   equipment:
     jumpsuit: F14ClothingUniformRangerPatrol
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCRRanger
     belt: F14ClothingBeltRevolverdesertfilled
     eyes: ClothingEyesGlassesSunglasses
     neck: F14ClothingNeckCloakRangerPoncho
@@ -787,7 +775,6 @@
     head: F14ClothingHeadHatRanger
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformRangerV1
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsLeather
     belt: F14ClothingBeltRevolverdesertfilled
     pocket1: F14MagazineBox4570
@@ -829,7 +816,6 @@
     jumpsuit: F14ClothingUniformNCRDesert
     outerClothing: F14ClothingOuterNCRVestDesert
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     neck: F14ClothingNeckPinNCRPrivate
     belt: F14ClothingBeltNCR
     id: F14IDNCRDogtagSoldier
@@ -869,12 +855,11 @@
     hands: F14ClothingHandsGlovesCombat
     jumpsuit: F14ClothingOfficerUniformNCRDesert
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCR
     neck: F14ClothingNeckPinNCRSergeant1st
     belt: F14ClothingBeltNCR
     outerClothing: F14NCREliteCombatArmor
     pocket1: F14NCRstaffsergeantloadoutkits
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagStaffSergeant
   storage:
     back:
@@ -907,7 +892,6 @@
 - type: startingGear
   id: F14NCRTraderGear
   equipment:
-    ears: F14ClothingHeadsetWastelandScrap
     jumpsuit: F14ClothingUniformJumpsuitMerchant
     back: F14ClothingBackpackHiking
     shoes: F14ClothingShoesBlack
@@ -953,7 +937,6 @@
     hands: F14ClothingHandsGlovesCombat
     belt: F14ClothingBeltNCR
     eyes: F14ClothingEyesGlassesPilot
-    ears: F14ClothingHeadsetNCR
     pocket1: F14NCRLTloadoutkits
     pocket2: RadioHandheld
     id: F14IDNCRDogtagOfficer
@@ -992,16 +975,16 @@
     head: F14ClothingHeadHatRangerHelmetElite
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformRangerVeteran
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsCombatMK2Filled
     gloves: F14ClothingHandsGlovesCombat
     belt: F14ClothingBeltRevolvervetfilled
     mask: F14ClothingMaskGasRangerElite
     pocket1: F14MagazineBox4570
-    pocket2: FlashlightSeclite
+    pocket2: F14WalkieTalkieNCRRanger # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     eyes: ClothingEyesGlassesSunglasses
     outerClothing: F14ClothingOuterRangerElite
     id: F14IDBadgeNCRDesertRangerChief
   storage:
     back:
+    - FlashlightSeclite
     - F14IFAKMilitary

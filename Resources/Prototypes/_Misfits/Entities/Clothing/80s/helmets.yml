@@ -1,7 +1,7 @@
 # Ported from Misfits (https://github.com/Misfit-Sanctuary/nuclear-14): Resources/Prototypes/_Misfits/Entities/Clothing/80s/helmets.yml
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14ClothingHeadBikeHelmet
   name: spiked motorcycle helmet
   description: A spiked bike helmet that makes you look like a psychopath, painted in blue just like the 80s sign.

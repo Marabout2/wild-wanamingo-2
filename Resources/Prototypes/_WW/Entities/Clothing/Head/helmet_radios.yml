@@ -1,0 +1,73 @@
+# WW (2026-11-28): built-in helmet radios (team removal list, batch 5).
+# Most roles lost their earpieces; combat helmets and ranger helmets carry the radio instead.
+# These are add-on parents: list one next to a helmet's normal parent, e.g. parent: [F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioCommon].
+# Only one of them per helmet, they all fill the same key slots.
+
+# Wasteland common channel, with a spare unlocked slot so a player can add their faction key.
+- type: entity
+  abstract: true
+  id: F14HelmetRadioCommon
+  components:
+  - type: Headset
+    requiredSlot: HEAD
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keySlots: 2
+
+- type: entity
+  abstract: true
+  id: F14HelmetRadioNCR
+  components:
+  - type: Headset
+    requiredSlot: HEAD
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyNCR
+      - F14EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keysUnlocked: false
+
+- type: entity
+  abstract: true
+  id: F14HelmetRadioNCRRanger
+  components:
+  - type: Headset
+    requiredSlot: HEAD
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyNCR
+      - F14EncryptionKeyNCRRangers
+      - F14EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keysUnlocked: false
+
+- type: entity
+  abstract: true
+  id: F14HelmetRadioEnclave
+  components:
+  - type: Headset
+    requiredSlot: HEAD
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyEnclave
+      - F14EncryptionKeyWastelandGlobal
+  - type: EncryptionKeyHolder
+    keysUnlocked: false

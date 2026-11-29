@@ -47,7 +47,6 @@
   id: F14WastelanderGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitRags
-    ears: F14ClothingHeadsetWastelandScrap
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingShoesRags
     id: F14ClothingNeckDogtags

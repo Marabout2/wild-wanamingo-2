@@ -1,0 +1,114 @@
+# WW (2026-11-28): faction leaders' walkie-talkies (team removal list, batch 5).
+# Most roles lost their earpieces; leaders carry one of these instead. It works clipped to the belt or in a pocket
+# (HeadsetComponent requiredSlot is a flag set, see the WW Change in SharedHeadsetSystem). Keys match the old earpieces.
+
+- type: entity
+  abstract: true
+  parent: BaseItem
+  id: F14WalkieTalkieBase
+  name: walkie-talkie
+  description: A battered handheld radio. It works clipped to a belt or tucked in a pocket.
+  components:
+  - type: Sprite
+    sprite: MojaveSun/Objects/Devices/handradio.rsi
+    state: icon
+  - type: Item
+    size: Small
+    sprite: MojaveSun/Objects/Devices/handradio.rsi
+    storedSprite:
+      sprite: MojaveSun/Objects/Devices/handradio.rsi
+      state: icon
+    heldPrefix: null
+  - type: Clothing
+    quickEquip: false
+    slots:
+    - belt
+    - pocket
+  - type: Headset
+    requiredSlot:
+    - POCKET
+    - BELT
+  - type: ContainerContainer
+    containers:
+      key_slots: !type:Container
+  - type: EncryptionKeyHolder
+    keysUnlocked: false
+  - type: StaticPrice
+    price: 150
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieNCR
+  name: NCR walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyNCR
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieNCRRanger
+  name: NCR Ranger walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyNCR
+      - F14EncryptionKeyNCRRangers
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieLegion
+  name: Legion walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyLegion
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieBrotherhoodOfSteel
+  name: Brotherhood walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyBrotherhoodOfSteel
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieFollowers
+  name: Followers walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyFollowers
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieTown
+  name: town walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyWastelandGlobal
+
+- type: entity
+  parent: F14WalkieTalkieBase
+  id: F14WalkieTalkieEnclave
+  name: Enclave walkie-talkie
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - F14EncryptionKeyEnclave
+      - F14EncryptionKeyWastelandGlobal

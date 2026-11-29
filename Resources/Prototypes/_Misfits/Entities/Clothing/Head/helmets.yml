@@ -1,7 +1,7 @@
 # Ported from Misfits (https://github.com/Misfit-Sanctuary/nuclear-14): Resources/Prototypes/_Misfits/Entities/Clothing/Head/helmets.yml, Resources/Prototypes/_Nuclear14/Entities/Clothing/Head/helmets.yml
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14FalloutNCRmilitarypoliceHelmet
   name: NCR Military Police Helmet
   description: A helmet worn by the NCR Military Police.
@@ -51,7 +51,7 @@
     sprite: Misfits/Clothing/Head/redbandana.rsi
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14ClothingHeadRadstagHelmet
   name: radstag ritual skull helmet
   description: A radstag skull headdress, painted and draped in heavy leather.
@@ -139,7 +139,7 @@
         Piercing: 0.95
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14ClothingHeadKhanFullHelmet
   name: khan full helmet
   description: A Khan helmet modified with steel horns and a full guard comprised of red sunglass lenses and a thick metal plate to conceal the lower face.
@@ -150,7 +150,7 @@
     sprite: Misfits/Clothing/Head/khanfullhelmet.rsi
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: [ F14ClothingHeadHatCombatHelmetBase, F14HelmetRadioNCR ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatNCRCombatHelmet
   name: NCR combat helmet
   description: A combat helmet painted in New California Republic standard tan.

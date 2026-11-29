@@ -1213,7 +1213,7 @@
         Heat: 0.91
 
 - type: entity
-  parent: ClothingHeadBase
+  parent: [ ClothingHeadBase, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadMS13Combat
   name: combat helmet
   description: A standard pre-war combat helmet. Good overall protection.
@@ -1231,7 +1231,7 @@
         Heat: 0.95
 
 - type: entity
-  parent: ClothingHeadBase
+  parent: [ ClothingHeadBase, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadMS13CombatAdvanced
   name: advanced combat helmet
   description: An advanced combat helmet offering even better protection.
@@ -1442,7 +1442,7 @@
     sprite: MojaveSun/Clothing/Head/spacehelmet.rsi
 
 - type: entity
-  parent: ClothingHeadBase
+  parent: [ ClothingHeadBase, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadMS13EliteriotRanger
   name: NCR Ranger elite helmet # WW Change - Desert Rangers renamed to NCR
   description: An advanced and intimidating helmet used by equally intimidating and skilled Elite NCR Rangers.

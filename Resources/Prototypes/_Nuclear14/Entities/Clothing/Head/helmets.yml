@@ -125,9 +125,11 @@
     slots:
     - Hair
 
+# WW Change - stats-only base: hats built on the combat helmet (skull helms, khan helmet, ...) don't get its radio
 - type: entity
+  abstract: true
   parent: F14ClothingHeadHatBaseHelmetMetal
-  id: F14ClothingHeadHatCombatHelmet
+  id: F14ClothingHeadHatCombatHelmetBase
   name: combat helmet
   description: A ballistic helmet of the pre-war era.
   components:
@@ -145,6 +147,12 @@
     priceMultiplier: 0.5
 
 - type: entity
+  parent: [ F14ClothingHeadHatCombatHelmetBase, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
+  id: F14ClothingHeadHatCombatHelmet
+  name: combat helmet
+  description: A ballistic helmet of the pre-war era.
+
+- type: entity
   parent: F14ClothingHeadHatCombatHelmet
   id: F14ClothingHeadHatCombatHelmetCargo
   name: combat helmet
@@ -160,7 +168,7 @@
     priceMultiplier: 0
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatCombatHelmetMK2
   name: combat helmet MK2
   description: An advanced ballistic helmet of the pre-war era.
@@ -422,7 +430,7 @@
     slots: []
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmet
   name: desert combat helmet
   description: A helmet offering advanced protection, this one is commonly used by Rangers.
@@ -450,7 +458,7 @@
     - HidesHair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetDesert
   name: NCR ranger riot helmet # WW Change - Desert Rangers renamed to NCR
   description: A U.S. Marine Corps riot helmet, refitted for the NCR Rangers.
@@ -464,7 +472,7 @@
     - HidesHair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetPrice
   name: spider riot combat helmet
   description: A customised riot helmet reminiscient of the more advanced riot helmets found in the Divide, sporting purple lenses over the traditional red or green and a pair of red fangs painted over the respirator. The back of the helmet has a the face of an albino spider painted over it.
@@ -478,7 +486,7 @@
     - HidesHair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetElite
   name: elite riot combat helmet
   description: An old combat helmet seen in the Divide, repurposed for higher-ranking Rangers.
@@ -505,7 +513,7 @@
     - Hair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetEliteOld
   name: worn elite riot combat helmet
   description: Worn riot helmet from before the war. Faded by time and use, this helmet still sees use as a form of protection for the law bringers of the New California Republic.
@@ -532,7 +540,7 @@
     - Hair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetFox
   name: fox riot combat helmet
   description: A customized and well-worn helmet of riot gear with parts of the suit reinforced with leather armor and slain Centurion armor pieces by the wearer. A sniper's veil is wrapped around the neck.
@@ -546,7 +554,7 @@
     - HidesHair
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioNCRRanger ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatRangerHelmetModif
   name: modified riot combat helmet
   description: A thicker than average helmet worn by rangers out in the field.
@@ -629,7 +637,7 @@
 # Canadian mounties
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioCommon ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatHelmetRCMP
   name: RCMP combat helmet
   description: An simple combat helmet painted in black.
@@ -793,7 +801,7 @@
       lastVisibility: 0.1
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14Clothingkingoftherats
   name: Crown of the Rat King
   description: I care not for Elders, Officers, Shamans, nor Politicians. There is one in the North who is truly worthy of a crown.
@@ -822,7 +830,7 @@
     size: Normal
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14ClothingHeadHatEdlerSkullhelm
   name: elders skull helmet
   description: The skull of a mighty beast, worn as a trophy.
@@ -840,7 +848,7 @@
     size: Normal
 
 - type: entity
-  parent: F14ClothingHeadHatCombatHelmet
+  parent: F14ClothingHeadHatCombatHelmetBase # WW Change - stats only, no radio
   id: F14ClothingHeadHatEldersDamagedSkullHelm
   name: elders skull helmet
   description: The skull of a mighty beast, damaged from the battle but still a great trophy.

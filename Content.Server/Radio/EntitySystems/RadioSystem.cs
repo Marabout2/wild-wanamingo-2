@@ -102,6 +102,9 @@ public sealed partial class RadioSystem : SharedRadioSystem
         var hasActiveServer = HasActiveServer(sourceMapId, channel.ID);
         var sourceServerExempt = _exemptQuery.HasComp(radioSource);
 
+        // WW Change - one copy per person, even when they carry two radios on the channel (helmet + walkie-talkie)
+        var headsetWearers = new HashSet<EntityUid>();
+
         var radioQuery = EntityQueryEnumerator<ActiveRadioComponent, TransformComponent>();
         while (canSend && radioQuery.MoveNext(out var receiver, out var radio, out var transform))
         {
@@ -125,6 +128,12 @@ public sealed partial class RadioSystem : SharedRadioSystem
             RaiseLocalEvent(ref attemptEv);
             RaiseLocalEvent(receiver, ref attemptEv);
             if (attemptEv.Cancelled)
+                continue;
+
+            // WW Change - skip a second worn radio on the same person
+            if (HasComp<HeadsetComponent>(receiver)
+                && transform.ParentUid.IsValid()
+                && !headsetWearers.Add(transform.ParentUid))
                 continue;
 
             // send the message

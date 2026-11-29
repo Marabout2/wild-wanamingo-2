@@ -56,7 +56,7 @@
 # Standalone spawnable prototype. Inherits MK2 helmet stats from F14ClothingHeadHatBaseHelmetMK2 parent.
 
 - type: entity
-  parent: F14ClothingHeadHatBaseHelmetMK2
+  parent: [ F14ClothingHeadHatBaseHelmetMK2, F14HelmetRadioEnclave ] # WW Change - built-in helmet radio (batch 5)
   id: F14ClothingHeadHatEnclaveCombatHelmet
   name: Enclave combat helmet # WW Change - U.S. Army renamed to Enclave
   description: A pre-war Enclave issue combat helmet. Protects against most battlefield threats. # WW Change - U.S. Army renamed to Enclave

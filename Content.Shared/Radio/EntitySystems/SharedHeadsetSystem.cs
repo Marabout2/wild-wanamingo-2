@@ -31,7 +31,8 @@ public abstract class SharedHeadsetSystem : EntitySystem
 
     protected virtual void OnGotEquipped(EntityUid uid, HeadsetComponent component, GotEquippedEvent args)
     {
-        component.IsEquipped = args.SlotFlags.HasFlag(component.RequiredSlot);
+        // WW Change - any of the required slots counts, so a walkie-talkie can work in a pocket or on the belt
+        component.IsEquipped = (args.SlotFlags & component.RequiredSlot) != SlotFlags.NONE;
         Dirty(uid, component);
     }
 

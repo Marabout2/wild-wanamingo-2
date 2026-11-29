@@ -31,11 +31,11 @@
   id: F14TownMayorGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitCheckered
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingShoesBrown
     id: F14IDBadgeTownMayor
     pocket1: RadioHandheld
+    pocket2: F14WalkieTalkieTown # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
   storage:
     back:
     - F14SurvivalKitWastelander
@@ -72,15 +72,15 @@
   id: F14TownSheriffGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTownGuardLight
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackSatchelMilitary
     shoes: F14ClothingBootsLeatherFilled
     id: F14IDBadgeTownSheriff
     belt: F14ClothingBeltRevolverWildWhisper
     pocket1: F14TownGuardKits
-    pocket2: Handcuffs
+    pocket2: F14WalkieTalkieTown # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
   storage:
     back:
+    - Handcuffs
     - F14SurvivalKitWastelander
 
 - type: job
@@ -113,7 +113,6 @@
   id: F14TownDeputyGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTownGuard
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackSatchelMilitary
     shoes: F14ClothingBootsLeatherFilled
     id: F14IDBadgeTownDeputy
@@ -161,7 +160,6 @@
   equipment:
     head: ClothingHeadHatTophat
     jumpsuit: F14ClothingUniformJumpsuitBartenderAlt
-    ears: F14ClothingHeadsetTown
     outerClothing: F14ClothingOuterLeatherArmor
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingBootsLeather
@@ -193,7 +191,6 @@
   id: F14FarmerGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitBrahminFarmer
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingBootsLeather
     outerClothing: ClothingOuterApronBotanist
@@ -232,7 +229,6 @@
   id: F14TownMechanicGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitMechanic
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingShoesBlack
     id: F14IDPassportTownMechanic
@@ -272,7 +268,6 @@
   id: F14TownShopkeeperGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitMerchant
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackHiking
     shoes: F14ClothingShoesBlack
     id: F14IDShopkeeperTown
@@ -327,7 +322,6 @@
   id: F14TownspersonGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitSettlerRags
-    ears: F14ClothingHeadsetTown
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingShoesBlack
     id: F14IDPassportTownsfolk

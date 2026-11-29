@@ -36,19 +36,19 @@
     head: F14ClothingHeadHatRangerHelmetDesert
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformRangerVeteran
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsCombatFilled
     gloves: F14ClothingHandsGlovesCombat
     belt: F14ClothingBeltRevolvervetfilled
     mask: F14ClothingMaskGasRiot
     pocket1: F14MagazineBox4570
-    pocket2: F14KitSelectRangerVeteran
+    pocket2: F14WalkieTalkieNCRRanger # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     eyes: ClothingEyesGlassesSunglasses
     outerClothing: F14ClothingOuterVetRangerRiotArmor
     id: F14NCRVeteranRangerPipboy
     neck: F14ClothingNeckRangerDuster
   storage:
     back:
+    - F14KitSelectRangerVeteran
     - F14IFAKMilitary
     - FlashlightSeclite
     - F14Binoculars
@@ -83,7 +83,6 @@
     head: F14ClothingHeadHatNCRPatrolRangerCampaign
     back: F14ClothingBackpackMilitary
     jumpsuit: F14ClothingUniformNCRPatrolRanger
-    ears: F14ClothingHeadsetNCRRanger
     shoes: F14ClothingBootsLeather
     belt: F14ClothingBeltRevolverdesertfilled
     gloves: F14ClothingHandsGlovesBlackLeather

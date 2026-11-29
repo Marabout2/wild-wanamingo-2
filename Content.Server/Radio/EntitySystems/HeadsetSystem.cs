@@ -1,4 +1,5 @@
 using Content.Shared.Chat;
+using Content.Shared.Inventory;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Radio;
 using Content.Shared.Radio.Components;
@@ -12,6 +13,7 @@ public sealed partial class HeadsetSystem : SharedHeadsetSystem
 {
     [Dependency] private INetManager _netMan = default!;
     [Dependency] private RadioSystem _radio = default!;
+    [Dependency] private InventorySystem _inventory = default!; // WW Change
 
     public override void Initialize()
     {
@@ -44,13 +46,61 @@ public sealed partial class HeadsetSystem : SharedHeadsetSystem
 
     private void OnSpeak(EntityUid uid, WearingHeadsetComponent component, EntitySpokeEvent args)
     {
-        if (args.Channel != null
-            && TryComp(component.Headset, out EncryptionKeyHolderComponent? keys)
-            && keys.Channels.Contains(args.Channel.ID))
+        if (args.Channel == null)
+            return;
+
+        // WW Change - use whichever worn radio carries the channel (helmet radio, earpiece or walkie-talkie)
+        var headset = HasChannel(component.Headset, args.Channel.ID)
+            ? component.Headset
+            : FindWornHeadset(uid, null, args.Channel.ID);
+
+        if (headset is not { } source)
+            return;
+
+        _radio.SendRadioMessage(uid, args.Message, args.Channel, source);
+        args.Channel = null; // prevent duplicate messages from other listeners.
+    }
+
+    // WW Change - helpers so a person can carry more than one radio
+    private bool HasChannel(EntityUid headset, string channel)
+    {
+        return TryComp(headset, out HeadsetComponent? comp)
+               && comp.Enabled
+               && comp.IsEquipped
+               && TryComp(headset, out EncryptionKeyHolderComponent? keys)
+               && keys.Channels.Contains(channel);
+    }
+
+    /// <summary>
+    /// Finds another worn, switched-on radio on <paramref name="wearer"/>, optionally one carrying <paramref name="channel"/>.
+    /// </summary>
+    private EntityUid? FindWornHeadset(EntityUid wearer, EntityUid? excluding, string? channel = null)
+    {
+        var slots = _inventory.GetSlotEnumerator(wearer);
+        while (slots.NextItem(out var item))
         {
-            _radio.SendRadioMessage(uid, args.Message, args.Channel, component.Headset);
-            args.Channel = null; // prevent duplicate messages from other listeners.
+            if (item == excluding
+                || !TryComp(item, out HeadsetComponent? comp)
+                || !comp.Enabled
+                || !comp.IsEquipped)
+                continue;
+
+            if (channel == null || HasChannel(item, channel))
+                return item;
         }
+
+        return null;
+    }
+
+    private void HandOffWearing(EntityUid wearer, EntityUid removed)
+    {
+        if (!TryComp(wearer, out WearingHeadsetComponent? wearing) || wearing.Headset != removed)
+            return;
+
+        if (FindWornHeadset(wearer, removed) is { } other)
+            wearing.Headset = other;
+        else
+            RemComp<WearingHeadsetComponent>(wearer);
     }
 
     protected override void OnGotEquipped(EntityUid uid, HeadsetComponent component, GotEquippedEvent args)
@@ -67,7 +117,7 @@ public sealed partial class HeadsetSystem : SharedHeadsetSystem
     {
         base.OnGotUnequipped(uid, component, args);
         RemComp<ActiveRadioComponent>(uid);
-        RemComp<WearingHeadsetComponent>(args.EquipTarget);
+        HandOffWearing(args.EquipTarget, uid); // WW Change - keep any other worn radio working
     }
 
     public void SetEnabled(EntityUid uid, bool value, HeadsetComponent? component = null)
@@ -86,7 +136,7 @@ public sealed partial class HeadsetSystem : SharedHeadsetSystem
             RemCompDeferred<ActiveRadioComponent>(uid);
 
             if (component.IsEquipped)
-                RemCompDeferred<WearingHeadsetComponent>(Transform(uid).ParentUid);
+                HandOffWearing(Transform(uid).ParentUid, uid); // WW Change - keep any other worn radio working
         }
         else if (component.IsEquipped)
         {

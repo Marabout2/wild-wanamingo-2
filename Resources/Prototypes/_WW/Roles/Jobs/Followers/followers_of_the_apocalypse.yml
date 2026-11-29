@@ -37,10 +37,10 @@
     shoes: F14ClothingBootsLeather
     neck: ClothingNeckStethoscope
     id: F14IDFollowerHead
-    ears: F14ClothingHeadsetFollowers
     outerClothing: F14ClothingOuterCoatFollowerLab
     belt: F14ClothingBeltMedicalFilled
-    pocket2: F14HandheldHealthAnalyzer
+    pocket1: F14HandheldHealthAnalyzer
+    pocket2: F14WalkieTalkieFollowers # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     head: ClothingHeadHatBeretMedic
 
 - type: job
@@ -77,10 +77,10 @@
     shoes: F14ClothingBootsLeather
     neck: ClothingNeckStethoscope
     id: F14IDFollowerHead
-    ears: F14ClothingHeadsetFollowers
     outerClothing: F14ClothingOuterCoatFollowerLab
     belt: F14ClothingBeltMedicalFilled
-    pocket2: F14HandheldHealthAnalyzer
+    pocket1: F14HandheldHealthAnalyzer
+    pocket2: F14WalkieTalkieFollowers # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     head: ClothingHeadHatBeretMedic
 
 - type: job
@@ -116,7 +116,6 @@
     shoes: F14ClothingBootsLeather
     neck: ClothingNeckStethoscope
     id: F14IDFollowerDoctor
-    ears: F14ClothingHeadsetFollowers
     outerClothing: F14ClothingOuterCoatFollowerLab
     belt: F14ClothingBeltMedicalFilled
     pocket2: F14HandheldHealthAnalyzer
@@ -152,7 +151,6 @@
     back: F14ClothingBackpackSatchelMilitary
     shoes: F14ClothingBootsLeatherFilled
     id: F14IDFollowerGuard
-    ears: F14ClothingHeadsetFollowers
     outerClothing: F14ClothingOuterCoatFollowersArmored
     belt: F14ClothingBelt10mmfilled
     pocket1: Handcuffs
@@ -197,7 +195,6 @@
     shoes: F14ClothingBootsLeather
     neck: ClothingNeckStethoscope
     id: F14IDFollowerVolunteer
-    ears: F14ClothingHeadsetFollowers
     belt: ClothingBeltMedicalFilled
     pocket1: F14HandheldHealthAnalyzer
     pocket2: Brutepack

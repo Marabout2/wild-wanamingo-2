@@ -42,8 +42,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14KitNCRBaseCommander
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14NCRCommanderPipboy
   storage:
     back:
@@ -87,9 +87,8 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14KitNCRPlatoonLeader
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagOfficer
   storage:
     back:
@@ -126,7 +125,6 @@
     outerClothing: F14ClothingOuterCoatFollowersArmored
     back: F14ClothingBackpackNCR
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     belt: F14ClothingBeltNCR
     id: F14IDNCRDogtagDoctorSenior
     pocket2: F14KitNCRDoctor
@@ -170,7 +168,6 @@
     shoes: F14ClothingBootsCombatFilled
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
-    ears: F14ClothingHeadsetNCR
     pocket1: F14KitNCRQuartermaster
     pocket2: RadioHandheld
     id: F14IDNCRDogtagNCRRO
@@ -209,11 +206,10 @@
     hands: F14ClothingHandsGlovesCombat
     jumpsuit: F14ClothingOfficerUniformNCRDesert
     shoes: F14ClothingBootsCombatFilled
-    ears: F14ClothingHeadsetNCR
     belt: F14ClothingBeltNCR
     outerClothing: F14NCRHeavyCombatArmor
     pocket1: F14KitNCRSquadLeader
-    pocket2: RadioHandheld
+    pocket2: F14WalkieTalkieNCR # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
     id: F14IDNCRDogtagNCO
   storage:
     back:
@@ -251,7 +247,6 @@
     jumpsuit: F14ClothingUniformNCRDesert
     outerClothing: F14NCRPouchedCombatArmor
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     belt: F14ClothingBeltNCR
     pocket1: F14KitSelectNCRWeaponSpecialist
     id: F14IDNCRDogtagWS
@@ -290,7 +285,6 @@
     outerClothing: F14ClothingOuterCoatFollowersArmored
     back: F14ClothingBackpackNCR
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     head: F14ClothingHeadHatNCRBeretMedic
     belt: F14ClothingBeltNCR
     id: F14IDNCRDogtagDoctor
@@ -329,7 +323,6 @@
     back: F14ClothingBackpackNCR
     jumpsuit: F14ClothingUniformNCRDesert
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     pocket1: F14KitNCRTrooper
     id: F14IDNCRDogtag
   storage:
@@ -369,7 +362,6 @@
     back: F14ClothingBackpackNCR
     jumpsuit: F14ClothingUniformNCRDesert
     shoes: F14ClothingBootsLeatherFilled
-    ears: F14ClothingHeadsetNCR
     pocket1: F14KitSelectNCRGarrison
     id: F14IDNCRDogtag
   storage:
