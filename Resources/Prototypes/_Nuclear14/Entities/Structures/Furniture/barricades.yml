@@ -212,6 +212,7 @@
   - type: CollisionWake # not sure this is needed
     enabled: false
   - type: Slippery
+    staminaDamage: 0 # WW Change - team list: barbed wire doesn't drain stamina (slips default to 25)
     slipSound:
       path: /Audio/Effects/fence_rattle1.ogg
     slipData:

@@ -319,7 +319,7 @@
     wideAnimationRotation: -135
     damage:
       types:
-        Piercing: 18
+        Piercing: 26 # WW Change - team list: ice pick hit too weakly (was 18)
     angle: 0
     animation: WeaponArcThrust
     soundHit:
@@ -446,6 +446,11 @@
           tags:
           - F14KatanaBlack
           - F14KatanaRed
+  # WW Change - declare the slot container up front (like Wizden's ClothingSlotBase): ItemMapper reads the containers
+  # on ComponentInit, before ItemSlots would create it, and spawning the sheath threw.
+  - type: ContainerContainer
+    containers:
+      item: !type:ContainerSlot
   - type: ItemMapper
     mapLayers:
       sheath-katana:

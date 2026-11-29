@@ -71,7 +71,7 @@
     graph: F14BarbedWire
     node: loose
 
-# Wire strung between wooden posts: a fence. Bullets and sight go through, people don't.
+# Wire strung between wooden posts: a fence. Bullets and sight go through, people don't, and leaning on it cuts.
 - type: entity
   parent: BaseStructure
   id: F14BarbedWireFence
@@ -127,13 +127,19 @@
           bounds: "-0.5,-0.5,0.5,0.5"
         mask:
         - FullTileMask
-        layer: # like the chainlink fence: blocks movement, not bullets or sight
-        - Impassable
+        layer: # blocks movement, not bullets or sight
+        # WW Change - team list: no Impassable layer, so bullets (mask Impassable + BulletImpassable) fly through
+        # instead of chewing the fence up
         - HighImpassable
         - MidImpassable
         - LowImpassable
         - InteractImpassable
         density: 100
+  # WW Change - team list: touching the fence hurts
+  - type: DamageContacts
+    damage:
+      types:
+        Piercing: 3
   - type: InteractionPopup
     interactSuccessString: fence-rattle-success
     messagePerceivedByOthers: fence-rattle-success

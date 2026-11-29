@@ -517,6 +517,7 @@
   parent: F14DecorFloorSkeleton
   id: F14Cross
   name: wooden cross
+  description: A rough wooden cross. Someone could be lashed to it. # WW Change - usable as a crucifix (team list, batch 6)
   components:
   - type: Sprite
     sprite: MojaveSun/Structures/Decoration/cross.rsi
@@ -525,6 +526,15 @@
   - type: Icon
     sprite: MojaveSun/Structures/Decoration/cross.rsi
     state: cross
+  # WW Change - team list: the cross works as a crucifix. Drag someone onto it to lash them up, standing, in front of the
+  # beam. Clicking it doesn't strap yourself on.
+  - type: Strap
+    position: Stand
+    buckleOffset: 0, 0.4
+    modifyBuckleDrawDepth: false
+    buckleOnInteractHand: false
+    buckleDoafterTime: 4
+  - type: InteractionOutline
 
 - type: entity
   parent: F14DecorFloorSkeleton

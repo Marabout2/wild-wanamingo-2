@@ -25,6 +25,9 @@ public sealed partial class ExplosionOverlaySystem : EntitySystem
 
         SubscribeLocalEvent<ExplosionVisualsComponent, ComponentInit>(OnExplosionInit);
         SubscribeLocalEvent<ExplosionVisualsComponent, ComponentRemove>(OnCompRemove);
+        // WW Change - when the explosion entity is deleted, its textures component can go before the visuals one, so
+        // OnCompRemove never found the light and every explosion left a glowing ExplosionLight behind.
+        SubscribeLocalEvent<ExplosionVisualsTexturesComponent, ComponentRemove>(OnTexturesRemove);
         SubscribeLocalEvent<ExplosionVisualsComponent, ComponentHandleState>(OnExplosionHandleState);
         _overlayMan.AddOverlay(new ExplosionOverlay(_appearance));
     }
@@ -47,6 +50,13 @@ public sealed partial class ExplosionOverlaySystem : EntitySystem
         component.ExplosionType = state.ExplosionType;
         component.SpaceMatrix = state.SpaceMatrix;
         component.SpaceTileSize = state.SpaceTileSize;
+    }
+
+    // WW Change - see the subscription above
+    private void OnTexturesRemove(EntityUid uid, ExplosionVisualsTexturesComponent component, ComponentRemove args)
+    {
+        if (component.LightEntity.IsValid() && !Deleted(component.LightEntity))
+            QueueDel(component.LightEntity);
     }
 
     private void OnCompRemove(EntityUid uid, ExplosionVisualsComponent component, ComponentRemove args)
