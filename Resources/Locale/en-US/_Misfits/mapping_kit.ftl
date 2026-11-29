@@ -33,7 +33,8 @@ chat-radio-wasteland-global = Wasteland
 chat-radio-eighties = Eighties
 chat-radio-vault-common = Vault
 chat-radio-bos = BoS
-chat-radio-enclave = US Army
+# WW Change - U.S. Army renamed to Enclave
+chat-radio-enclave = Enclave
 chat-radio-ncr = NCR
 chat-radio-osi = OSI
 chat-radio-ncr-rangers = NCR Rangers

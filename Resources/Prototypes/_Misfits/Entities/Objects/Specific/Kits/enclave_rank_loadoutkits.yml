@@ -2,7 +2,7 @@
 
 - type: entity
   id: F14EnclaveOfficerloadoutkits
-  name: Undecided U.S. Army Officer Loadout Kit
+  name: Undecided Enclave Officer Loadout Kit # WW Change - U.S. Army renamed to Enclave
   parent: F14BaseLoadoutKit
   components:
   - type: Sprite
@@ -19,7 +19,7 @@
 
 - type: entity
   id: F14EnclaveSoldierloadoutkits
-  name: Undecided U.S. Army Soldier Loadout Kit
+  name: Undecided Enclave Soldier Loadout Kit # WW Change - U.S. Army renamed to Enclave
   parent: F14BaseLoadoutKit
   components:
   - type: Sprite
@@ -36,7 +36,7 @@
 
 - type: entity
   id: F14EnclaveScientistloadoutkits
-  name: Undecided U.S. Army Scientist Loadout Kit
+  name: Undecided Enclave Scientist Loadout Kit # WW Change - U.S. Army renamed to Enclave
   parent: F14BaseLoadoutKit
   components:
   - type: Sprite
@@ -145,7 +145,7 @@
   id: F14KitEnclaveCommandLaser
   name: command laser kit
   parent: F14KitBase
-  description: A crate containing officer-grade laser weaponry, signaling tools, and sustain items for a U.S. Army commander.
+  description: A crate containing officer-grade laser weaponry, signaling tools, and sustain items for an Enclave commander. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: pointman
@@ -173,7 +173,7 @@
   id: F14KitEnclaveCommandShock
   name: command shock kit
   parent: F14KitBase
-  description: A crate containing heavier command gear for a U.S. Army officer leading an aggressive push.
+  description: A crate containing heavier command gear for an Enclave officer leading an aggressive push. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: rifleman
@@ -200,7 +200,7 @@
   id: F14KitEnclaveCommandPlasma
   name: command plasma kit
   parent: F14KitBase
-  description: A crate containing compact plasma arms and battlefield control tools for a U.S. Army officer.
+  description: A crate containing compact plasma arms and battlefield control tools for an Enclave officer. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: marksman
@@ -228,7 +228,7 @@
   id: F14KitEnclaveRifleman
   name: trooper rifleman kit
   parent: F14KitBase
-  description: A crate containing a dependable U.S. Army line trooper package built around a recharger rifle and field sustain.
+  description: A crate containing a dependable Enclave line trooper package built around a recharger rifle and field sustain. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: rifleman
@@ -252,7 +252,7 @@
   id: F14KitEnclaveShocktrooper
   name: trooper shock kit
   parent: F14KitBase
-  description: A crate containing an aggressive U.S. Army assault package for breaching and overrunning resistance.
+  description: A crate containing an aggressive Enclave assault package for breaching and overrunning resistance. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: gunner
@@ -280,7 +280,7 @@
   id: F14KitEnclaveSuppressor
   name: trooper suppressor kit
   parent: F14KitBase
-  description: A crate containing automatic laser arms and grenades for U.S. Army suppression and controlled advances.
+  description: A crate containing automatic laser arms and grenades for Enclave suppression and controlled advances. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: marksman
@@ -306,7 +306,7 @@
   id: F14KitEnclaveFieldResearch
   name: field research kit
   parent: F14KitBase
-  description: A crate containing a sidearm and field study tools for a U.S. Army scientist operating beyond the bunker.
+  description: A crate containing a sidearm and field study tools for an Enclave scientist operating beyond the bunker. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: medic
@@ -328,7 +328,7 @@
   id: F14KitEnclaveMedicalScience
   name: medical science kit
   parent: F14KitBase
-  description: A crate containing advanced trauma and radiation support for a U.S. Army scientist assigned to medical duties.
+  description: A crate containing advanced trauma and radiation support for an Enclave scientist assigned to medical duties. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: medic
@@ -352,7 +352,7 @@
   id: F14KitEnclaveEngineeringScience
   name: engineering science kit
   parent: F14KitBase
-  description: A crate containing technical tools and a compact energy sidearm for a U.S. Army scientist maintaining infrastructure.
+  description: A crate containing technical tools and a compact energy sidearm for an Enclave scientist maintaining infrastructure. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: pointman

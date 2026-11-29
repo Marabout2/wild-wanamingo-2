@@ -80,9 +80,9 @@
 - type: entity
   parent: F14FlagWallUS
   id: F14FlagWallEnclave
-  name: Flag of the U.S. Army
+  name: Flag of the Enclave # WW Change - U.S. Army renamed to Enclave
   suffix: Enclave
-  description: The banner of the U.S. Army, the descendents of America's elite who claim to be the true inheritors of the United States federal government.
+  description: The banner of the Enclave, the descendents of America's elite who claim to be the true inheritors of the United States federal government. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     state: flag_enclave

@@ -224,8 +224,8 @@
 - type: entity
   parent: F14GeneratorFusionMini
   id: F14GeneratorFusionEnclave
-  description: A sealed U.S. Army fusion generator. Still running on its original charge.
-  name: U.S. Army fusion generator
+  description: A sealed Enclave fusion generator. Still running on its original charge. # WW Change - U.S. Army renamed to Enclave
+  name: Enclave fusion generator # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Fixtures
     fixtures:

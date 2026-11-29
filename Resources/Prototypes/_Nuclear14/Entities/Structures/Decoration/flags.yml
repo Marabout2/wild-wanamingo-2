@@ -139,8 +139,8 @@
 - type: entity
   parent: F14DecorationFlagFlammable
   id: F14DecorationFlagEnclave
-  name: Flag of the U.S. Army
-  description: The banner of the U.S. Army, the descendents of America's elite who claim to be the true inheritors of the United States federal government.
+  name: Flag of the Enclave # WW Change - U.S. Army renamed to Enclave
+  description: The banner of the Enclave, the descendents of America's elite who claim to be the true inheritors of the United States federal government. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Physics  # spawn state
     canCollide: False

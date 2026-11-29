@@ -3,7 +3,7 @@
 - type: entity
   parent: ClothingNeckPinBase
   id: F14ClothingNeckPinEnclavePrivate
-  name: U.S. Army private pin
+  name: Enclave private pin # WW Change - U.S. Army renamed to Enclave
   description: A United States Government rank insignia showing the wearer's rank.
   components:
   - type: RankTitle
@@ -28,7 +28,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclavePFC
-  name: U.S. Army private first class pin
+  name: Enclave private first class pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Private First Class
@@ -40,7 +40,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveSpecialist
-  name: U.S. Army specialist pin
+  name: Enclave specialist pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Specialist
@@ -54,7 +54,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveSergeant
-  name: U.S. Army sergeant pin
+  name: Enclave sergeant pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Sergeant
@@ -66,7 +66,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveStaffSergeant
-  name: U.S. Army staff sergeant pin
+  name: Enclave staff sergeant pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Staff Sergeant
@@ -78,7 +78,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveSFC
-  name: U.S. Army sergeant first class pin
+  name: Enclave sergeant first class pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Sergeant First Class
@@ -90,7 +90,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveMasterSergeant
-  name: U.S. Army master sergeant pin
+  name: Enclave master sergeant pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Master Sergeant
@@ -104,7 +104,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveSergeantMajor
-  name: U.S. Army sergeant major pin
+  name: Enclave sergeant major pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Sergeant Major
@@ -118,7 +118,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveSecondLieutenant
-  name: U.S. Army second lieutenant pin
+  name: Enclave second lieutenant pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Second Lieutenant
@@ -135,7 +135,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveFirstLieutenant
-  name: U.S. Army first lieutenant pin
+  name: Enclave first lieutenant pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: First Lieutenant
@@ -149,7 +149,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveCaptain
-  name: U.S. Army captain pin
+  name: Enclave captain pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Captain
@@ -161,7 +161,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveMajor
-  name: U.S. Army major pin
+  name: Enclave major pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Major
@@ -175,7 +175,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveLtColonel
-  name: U.S. Army lieutenant colonel pin
+  name: Enclave lieutenant colonel pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Lieutenant Colonel
@@ -187,7 +187,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveColonel
-  name: U.S. Army colonel pin
+  name: Enclave colonel pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Colonel
@@ -199,7 +199,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveSecondLieutenant
   id: F14ClothingNeckPinEnclaveGeneral
-  name: U.S. Army general pin
+  name: Enclave general pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: General
@@ -213,7 +213,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclavePrivate
   id: F14ClothingNeckPinEnclaveJuniorScientist
-  name: U.S. Army junior scientist pin
+  name: Enclave junior scientist pin # WW Change - U.S. Army renamed to Enclave
   description: A United States Government research division insignia showing the wearer's rank.
   components:
   - type: RankTitle
@@ -231,7 +231,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveJuniorScientist
   id: F14ClothingNeckPinEnclaveScientist
-  name: U.S. Army scientist pin
+  name: Enclave scientist pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Scientist
@@ -248,7 +248,7 @@
 - type: entity
   parent: F14ClothingNeckPinEnclaveScientist
   id: F14ClothingNeckPinEnclaveHeadScientist
-  name: U.S. Army head scientist pin
+  name: Enclave head scientist pin # WW Change - U.S. Army renamed to Enclave
   components:
   - type: RankTitle
     rankTitle: Head Scientist

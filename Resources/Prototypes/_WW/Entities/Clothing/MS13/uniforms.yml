@@ -26,8 +26,8 @@
 - type: entity
   parent: ClothingUniformBase
   id: F14ClothingUniformMS13Ranger
-  name: Ranger fatigues
-  description: A set of fatigues often worn by Desert Rangers.
+  name: NCR Ranger fatigues # WW Change - Desert Rangers renamed to NCR
+  description: A set of fatigues often worn by NCR Rangers.
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Uniforms/ranger_fatigues.rsi
@@ -37,7 +37,7 @@
 - type: entity
   parent: ClothingUniformBase
   id: F14ClothingUniformMS13RangerCasual
-  name: casual Ranger clothes
+  name: casual NCR Ranger clothes # WW Change - Desert Rangers renamed to NCR
   description: "A set of slick, comfortable lawkeeping clothes."
   components:
   - type: Sprite
@@ -48,8 +48,8 @@
 - type: entity
   parent: ClothingUniformBase
   id: F14ClothingUniformMS13RangerPatrol
-  name: patrol Ranger clothes
-  description: A set of clothes used by Desert Rangers on active patrol duty.
+  name: NCR patrol ranger uniform # WW Change - Desert Rangers renamed to NCR
+  description: A set of clothes used by NCR Rangers on active patrol duty.
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Uniforms/ranger_patrol.rsi
@@ -59,8 +59,8 @@
 - type: entity
   parent: ClothingUniformBase
   id: F14ClothingUniformMS13RangerChief
-  name: Ranger Deputy-Chief clothes
-  description: A carefully tailored set of clothes worn by high ranking members within the Desert Rangers.
+  name: NCR Ranger Deputy-Chief clothes # WW Change - Desert Rangers renamed to NCR
+  description: A carefully tailored set of clothes worn by high ranking members within the NCR Rangers.
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Uniforms/deputy_chief.rsi

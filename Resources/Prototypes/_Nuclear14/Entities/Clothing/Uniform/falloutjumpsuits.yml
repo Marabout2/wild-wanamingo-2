@@ -118,8 +118,8 @@
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitEnclave
-  name: U.S. Army uniform
-  description: A uniform worn by members of the U.S. Army.
+  name: Enclave uniform # WW Change - U.S. Army renamed to Enclave
+  description: A uniform worn by members of the Enclave. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Uniforms/FalloutSuits/enclaveuni.rsi

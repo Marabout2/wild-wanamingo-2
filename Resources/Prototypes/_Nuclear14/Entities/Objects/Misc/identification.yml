@@ -356,7 +356,7 @@
   parent: F14IDNCRDogtag
   id: F14IDBadgeNCRDesertRangerRecruit
   name: ranger recruit badge
-  description: An ID badge worn by Desert Ranger Recruits.
+  description: An ID badge worn by NCR Ranger Recruits. # WW Change - Desert Rangers renamed to NCR
   components:
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
@@ -377,7 +377,7 @@
   parent: F14IDBadgeNCRDesertRangerRecruit
   id: F14IDBadgeNCRDesertRanger
   name: ranger badge
-  description: An ID badge worn by Desert Rangers.
+  description: An ID badge worn by NCR Rangers. # WW Change - Desert Rangers renamed to NCR
   components:
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
@@ -389,7 +389,7 @@
   parent: F14IDBadgeNCRDesertRangerRecruit
   id: F14IDBadgeNCRDesertRangerElite
   name: ranger elite badge
-  description: An ID badge worn by Elite Desert Rangers.
+  description: An ID badge worn by Elite NCR Rangers. # WW Change - Desert Rangers renamed to NCR
   components:
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
@@ -401,7 +401,7 @@
   parent: F14IDBadgeNCRDesertRangerRecruit
   id: F14IDBadgeNCRDesertRangerChief
   name: ranger chief badge
-  description: An ID badge worn by the Chief Desert Ranger.
+  description: An ID badge worn by the NCR Ranger Chief. # WW Change - Desert Rangers renamed to NCR
   components:
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi

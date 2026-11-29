@@ -238,8 +238,8 @@
 - type: entity
   parent: F14ClothingOuterCombatArmorMK2
   id: F14ClothingOuterEnclaveArmor
-  name: U.S. Army armor
-  description: A suit of armor used by U.S. Army soldiers.
+  name: Enclave armor # WW Change - U.S. Army renamed to Enclave
+  description: A suit of armor used by Enclave soldiers. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/OuterClothing/Armor/falloutenclavearmor.rsi
@@ -270,8 +270,8 @@
 - type: entity
   parent: F14FalloutArmorBase
   id: F14ClothingOuterEnclavePeacekeeper
-  name: U.S. Army peacekeeper vest
-  description: A bulletproof vest used by U.S. Army 'peacekeepers'. Pfft. Yeah, right.
+  name: Enclave peacekeeper vest # WW Change - U.S. Army renamed to Enclave
+  description: A bulletproof vest used by Enclave 'peacekeepers'. Pfft. Yeah, right. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/OuterClothing/Armor/falloutpeacekeeper.rsi
@@ -1098,8 +1098,8 @@
 - type: entity
   parent: F14ClothingOuterRangerCombat
   id: F14ClothingOuterRangerCombatDesert
-  name: desert ranger combat armor
-  description: This is the original armor the NCR Ranger Combat armor was based off of. An awe inspiring suit of armor used by the legendary Desert Rangers.
+  name: NCR ranger riot armor # WW Change - Desert Rangers renamed to NCR
+  description: This is the original armor the NCR Ranger Combat armor was based off of. An awe inspiring suit of refitted U.S. Marine Corps riot armor worn by the NCR Rangers.
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/OuterClothing/Armor/falloutrangerdesertcombat.rsi
@@ -1121,7 +1121,7 @@
   parent: F14ClothingOuterRangerCombat
   id: F14ClothingOuterRangerWeathered
   name: weathered ranger combat armor
-  description: A set of pre-unification desert ranger armor, made using parts of what was once USMC riot armor. It looks as if it has been worn for decades; the coat has become discoloured from years under the Mojave sun and has multiple tears and bullet holes in its leather. The armor plating itself seems to be in relatively good shape though it could do with some maintenance.
+  description: A set of old NCR ranger armor, made using parts of what was once USMC riot armor. It looks as if it has been worn for decades; the coat has become discoloured from years under the Mojave sun and has multiple tears and bullet holes in its leather. The armor plating itself seems to be in relatively good shape though it could do with some maintenance.
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/OuterClothing/Armor/falloutrangerweathered.rsi

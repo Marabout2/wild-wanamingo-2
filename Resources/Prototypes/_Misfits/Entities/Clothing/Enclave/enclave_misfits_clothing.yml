@@ -3,8 +3,8 @@
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitEnclaveBlue
-  name: U.S. Army uniform (blue)
-  description: A blue field-variant of the standard U.S. Army uniform. Worn by personnel operating in colder or more covert environments.
+  name: Enclave uniform (blue) # WW Change - U.S. Army renamed to Enclave
+  description: A blue field-variant of the standard Enclave uniform. Worn by personnel operating in colder or more covert environments. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Misfits/Clothing/Uniforms/enclave_uniform_blue.rsi
@@ -16,8 +16,8 @@
 - type: entity
   parent: F14ClothingUniformBase
   id: F14ClothingUniformJumpsuitEnclaveGrey
-  name: U.S. Army uniform (grey)
-  description: A grey field-variant of the standard U.S. Army uniform. Blends better in ash-grey ruins and rocky terrain.
+  name: Enclave uniform (grey) # WW Change - U.S. Army renamed to Enclave
+  description: A grey field-variant of the standard Enclave uniform. Blends better in ash-grey ruins and rocky terrain. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Misfits/Clothing/Uniforms/enclave_uniform_grey.rsi
@@ -30,8 +30,8 @@
 - type: entity
   parent: F14ClothingOuterEnclaveArmor
   id: F14ClothingOuterEnclaveCombatArmor
-  name: U.S. Army combat armor (mk2)
-  description: An updated suit of U.S. Army combat armor with reinforced plating. Heavier than the standard issue but offers better protection in the field.
+  name: Enclave combat armor (mk2) # WW Change - U.S. Army renamed to Enclave
+  description: An updated suit of Enclave combat armor with reinforced plating. Heavier than the standard issue but offers better protection in the field. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Misfits/Clothing/OuterClothing/Armor/enclave_combat_armor.rsi
@@ -44,8 +44,8 @@
 - type: entity
   parent: F14ClothingOuterEnclaveArmor
   id: F14ClothingOuterEnclaveCombatArmorMK2
-  name: U.S. Army combat armor mk2
-  description: A pre-war U.S. Army issue Mk2 combat armor. Heavier plating and a tighter weave than the standard suit.
+  name: Enclave combat armor mk2 # WW Change - U.S. Army renamed to Enclave
+  description: A pre-war Enclave issue Mk2 combat armor. Heavier plating and a tighter weave than the standard suit. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Misfits/Clothing/OuterClothing/Armor/enclave_mk2_combat_armor.rsi
@@ -58,8 +58,8 @@
 - type: entity
   parent: F14ClothingHeadHatBaseHelmetMK2
   id: F14ClothingHeadHatEnclaveCombatHelmet
-  name: U.S. Army combat helmet
-  description: A pre-war U.S. Army issue combat helmet. Protects against most battlefield threats.
+  name: Enclave combat helmet # WW Change - U.S. Army renamed to Enclave
+  description: A pre-war Enclave issue combat helmet. Protects against most battlefield threats. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Misfits/Clothing/Head/FalloutHelmets/enclave_combat_helmet.rsi

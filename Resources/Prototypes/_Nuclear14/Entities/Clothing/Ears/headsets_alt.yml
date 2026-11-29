@@ -183,7 +183,7 @@
 - type: entity
   parent: F14ClothingHeadsetAlt
   id: F14ClothingHeadsetEnclave
-  name: U.S. Army radio earpiece
+  name: Enclave radio earpiece # WW Change - U.S. Army renamed to Enclave
   components:
   - type: ContainerFill
     containers:

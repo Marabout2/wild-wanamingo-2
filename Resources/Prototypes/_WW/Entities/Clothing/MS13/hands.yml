@@ -114,8 +114,8 @@
 - type: entity
   parent: ClothingHandsBase
   id: F14ClothingHandsMS13Ranger
-  name: Desert Ranger patrol gloves
-  description: A pair of long brown gloves used by the Desert Rangers
+  name: NCR Ranger patrol gloves # WW Change - Desert Rangers renamed to NCR
+  description: A pair of long brown gloves used by the NCR Rangers
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Hands/patrol.rsi

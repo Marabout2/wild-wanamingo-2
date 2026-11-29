@@ -5,7 +5,7 @@
   id: F14EnclavePowerArmorHelmet
   # #Misfits Change - Renamed to APA MK I (removed 'Experimental' prefix per rebalance)
   name: APA MK I Power Armor Helmet
-  description: A matching helmet to the U.S. Army's supermutant power armor.
+  description: A matching helmet to the Enclave's supermutant power armor. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     netsync: false

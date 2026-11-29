@@ -148,7 +148,7 @@
     - 0,0,2,3
 
 - type: entity
-  name: U.S. Army encryption key box
+  name: Enclave encryption key box # WW Change - U.S. Army renamed to Enclave
   parent: BoxCardboard
   id: F14BoxEncryptionKeyEnclave
   description: A box of spare encryption keys.

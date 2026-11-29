@@ -199,5 +199,5 @@ job-description-ncr-trader = You are a Caravaneer and a citizen of the NCR, supp
 job-name-ncr-vertibird-pilot = NCR Vertibird Pilot
 job-description-ncr-vertibird-pilot = You fly the Republic's vertibirds. Insertion, extraction, and casualty evacuation are yours to run, and the bird you are given is worth more than the platoon riding in it. You hold a warrant, not a commission — you start as a Warrant Officer and climb to CW3 on flight hours alone.
 job-supervisors-ncr-vertibird-pilot = the NCR officers and the airframe you are trusted with
-job-name-ranger-chief = Chief Desert Ranger
-job-description-ranger-chief = As Chief Desert Ranger, you lead all ranger operations, ensuring the safety and training of your ranks. Your mission is to forge alliances, direct large-scale missions, and maintain the legacy of justice in the wasteland.
+job-name-ranger-chief = NCR Ranger Chief
+job-description-ranger-chief = As NCR Ranger Chief, you lead all ranger operations, ensuring the safety and training of your ranks. Your mission is to forge alliances, direct large-scale missions, and maintain the legacy of justice in the wasteland.

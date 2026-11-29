@@ -1444,8 +1444,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadMS13EliteriotRanger
-  name: Desert Ranger elite helmet
-  description: An advanced and intimidating helmet used by equally intimidating and skilled Elite Desert Rangers.
+  name: NCR Ranger elite helmet # WW Change - Desert Rangers renamed to NCR
+  description: An advanced and intimidating helmet used by equally intimidating and skilled Elite NCR Rangers.
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Head/elite_ranger.rsi
@@ -1462,8 +1462,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadMS13CowboyRanger
-  name: Desert Ranger hat
-  description: "A sylish hat, often worn by Desert Rangers. Made with some thick leather and small internal layer of kevlar."
+  name: NCR Ranger hat # WW Change - Desert Rangers renamed to NCR
+  description: "A stylish hat, often worn by NCR Rangers. Made with some thick leather and small internal layer of kevlar."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/Head/ranger_hat.rsi

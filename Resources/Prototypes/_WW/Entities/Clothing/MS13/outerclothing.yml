@@ -675,8 +675,8 @@
 - type: entity
   parent: ClothingOuterStorageBase
   id: F14ClothingOuterMS13CombatRanger
-  name: Desert Ranger combat armor
-  description: "A set of Desert Ranger combat armor. The thick materials hold up well against attacks, while keeping the wearer agile."
+  name: NCR Ranger combat armor # WW Change - Desert Rangers renamed to NCR
+  description: "A set of NCR Ranger combat armor. The thick materials hold up well against attacks, while keeping the wearer agile."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/OuterClothing/patrol_armor.rsi
@@ -698,8 +698,8 @@
 - type: entity
   parent: ClothingOuterStorageBase
   id: F14ClothingOuterMS13EliteriotRanger
-  name: Elite Desert Ranger armor
-  description: "A set of Elite Desert Ranger armor. Heavy kevlar padding in a duster, with a metal breastplate in the front. Built to last through the worst."
+  name: Elite NCR Ranger armor # WW Change - Desert Rangers renamed to NCR
+  description: "A set of Elite NCR Ranger armor. Heavy kevlar padding in a duster, with a metal breastplate in the front. Built to last through the worst."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/OuterClothing/elite_ranger.rsi
@@ -1513,8 +1513,8 @@
 - type: entity
   parent: ClothingOuterStorageBase
   id: F14ClothingOuterMS13DusterRanger
-  name: Desert Ranger duster
-  description: "A closed, padded duster used by the Desert Rangers. Commonly worn by Rangers preferring maximum mobility and discretion."
+  name: NCR Ranger duster # WW Change - Desert Rangers renamed to NCR
+  description: "A closed, padded duster used by the NCR Rangers. Commonly worn by Rangers preferring maximum mobility and discretion."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/OuterClothing/closed_duster.rsi
@@ -1531,8 +1531,8 @@
 - type: entity
   parent: ClothingOuterStorageBase
   id: F14ClothingOuterMS13DusterRangerChief
-  name: Desert Ranger Deputy-Chief poncho
-  description: "A well made, padded poncho known for being specially made for certain high ranking members within the Desert Rangers."
+  name: NCR Ranger Deputy-Chief poncho # WW Change - Desert Rangers renamed to NCR
+  description: "A well made, padded poncho known for being specially made for certain high ranking members within the NCR Rangers."
   components:
   - type: Sprite
     sprite: MojaveSun/Clothing/OuterClothing/deputy_chief.rsi

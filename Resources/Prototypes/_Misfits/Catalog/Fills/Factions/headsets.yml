@@ -110,7 +110,7 @@
     - 0,0,2,3
 
 - type: entity
-  name: U.S. Army headset box
+  name: Enclave headset box # WW Change - U.S. Army renamed to Enclave
   parent: BoxCardboard
   id: F14BoxHeadsetEnclave
   description: A box of spare headsets.

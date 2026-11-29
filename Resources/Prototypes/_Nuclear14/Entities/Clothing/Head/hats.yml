@@ -279,8 +279,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadHatEnclaveIntel
-  name: U.S. Army recon beret
-  description: A sharp-looking beret worn by U.S. Army intelligence officers.
+  name: Enclave recon beret # WW Change - U.S. Army renamed to Enclave
+  description: A sharp-looking beret worn by Enclave intelligence officers. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Head/FalloutHats/enclaveintel.rsi
@@ -292,8 +292,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadHatEnclaveOfficer
-  name: U.S. Army officer cap
-  description: A decorative looking cap worn by U.S. Army officers.
+  name: Enclave officer cap # WW Change - U.S. Army renamed to Enclave
+  description: A decorative looking cap worn by Enclave officers. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Head/FalloutHats/enclaveofficer.rsi
@@ -305,8 +305,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadHatEnclavePeacekeeperCap
-  name: U.S. Army peacekeeper cap
-  description: A military cap worn by U.S. Army Peacekeepers.
+  name: Enclave peacekeeper cap # WW Change - U.S. Army renamed to Enclave
+  description: A military cap worn by Enclave Peacekeepers. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Head/FalloutHats/enclavepeacekeeper.rsi
@@ -318,8 +318,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: F14ClothingHeadHatEnclaveScientist
-  name: U.S. Army scientist beret
-  description: A blue beret worn by U.S. Army Scientists.
+  name: Enclave scientist beret # WW Change - U.S. Army renamed to Enclave
+  description: A blue beret worn by Enclave Scientists. # WW Change - U.S. Army renamed to Enclave
   components:
   - type: Sprite
     sprite: Nuclear14/Clothing/Head/FalloutHats/enclavescience.rsi
