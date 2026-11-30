@@ -90,7 +90,7 @@ public sealed partial class AddictedComponent : Component
     ///     Multiplicative movement speed penalty while in active withdrawal.
     ///     1.0 = no penalty (default). 0.8 = 20 % slower.
     /// </summary>
-    [DataField(serverOnly: true)]
+    [DataField, AutoNetworkedField] // WW Change - networked: the slowdown is applied in shared code now, so the client predicts it
     public float WithdrawalSpeedPenalty = 1.0f;
 
     /// <summary>

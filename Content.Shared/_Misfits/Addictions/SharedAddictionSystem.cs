@@ -4,6 +4,7 @@
 using Content.Shared.Damage;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.FixedPoint;
+using Content.Shared.Movement.Systems;
 using Content.Shared.StatusEffect;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
@@ -18,6 +19,7 @@ public abstract partial class SharedAddictionSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private StatusEffectsSystem _statusEffects = default!;
+    [Dependency] private MovementSpeedModifierSystem _movement = default!; // WW Change
 
     private static readonly TimeSpan ExposureGap = TimeSpan.FromSeconds(15);
 
@@ -30,6 +32,24 @@ public abstract partial class SharedAddictionSystem : EntitySystem
     ///     Server-side time bookkeeping for suppression windows.
     /// </summary>
     protected abstract void UpdateTime(EntityUid uid);
+
+    // WW Change start - the withdrawal slowdown was a server-only subscription, so the client predicted movement
+    // without it and got corrected (rubber-banding).
+    public override void Initialize()
+    {
+        base.Initialize();
+        SubscribeLocalEvent<AddictedComponent, RefreshMovementSpeedModifiersEvent>(OnRefreshMoveSpeed);
+    }
+
+    private void OnRefreshMoveSpeed(Entity<AddictedComponent> ent, ref RefreshMovementSpeedModifiersEvent args)
+    {
+        if (ent.Comp.LifeStage > ComponentLifeStage.Running) // getting clean: the removal refresh restores full speed
+            return;
+
+        if (!ent.Comp.Suppressed && ent.Comp.WithdrawalSpeedPenalty < 1.0f)
+            args.ModifySpeed(ent.Comp.WithdrawalSpeedPenalty, ent.Comp.WithdrawalSpeedPenalty);
+    }
+    // WW Change end
 
     /// <summary>
     ///     Attempts to apply an addiction to the entity.
@@ -160,7 +180,11 @@ public abstract partial class SharedAddictionSystem : EntitySystem
 
         // Take the lowest (most punishing) speed penalty
         if (speedPenalty < addicted.WithdrawalSpeedPenalty)
+        {
             addicted.WithdrawalSpeedPenalty = speedPenalty;
+            Dirty(uid, addicted); // WW Change - networked now, and a harsher penalty applies straight away
+            _movement.RefreshMovementSpeedModifiers(uid);
+        }
 
         // Take the highest stamina drain
         if (staminaDrain > addicted.WithdrawalStaminaDrain)

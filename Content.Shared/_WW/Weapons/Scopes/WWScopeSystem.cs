@@ -201,8 +201,25 @@ public sealed partial class WWScopeSystem : EntitySystem
 
     private void OnRemovedFromGun(Entity<WWScopeComponent> ent, ref EntGotRemovedFromContainerMessage args)
     {
-        if (ent.Comp.Active)
-            SetActive(ent, false, null);
+        if (!ent.Comp.Active)
+            return;
+
+        // By now GetGun can't find the holder any more (the optic left the gun, or the gun left the hands), so
+        // SetActive alone would leave them at the scoped slowdown with the wide view. Work it out from where it came
+        // out of: an optic's container is the gun, held by the holder; a built-in scope's container is the holder.
+        var from = args.Container.Owner;
+        EntityUid? holder = null;
+        if (HasComp<GunComponent>(from) && _container.TryGetContainingContainer((from, null, null), out var hands))
+            holder = hands.Owner;
+        else if (HasComp<GunComponent>(ent))
+            holder = from;
+
+        SetActive(ent, false, null);
+        if (holder is not { } user)
+            return;
+
+        _movement.RefreshMovementSpeedModifiers(user);
+        _eye.UpdatePvsScale(user);
     }
 
     private void OnGetPvsScale(Entity<GunComponent> ent, ref HeldRelayedEvent<GetEyePvsScaleRelayedEvent> args)

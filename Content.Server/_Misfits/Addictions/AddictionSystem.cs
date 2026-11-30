@@ -62,9 +62,7 @@ public sealed partial class AddictionSystem : SharedAddictionSystem
         base.Initialize();
         SubscribeLocalEvent<AddictedComponent, ComponentInit>(OnInit);
         SubscribeLocalEvent<AddictedComponent, ComponentRemove>(OnAddictionRemoved);
-
-        // #Misfits Change /Add:/ Hook into movement speed refresh to apply withdrawal speed penalty
-        SubscribeLocalEvent<AddictedComponent, RefreshMovementSpeedModifiersEvent>(OnRefreshMoveSpeed);
+        // WW Change - the withdrawal slowdown moved to SharedAddictionSystem so the client predicts it
     }
 
     private void OnInit(EntityUid uid, AddictedComponent component, ComponentInit args)
@@ -131,7 +129,11 @@ public sealed partial class AddictionSystem : SharedAddictionSystem
     private void UpdateSuppressed(EntityUid uid, AddictedComponent component, TimeSpan curTime)
     {
         var nowSuppressed = component.SuppressionEndTime != null && curTime < component.SuppressionEndTime;
-        component.Suppressed = nowSuppressed;
+        if (component.Suppressed != nowSuppressed) // WW Change - networked, so the client sees withdrawal start again
+        {
+            component.Suppressed = nowSuppressed;
+            Dirty(uid, component);
+        }
 
         if (nowSuppressed == component.PreviousSuppressed)
             return;
@@ -164,13 +166,6 @@ public sealed partial class AddictionSystem : SharedAddictionSystem
 
         if (component.WithdrawalSpeedPenalty < 1.0f)
             _movement.RefreshMovementSpeedModifiers(uid);
-    }
-
-    // #Misfits Change /Add:/ Applies the movement speed penalty while in active withdrawal.
-    private void OnRefreshMoveSpeed(EntityUid uid, AddictedComponent component, RefreshMovementSpeedModifiersEvent args)
-    {
-        if (!component.Suppressed && component.WithdrawalSpeedPenalty < 1.0f)
-            args.ModifySpeed(component.WithdrawalSpeedPenalty, component.WithdrawalSpeedPenalty);
     }
 
     // #Misfits Change /Add:/ Applies a single periodic tick of withdrawal damage + stamina drain.
