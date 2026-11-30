@@ -7,6 +7,10 @@ namespace Content.Shared._Forge.Trade;
 [Serializable, NetSerializable]
 public sealed class StoreBuyListingBoundUiMessage : BoundUserInterfaceMessage
 {
+    // WW Change - most units one buy request may ask for. The count comes from the client, and on an unlimited
+    // listing only money capped it, so one message could spawn thousands of entities.
+    public const int MaxCount = 100;
+
     public StoreBuyListingBoundUiMessage(string id, int count)
     {
         Id = id;

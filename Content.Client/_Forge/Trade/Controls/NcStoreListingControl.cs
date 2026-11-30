@@ -157,6 +157,8 @@ public sealed partial class NcStoreListingControl : PanelContainer
             : int.MaxValue;
 
         _maxQty = Math.Min(remainingCap, Math.Min(ownedCap, moneyCap));
+        if (data.Mode == StoreMode.Buy) // WW Change - the server caps buy requests, so the picker stops there too
+            _maxQty = Math.Min(_maxQty, StoreBuyListingBoundUiMessage.MaxCount);
     }
 
     public void UpdateIdentity(StoreListingData newData) => _staticData = newData;

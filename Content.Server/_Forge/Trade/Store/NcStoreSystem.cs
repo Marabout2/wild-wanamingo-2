@@ -178,7 +178,7 @@ public sealed partial class NcStoreSystem : EntitySystem
             return;
         }
 
-        var count = Math.Max(1, msg.Count);
+        var count = Math.Clamp(msg.Count, 1, StoreBuyListingBoundUiMessage.MaxCount); // WW Change - cap client-sent buy counts
         if (!_logic.TryBuy(listing.Id, uid, comp, actor, count))
         {
             PopupFail(actor, Loc.GetString("nc-store-popup-transaction-failed"));
