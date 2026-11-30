@@ -54,16 +54,16 @@
     - F14Binoculars
 
 - type: job
-  id: F14NCRPatrolRanger
+  id: F14NCRRanger
   name: job-name-ranger-patrol
   description: job-description-ranger-patrol
-  playTimeTracker: F14NCRPatrolRanger
+  playTimeTracker: F14NCRRanger
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRPatrolRangerGear
+  startingGear: F14NCRRangerGear
   icon: JobIconSecurityOfficer
   supervisors: job-supervisors-ranger-field
   whitelisted: true
@@ -78,7 +78,7 @@
           - F14Rangers
 
 - type: startingGear
-  id: F14NCRPatrolRangerGear
+  id: F14NCRRangerGear
   equipment:
     head: F14ClothingHeadHatNCRPatrolRangerCampaign
     back: F14ClothingBackpackMilitary

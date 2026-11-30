@@ -1,0 +1,52 @@
+# WW (2026-11-29): collapsible baton for the NCR Military Police officers and NCOs.
+# Folds down to pocket size; extended it hits like the police baton (nightstick). No art of its own yet, so it
+# borrows the MS13 police baton (tonfa) sprite in both states. Not parented to F14PoliceBaton: that one always
+# drains stamina, this one only does when extended.
+
+- type: entity
+  parent: BaseItem
+  id: F14CollapsibleBaton
+  name: collapsible baton
+  description: A telescoping steel baton. Flick it out to make a point, fold it away when the point is made.
+  components:
+  - type: Sprite
+    sprite: MojaveSun/Objects/Weapons/Melee/tonfa.rsi
+    state: icon
+  - type: Item
+    size: Small
+    sprite: MojaveSun/Objects/Weapons/Melee/tonfa.rsi
+  - type: Clothing
+    sprite: Nuclear14/Objects/Weapons/Melee/policebaton.rsi
+    quickEquip: false
+    slots:
+    - belt
+    - suitStorage
+  - type: Tag
+    tags:
+    - F14PoliceBaton # fits the belts that hold the police baton
+  - type: MeleeWeapon
+    wideAnimationRotation: -135
+    damage:
+      types:
+        Blunt: 2
+  - type: ItemToggle
+    soundActivate:
+      path: /Audio/Weapons/telescopicon.ogg
+      params:
+        volume: -5
+    soundDeactivate:
+      path: /Audio/Weapons/telescopicoff.ogg
+      params:
+        volume: -5
+  - type: ItemToggleMeleeWeapon
+    activatedDamage:
+      types:
+        Blunt: 8
+  - type: ItemToggleSize
+    activatedSize: Normal
+  - type: ComponentToggler
+    components:
+    - type: StaminaDamageOnHit
+      damage: 10
+  - type: StaticPrice
+    price: 15

@@ -7,10 +7,10 @@
 # Wild Wanamingo prototypes generated alongside ncr_rank_pins.yml (Yuma roster).
 
 - type: ncrRankPinProgression
-  id: F14NCRCommanderRankPins
+  id: F14NCRBaseCommanderRankPins
   jobs:
-  - F14NCRCommander
-  tracker: F14NCRCommander
+  - F14NCRBaseCommander
+  tracker: F14NCRBaseCommander
   thresholds:
   - min: 0 # 0 hours
     entity: F14ClothingNeckPinNCRSecondLieutenant
@@ -33,10 +33,10 @@
     entity: F14ClothingNeckPinNCRCaptain
 
 - type: ncrRankPinProgression
-  id: F14NCRRORankPins
+  id: F14NCRQuartermasterRankPins
   jobs:
-  - F14NCRRO
-  tracker: F14NCRRO
+  - F14NCRQuartermaster
+  tracker: F14NCRQuartermaster
   thresholds:
   - min: 0 # 0 hours
     entity: F14ClothingNeckPinNCRSecondLieutenant
@@ -57,10 +57,10 @@
     entity: F14ClothingNeckPinNCRFirstLieutenant
 
 - type: ncrRankPinProgression
-  id: F14NCRNCORankPins
+  id: F14NCRSquadLeaderRankPins
   jobs:
-  - F14NCRNCO
-  tracker: F14NCRNCO
+  - F14NCRSquadLeader
+  tracker: F14NCRSquadLeader
   thresholds:
   - min: 0 # 0 hours
     entity: F14ClothingNeckPinNCRCorporal
@@ -76,10 +76,10 @@
     entity: F14ClothingNeckPinNCR1stSergeant
 
 - type: ncrRankPinProgression
-  id: F14NCRWSRankPins
+  id: F14NCRWeaponSpecialistRankPins
   jobs:
-  - F14NCRWS
-  tracker: F14NCRWS
+  - F14NCRWeaponSpecialist
+  tracker: F14NCRWeaponSpecialist
   thresholds:
   - min: 0 # 0 hours
     entity: F14ClothingNeckPinNCRPrivate
@@ -106,10 +106,10 @@
     entity: F14ClothingNeckPinNCRCorporal
 
 - type: ncrRankPinProgression
-  id: F14NCRCadetRankPins
+  id: F14NCRTrooperRankPins
   jobs:
-  - F14NCRCadet
-  tracker: F14NCRCadet
+  - F14NCRTrooper
+  tracker: F14NCRTrooper
   thresholds:
   - min: 0 # 0 hours
     entity: F14ClothingNeckPinNCRPrivate
@@ -134,3 +134,44 @@
     entity: F14ClothingNeckPinNCRSpecialist
   - min: 216000 # 60 hours
     entity: F14ClothingNeckPinNCRCorporal
+
+# WW (2026-11-29): NCR Military Police. Officer 2nd Lt to Captain, NCO Corporal to Staff Sergeant, enlisted
+# Private to Specialist, a step every 20 hours like the other NCR jobs.
+- type: ncrRankPinProgression
+  id: F14NCRMPAdministrativeOfficerRankPins
+  jobs:
+  - F14NCRMPAdministrativeOfficer
+  tracker: F14NCRMPAdministrativeOfficer
+  thresholds:
+  - min: 0 # 0 hours
+    entity: F14ClothingNeckPinNCRSecondLieutenant
+  - min: 72000 # 20 hours
+    entity: F14ClothingNeckPinNCRFirstLieutenant
+  - min: 144000 # 40 hours
+    entity: F14ClothingNeckPinNCRCaptain
+
+- type: ncrRankPinProgression
+  id: F14NCRMPNCORankPins
+  jobs:
+  - F14NCRMPNCO
+  tracker: F14NCRMPNCO
+  thresholds:
+  - min: 0 # 0 hours
+    entity: F14ClothingNeckPinNCRCorporal
+  - min: 72000 # 20 hours
+    entity: F14ClothingNeckPinNCRSergeant
+  - min: 144000 # 40 hours
+    entity: F14ClothingNeckPinNCRStaffSergeant
+
+- type: ncrRankPinProgression
+  id: F14NCRMPEnlistedRankPins
+  jobs:
+  - F14NCRMPEnlisted
+  tracker: F14NCRMPEnlisted
+  thresholds:
+  - min: 0 # 0 hours
+    entity: F14ClothingNeckPinNCRPrivate
+  - min: 72000 # 20 hours
+    entity: F14ClothingNeckPinNCRPrivate1st
+  - min: 144000 # 40 hours
+    entity: F14ClothingNeckPinNCRSpecialist

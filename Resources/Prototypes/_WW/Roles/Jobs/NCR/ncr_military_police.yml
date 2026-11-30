@@ -1,0 +1,129 @@
+# WW (2026-11-29): NCR Military Police (team roster). Replaces Misfits' unused MP captain/sergeant/recruit/investigator.
+# Each job has its own job whitelist; the NCO also needs 10 hours as MP Enlisted. Gear is Misfits' MP gear.
+
+- type: job
+  id: F14NCRMPAdministrativeOfficer
+  name: job-name-ncrmp-administrative-officer
+  description: job-description-ncrmp-administrative-officer
+  playTimeTracker: F14NCRMPAdministrativeOfficer
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - F14Ghoul
+  startingGear: F14NCRMPAdministrativeOfficerGear
+  icon: F14JobIconNcrLeader
+  supervisors: job-supervisors-ncrmp-administrative-officer
+  whitelisted: true
+  access:
+  - F14NCR
+  - F14NCRSGT
+  - F14NCRLT
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - F14Wastelander
+          - F14NCR
+
+- type: startingGear
+  id: F14NCRMPAdministrativeOfficerGear
+  equipment:
+    head: F14ClothingHeadHatNCRBeretOfficer
+    back: F14ClothingBackpackNCR
+    jumpsuit: F14ClothingMPUniformNCRDesert
+    outerClothing: F14NCRMPLieutenantArmor
+    shoes: F14ClothingBootsCombatFilled
+    belt: F14ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: F14KitNCRMPAdministrativeOfficer
+    pocket2: F14WalkieTalkieNCR
+    id: F14IDNCRDogtagMPCaptain
+  storage:
+    back:
+    - F14IFAKMilitary
+
+- type: job
+  id: F14NCRMPNCO
+  name: job-name-ncrmp-nco
+  description: job-description-ncrmp-nco
+  playTimeTracker: F14NCRMPNCO
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - F14Ghoul
+  - !type:RoleTimeRequirement
+    role: F14NCRMPEnlisted
+    time: 36000 # 10 hours
+  startingGear: F14NCRMPNCOGear
+  icon: F14JobIconNcrSerg
+  supervisors: job-supervisors-ncrmp-nco
+  whitelisted: true
+  access:
+  - F14NCR
+  - F14NCRSGT
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - F14Wastelander
+          - F14NCR
+
+- type: startingGear
+  id: F14NCRMPNCOGear
+  equipment:
+    head: F14ClothingHeadHatNCRMPCap
+    back: F14ClothingBackpackNCR
+    jumpsuit: F14ClothingMPUniformNCRDesert
+    outerClothing: F14NCRMPCombatArmor
+    shoes: F14ClothingBootsCombatFilled
+    belt: F14ClothingBeltNCR
+    eyes: ClothingEyesGlassesSunglasses
+    pocket1: F14KitSelectNCRMPNCO
+    pocket2: F14WalkieTalkieNCR
+    id: F14IDNCRDogtagMPSergeant
+  storage:
+    back:
+    - F14IFAKMilitary
+
+- type: job
+  id: F14NCRMPEnlisted
+  name: job-name-ncrmp-enlisted
+  description: job-description-ncrmp-enlisted
+  playTimeTracker: F14NCRMPEnlisted
+  requirements:
+  - !type:SpeciesRequirement
+    species:
+    - Human
+    - F14Ghoul
+  startingGear: F14NCRMPEnlistedGear
+  icon: F14JobIconNcrSoldier
+  supervisors: job-supervisors-ncrmp-enlisted
+  whitelisted: true
+  access:
+  - F14NCR
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NpcFactionMember
+        factions:
+          - F14Wastelander
+          - F14NCR
+
+- type: startingGear
+  id: F14NCRMPEnlistedGear
+  equipment:
+    head: F14ClothingHeadHatNCRMPCap
+    back: F14ClothingBackpackNCR
+    jumpsuit: F14ClothingMPUniformNCRDesert
+    outerClothing: F14NCRMPRecruitArmor
+    shoes: F14ClothingBootsCombatFilled
+    belt: F14ClothingBeltNCR
+    pocket1: F14KitSelectNCRMPEnlisted
+    id: F14IDNCRDogtagMPRecruit
+  storage:
+    back:
+    - F14IFAKMilitary

@@ -7,15 +7,18 @@
   description: department-NCR-description
   color: "#c9a86b"
   roles:
-  - F14NCRCommander
+  - F14NCRBaseCommander
   - F14NCRPlatoonLeader
   - F14NCRDoctor
-  - F14NCRRO
-  - F14NCRNCO
-  - F14NCRWS
+  - F14NCRQuartermaster
+  - F14NCRSquadLeader
+  - F14NCRWeaponSpecialist
   - F14NCRMedic
-  - F14NCRCadet
+  - F14NCRTrooper
   - F14NCRGarrisonTrooper
+  - F14NCRMPAdministrativeOfficer # WW (2026-11-29): Military Police
+  - F14NCRMPNCO
+  - F14NCRMPEnlisted
 
 - type: department
   id: F14NCRRangers
@@ -25,7 +28,7 @@
   color: "#8a6d3b"
   roles:
   - F14NCRVeteranRanger
-  - F14NCRPatrolRanger
+  - F14NCRRanger
 
 - type: department
   id: F14CaesarLegion
@@ -39,10 +42,10 @@
   - F14CaesarLegionExplorer
   - F14CaesarLegionHoundmaster
   - F14CaesarLegionForgemaster
-  - F14CaesarLegionDean
-  - F14CaesarLegionLegionnaireRecruit
-  - F14CaesarLegionLegionnaireWarrior
-  - F14CaesarLegionLegionnaireVeteran
+  - F14CaesarLegionDecanus
+  - F14CaesarLegionRecruitLegionary
+  - F14CaesarLegionPrimeLegionary
+  - F14CaesarLegionVeteranLegionary
   - F14CaesarLegionAuxilia
   - F14CaesarLegionSlave
 
@@ -53,10 +56,10 @@
   description: department-BrotherhoodOfSteel-description
   color: "#3d5a80"
   roles:
-  - F14BoSWestElderCommander
-  - F14BoSMidPaladinCommander
+  - F14BoSElder
+  - F14BoSHeadPaladin
   - F14BoSHeadKnight
-  - F14BoSWestScribe
+  - F14BoSHeadScribe
   - F14BoSScribe
   - F14BoSPaladin
   - F14BoSKnight
@@ -72,11 +75,11 @@
   - F14TownMayor
   - F14TownSheriff
   - F14TownDeputy
-  - F14WastelandBartender
-  - F14WastelandFarmer
-  - F14TownMechanic
-  - F14TownShopkeeper
-  - F14Townsperson
+  - F14TownBarkeep
+  - F14TownFarmer
+  - F14TownArtisan
+  - F14TownMerchant
+  - F14Townie
 
 - type: department
   id: F14Tribe
@@ -85,10 +88,10 @@
   description: department-Tribe-description
   color: "#7b5e3b"
   roles:
-  - F14TribalElder
-  - F14Tribal
-  - F14TribalFarmer
-  - F14TribalShaman
+  - F14WillowersChieftain
+  - F14WillowersTribal
+  - F14WillowersFarmer
+  - F14WillowersShaman
 
 - type: department
   id: F14FollowersOfTheApocalypse
@@ -97,11 +100,11 @@
   description: department-FollowersOfTheApocalypse-description
   color: "#6c8ebf"
   roles:
-  - F14FollowerDirector
-  - F14FollowerHead
-  - F14FollowerDoctor
-  - F14FollowerGuard
-  - F14FollowerVolunteer
+  - F14FollowersDirector
+  - F14FollowersHead
+  - F14FollowersDoctor
+  - F14FollowersGuard
+  - F14FollowersVolunteer
 
 - type: department
   id: F14Wastelander

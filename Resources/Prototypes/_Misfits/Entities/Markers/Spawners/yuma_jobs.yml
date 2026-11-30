@@ -4,11 +4,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRCaptain
+  id: F14SpawnPointNCRBaseCommander
   name: n c r commander spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRCommander
+    job_id: F14NCRBaseCommander
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/ncr.rsi
     layers:
@@ -43,11 +43,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRRO
+  id: F14SpawnPointNCRQuartermaster
   name: n c r r o spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRRO
+    job_id: F14NCRQuartermaster
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/ncr.rsi
     layers:
@@ -56,11 +56,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRSGT
+  id: F14SpawnPointNCRSquadLeader
   name: n c r n c o spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRNCO
+    job_id: F14NCRSquadLeader
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/ncr.rsi
     layers:
@@ -69,11 +69,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRWS
+  id: F14SpawnPointNCRWeaponSpecialist
   name: n c r w s spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRWS
+    job_id: F14NCRWeaponSpecialist
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/ncr.rsi
     layers:
@@ -95,11 +95,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRCadet
+  id: F14SpawnPointNCRTrooper
   name: n c r cadet spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRCadet
+    job_id: F14NCRTrooper
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/ncr.rsi
     layers:
@@ -108,7 +108,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointNCRRangerVeteran
+  id: F14SpawnPointNCRVeteranRanger
   name: n c r veteran ranger spawn point
   components:
   - type: SpawnPoint
@@ -121,11 +121,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointRangerRecruit
+  id: F14SpawnPointNCRRanger
   name: n c r patrol ranger spawn point
   components:
   - type: SpawnPoint
-    job_id: F14NCRPatrolRanger
+    job_id: F14NCRRanger
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/rangers.rsi
     layers:
@@ -134,7 +134,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointCenturion
+  id: F14SpawnPointCaesarLegionCenturion
   name: caesar legion centurion spawn point
   components:
   - type: SpawnPoint
@@ -146,7 +146,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointVexillarius
+  id: F14SpawnPointCaesarLegionVexillarius
   name: caesar legion vexillarius spawn point
   components:
   - type: SpawnPoint
@@ -158,7 +158,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointExplorer
+  id: F14SpawnPointCaesarLegionExplorer
   name: caesar legion explorer spawn point
   components:
   - type: SpawnPoint
@@ -170,7 +170,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointHoundmaster
+  id: F14SpawnPointCaesarLegionHoundmaster
   name: caesar legion houndmaster spawn point
   components:
   - type: SpawnPoint
@@ -182,7 +182,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointForgemaster
+  id: F14SpawnPointCaesarLegionForgemaster
   name: caesar legion forgemaster spawn point
   components:
   - type: SpawnPoint
@@ -194,11 +194,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointDean
+  id: F14SpawnPointCaesarLegionDecanus
   name: caesar legion dean spawn point
   components:
   - type: SpawnPoint
-    job_id: F14CaesarLegionDean
+    job_id: F14CaesarLegionDecanus
   - type: Sprite
     sprite: Markers/jobs.rsi
     layers:
@@ -206,11 +206,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointLegionnaireRecruit
+  id: F14SpawnPointCaesarLegionRecruitLegionary
   name: caesar legion legionnaire recruit spawn point
   components:
   - type: SpawnPoint
-    job_id: F14CaesarLegionLegionnaireRecruit
+    job_id: F14CaesarLegionRecruitLegionary
   - type: Sprite
     sprite: Markers/jobs.rsi
     layers:
@@ -218,11 +218,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointLegionnaireWarrior
+  id: F14SpawnPointCaesarLegionPrimeLegionary
   name: caesar legion legionnaire warrior spawn point
   components:
   - type: SpawnPoint
-    job_id: F14CaesarLegionLegionnaireWarrior
+    job_id: F14CaesarLegionPrimeLegionary
   - type: Sprite
     sprite: Markers/jobs.rsi
     layers:
@@ -230,11 +230,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointLegionnaireVeteran
+  id: F14SpawnPointCaesarLegionVeteranLegionary
   name: caesar legion legionnaire veteran spawn point
   components:
   - type: SpawnPoint
-    job_id: F14CaesarLegionLegionnaireVeteran
+    job_id: F14CaesarLegionVeteranLegionary
   - type: Sprite
     sprite: Markers/jobs.rsi
     layers:
@@ -242,7 +242,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointAuxilia
+  id: F14SpawnPointCaesarLegionAuxilia
   name: caesar legion auxilia spawn point
   components:
   - type: SpawnPoint
@@ -266,11 +266,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointBoSWestElderCommander
+  id: F14SpawnPointBoSElder
   name: bo s west elder commander spawn point
   components:
   - type: SpawnPoint
-    job_id: F14BoSWestElderCommander
+    job_id: F14BoSElder
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/boswashington.rsi
     layers:
@@ -279,11 +279,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointBoSMidPaladinCommander
+  id: F14SpawnPointBoSHeadPaladin
   name: bo s mid paladin commander spawn point
   components:
   - type: SpawnPoint
-    job_id: F14BoSMidPaladinCommander
+    job_id: F14BoSHeadPaladin
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/bosmid.rsi
     layers:
@@ -305,11 +305,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointBoSWestScribe
+  id: F14SpawnPointBoSHeadScribe
   name: bo s west scribe spawn point
   components:
   - type: SpawnPoint
-    job_id: F14BoSWestScribe
+    job_id: F14BoSHeadScribe
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/bosmid.rsi
     layers:
@@ -370,7 +370,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownMayor
+  id: F14SpawnPointTownMayor
   name: town mayor spawn point
   components:
   - type: SpawnPoint
@@ -383,7 +383,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownSheriff
+  id: F14SpawnPointTownSheriff
   name: town sheriff spawn point
   components:
   - type: SpawnPoint
@@ -396,7 +396,7 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownDeputy
+  id: F14SpawnPointTownDeputy
   name: town deputy spawn point
   components:
   - type: SpawnPoint
@@ -409,11 +409,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointWastelandBartender
+  id: F14SpawnPointTownBarkeep
   name: wasteland bartender spawn point
   components:
   - type: SpawnPoint
-    job_id: F14WastelandBartender
+    job_id: F14TownBarkeep
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/wastelanders.rsi
     layers:
@@ -422,11 +422,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointWastelandFarmer
+  id: F14SpawnPointTownFarmer
   name: wasteland farmer spawn point
   components:
   - type: SpawnPoint
-    job_id: F14WastelandFarmer
+    job_id: F14TownFarmer
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/wastelanders.rsi
     layers:
@@ -435,11 +435,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownMechanic
+  id: F14SpawnPointTownArtisan
   name: town mechanic spawn point
   components:
   - type: SpawnPoint
-    job_id: F14TownMechanic
+    job_id: F14TownArtisan
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -448,11 +448,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownShopkeeper
+  id: F14SpawnPointTownMerchant
   name: town shopkeeper spawn point
   components:
   - type: SpawnPoint
-    job_id: F14TownShopkeeper
+    job_id: F14TownMerchant
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -461,11 +461,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTownsfolkTownsperson
+  id: F14SpawnPointTownie
   name: townsperson spawn point
   components:
   - type: SpawnPoint
-    job_id: F14Townsperson
+    job_id: F14Townie
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -474,11 +474,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTribalElder
+  id: F14SpawnPointWillowersChieftain
   name: tribal elder spawn point
   components:
   - type: SpawnPoint
-    job_id: F14TribalElder
+    job_id: F14WillowersChieftain
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/tribal.rsi
     layers:
@@ -487,11 +487,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTribal
+  id: F14SpawnPointWillowersTribal
   name: tribal spawn point
   components:
   - type: SpawnPoint
-    job_id: F14Tribal
+    job_id: F14WillowersTribal
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/tribal.rsi
     layers:
@@ -500,11 +500,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTribalFarmer
+  id: F14SpawnPointWillowersFarmer
   name: tribal farmer spawn point
   components:
   - type: SpawnPoint
-    job_id: F14TribalFarmer
+    job_id: F14WillowersFarmer
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/tribal.rsi
     layers:
@@ -513,11 +513,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointTribalHealer
+  id: F14SpawnPointWillowersShaman
   name: tribal shaman spawn point
   components:
   - type: SpawnPoint
-    job_id: F14TribalShaman
+    job_id: F14WillowersShaman
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/tribal.rsi
     layers:
@@ -526,11 +526,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointFollowerDirector
+  id: F14SpawnPointFollowersDirector
   name: follower director spawn point
   components:
   - type: SpawnPoint
-    job_id: F14FollowerDirector
+    job_id: F14FollowersDirector
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -539,11 +539,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointFollowerHead
+  id: F14SpawnPointFollowersHead
   name: follower head spawn point
   components:
   - type: SpawnPoint
-    job_id: F14FollowerHead
+    job_id: F14FollowersHead
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -552,11 +552,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointFollowerDoctor
+  id: F14SpawnPointFollowersDoctor
   name: follower doctor spawn point
   components:
   - type: SpawnPoint
-    job_id: F14FollowerDoctor
+    job_id: F14FollowersDoctor
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -565,11 +565,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointFollowerGuard
+  id: F14SpawnPointFollowersGuard
   name: follower guard spawn point
   components:
   - type: SpawnPoint
-    job_id: F14FollowerGuard
+    job_id: F14FollowersGuard
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:
@@ -578,11 +578,11 @@
 
 - type: entity
   parent: SpawnPointJobBase
-  id: F14SpawnPointFollowers
+  id: F14SpawnPointFollowersVolunteer
   name: follower volunteer spawn point
   components:
   - type: SpawnPoint
-    job_id: F14FollowerVolunteer
+    job_id: F14FollowersVolunteer
   - type: Sprite
     sprite: Nuclear14/Markers/Jobs/town.rsi
     layers:

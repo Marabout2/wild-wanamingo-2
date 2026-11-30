@@ -2,7 +2,7 @@
 # One playtime tracker per Yuma job (rank pins and future timelocks read these).
 
 - type: playTimeTracker
-  id: F14NCRCommander
+  id: F14NCRBaseCommander
 
 - type: playTimeTracker
   id: F14NCRPlatoonLeader
@@ -11,25 +11,25 @@
   id: F14NCRDoctor
 
 - type: playTimeTracker
-  id: F14NCRRO
+  id: F14NCRQuartermaster
 
 - type: playTimeTracker
-  id: F14NCRNCO
+  id: F14NCRSquadLeader
 
 - type: playTimeTracker
-  id: F14NCRWS
+  id: F14NCRWeaponSpecialist
 
 - type: playTimeTracker
   id: F14NCRMedic
 
 - type: playTimeTracker
-  id: F14NCRCadet
+  id: F14NCRTrooper
 
 - type: playTimeTracker
   id: F14NCRVeteranRanger
 
 - type: playTimeTracker
-  id: F14NCRPatrolRanger
+  id: F14NCRRanger
 
 - type: playTimeTracker
   id: F14CaesarLegionCenturion
@@ -47,16 +47,16 @@
   id: F14CaesarLegionForgemaster
 
 - type: playTimeTracker
-  id: F14CaesarLegionDean
+  id: F14CaesarLegionDecanus
 
 - type: playTimeTracker
-  id: F14CaesarLegionLegionnaireRecruit
+  id: F14CaesarLegionRecruitLegionary
 
 - type: playTimeTracker
-  id: F14CaesarLegionLegionnaireWarrior
+  id: F14CaesarLegionPrimeLegionary
 
 - type: playTimeTracker
-  id: F14CaesarLegionLegionnaireVeteran
+  id: F14CaesarLegionVeteranLegionary
 
 - type: playTimeTracker
   id: F14CaesarLegionAuxilia
@@ -65,16 +65,16 @@
   id: F14CaesarLegionSlave
 
 - type: playTimeTracker
-  id: F14BoSWestElderCommander
+  id: F14BoSElder
 
 - type: playTimeTracker
-  id: F14BoSMidPaladinCommander
+  id: F14BoSHeadPaladin
 
 - type: playTimeTracker
   id: F14BoSHeadKnight
 
 - type: playTimeTracker
-  id: F14BoSWestScribe
+  id: F14BoSHeadScribe
 
 - type: playTimeTracker
   id: F14BoSScribe
@@ -98,124 +98,59 @@
   id: F14TownDeputy
 
 - type: playTimeTracker
-  id: F14WastelandBartender
+  id: F14TownBarkeep
 
 - type: playTimeTracker
-  id: F14WastelandFarmer
+  id: F14TownFarmer
 
 - type: playTimeTracker
-  id: F14TownMechanic
+  id: F14TownArtisan
 
 - type: playTimeTracker
-  id: F14TownShopkeeper
+  id: F14TownMerchant
 
 - type: playTimeTracker
-  id: F14Townsperson
+  id: F14Townie
 
 - type: playTimeTracker
-  id: F14TribalElder
+  id: F14WillowersChieftain
 
 - type: playTimeTracker
-  id: F14Tribal
+  id: F14WillowersTribal
 
 - type: playTimeTracker
-  id: F14TribalFarmer
+  id: F14WillowersFarmer
 
 - type: playTimeTracker
-  id: F14TribalShaman
+  id: F14WillowersShaman
 
 - type: playTimeTracker
-  id: F14FollowerDirector
+  id: F14FollowersDirector
 
 - type: playTimeTracker
-  id: F14FollowerHead
+  id: F14FollowersHead
 
 - type: playTimeTracker
-  id: F14FollowerDoctor
+  id: F14FollowersDoctor
 
 - type: playTimeTracker
-  id: F14FollowerGuard
+  id: F14FollowersGuard
 
 - type: playTimeTracker
-  id: F14FollowerVolunteer
+  id: F14FollowersVolunteer
 
 - type: playTimeTracker
   id: F14Wastelander
 
 - type: playTimeTracker
-  id: F14NCRChiefRanger
-
-- type: playTimeTracker
-  id: F14NCRCitizen
-
-- type: playTimeTracker
-  id: F14NCREngineer
-
-- type: playTimeTracker
-  id: F14NCRExecutiveOfficer
-
-- type: playTimeTracker
-  id: F14NCRFieldRanger
-
-- type: playTimeTracker
-  id: F14NCRFirstSergeant
-
-- type: playTimeTracker
-  id: F14NCRHeavyTrooper
-
-- type: playTimeTracker
-  id: F14NCRHeavyTrooperLead
-
-- type: playTimeTracker
-  id: F14NCRLTCol
-
-- type: playTimeTracker
-  id: F14NCRMPinvestigator
-
-- type: playTimeTracker
-  id: F14NCRMajor
-
-- type: playTimeTracker
-  id: F14NCRMilitaryPoliceCaptain
-
-- type: playTimeTracker
-  id: F14NCRMilitaryPoliceRecruit
-
-- type: playTimeTracker
-  id: F14NCRMilitaryPoliceSergeant
-
-- type: playTimeTracker
-  id: F14NCRPrisoner
-
-- type: playTimeTracker
-  id: F14NCRPrivateFirstClass
-
-- type: playTimeTracker
-  id: F14NCRProvost
-
-- type: playTimeTracker
-  id: F14NCRRanger
-
-- type: playTimeTracker
-  id: F14NCRRangerRecruit
-
-- type: playTimeTracker
-  id: F14NCRSoldier
-
-- type: playTimeTracker
-  id: F14NCRStaffSergeant
-
-- type: playTimeTracker
-  id: F14NCRTrader
-
-- type: playTimeTracker
-  id: F14NCRVertibirdPilot
-
-- type: playTimeTracker
-  id: F14RangerChief
-
-# ---- from _WW/Roles/Jobs/Yuma/playtime_trackers.yml
-# Wild Wanamingo prototypes generated alongside playtime_trackers.yml (Yuma roster).
-
-- type: playTimeTracker
   id: F14NCRGarrisonTrooper
+
+# WW (2026-11-29): NCR Military Police
+- type: playTimeTracker
+  id: F14NCRMPAdministrativeOfficer
+
+- type: playTimeTracker
+  id: F14NCRMPNCO
+
+- type: playTimeTracker
+  id: F14NCRMPEnlisted

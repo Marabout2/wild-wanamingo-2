@@ -8,7 +8,7 @@
   suffix: Soldier
   components:
   - type: PresetIdCard
-    job: F14NCRSoldier
+    job: F14NCRTrooper # WW Change - F14NCRSoldier was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtag
@@ -18,7 +18,7 @@
   suffix: Private First Class
   components:
   - type: PresetIdCard
-    job: F14NCRPrivateFirstClass
+    job: F14NCRTrooper # WW Change - F14NCRPrivateFirstClass was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -28,7 +28,7 @@
   suffix: Staff Sergeant
   components:
   - type: PresetIdCard
-    job: F14NCRStaffSergeant
+    job: F14NCRSquadLeader # WW Change - F14NCRStaffSergeant was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -38,7 +38,7 @@
   suffix: Sergeant First Class
   components:
   - type: PresetIdCard
-    job: F14NCRFirstSergeant
+    job: F14NCRSquadLeader # WW Change - F14NCRFirstSergeant was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -47,8 +47,7 @@
   description: An ID dogtag worn by NCR military police investigators.
   suffix: MP Investigator
   components:
-  - type: PresetIdCard
-    job: F14NCRMPinvestigator
+  - type: PresetIdCard # WW Change - its job (F14NCRMPinvestigator) was removed, no map used it
 
 - type: entity
   parent: F14IDNCRDogtagDoctor
@@ -68,7 +67,7 @@
   suffix: Captain
   components:
   - type: PresetIdCard
-    job: F14NCRCommander
+    job: F14NCRBaseCommander
 
 - type: entity
   parent: F14IDNCRDogtagCaptain
@@ -77,8 +76,7 @@
   description: An ID dogtag worn by NCR majors.
   suffix: Major
   components:
-  - type: PresetIdCard
-    job: F14NCRMajor
+  - type: PresetIdCard # WW Change - its job (F14NCRMajor) was removed, no map used it
 
 - type: entity
   parent: F14IDNCRDogtagCaptain
@@ -87,8 +85,7 @@
   description: An ID dogtag worn by Provosts
   suffix: Investigator
   components:
-  - type: PresetIdCard
-    job: F14NCRProvost
+  - type: PresetIdCard # WW Change - its job (F14NCRProvost) was removed, no map used it
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -98,7 +95,7 @@
   suffix: Military Police Specialist
   components:
   - type: PresetIdCard
-    job: F14NCRMilitaryPoliceRecruit
+    job: F14NCRMPEnlisted # WW Change - F14NCRMilitaryPoliceRecruit was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -108,7 +105,7 @@
   suffix: Military Police Staff Sergeant
   components:
   - type: PresetIdCard
-    job: F14NCRMilitaryPoliceSergeant
+    job: F14NCRMPNCO # WW Change - F14NCRMilitaryPoliceSergeant was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -118,7 +115,7 @@
   suffix: Military Police First Lieutenant
   components:
   - type: PresetIdCard
-    job: F14NCRMilitaryPoliceCaptain
+    job: F14NCRMPAdministrativeOfficer # WW Change - F14NCRMilitaryPoliceCaptain was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDNCRDogtagNCO
@@ -128,7 +125,7 @@
   suffix: Requisition Officer
   components:
   - type: PresetIdCard
-    job: F14NCRRO
+    job: F14NCRQuartermaster
 
 - type: entity
   parent: F14IDNCRDogtagOfficer
@@ -137,8 +134,7 @@
   description: An ID dogtag worn by NCR Lieutenant Colonels.
   suffix: Lieutenant Colonel
   components:
-  - type: PresetIdCard
-    job: F14NCRLTCol
+  - type: PresetIdCard # WW Change - its job (F14NCRLTCol) was removed, no map used it
 
 #Misfits Add - Prisoner ID dogtag: NCR prisoners had no ID slot item, so they never got a
 #station general record and were missing from the crew manifest. This fixes that.
@@ -150,8 +146,7 @@
   description: An ID dogtag worn by NCR prisoners.
   suffix: Prisoner
   components:
-  - type: PresetIdCard
-    job: F14NCRPrisoner
+  - type: PresetIdCard # WW Change - its job (F14NCRPrisoner) was removed, no map used it
 
 - type: entity
   parent: F14IDPassportPhoto
@@ -163,8 +158,7 @@
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport
-  - type: PresetIdCard
-    job: F14NCRCitizen
+  - type: PresetIdCard # WW Change - its job (F14NCRCitizen) was removed, no map used it
 
 - type: entity
   parent: F14IDPassportPhoto
@@ -176,8 +170,7 @@
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport
-  - type: PresetIdCard
-    job: F14NCRTrader
+  - type: PresetIdCard # WW Change - its job (F14NCRTrader) was removed, no map used it
 
 #Misfits Add - NCR Office of Science and Industry (OSI) rank dogtags. Every OSI billet
 #carries an id-slot dogtag so members appear on the crew manifest like other NCR jobs.

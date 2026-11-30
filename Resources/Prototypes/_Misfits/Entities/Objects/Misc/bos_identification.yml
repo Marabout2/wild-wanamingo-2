@@ -56,7 +56,7 @@
   suffix: Head Scribe
   components:
   - type: PresetIdCard
-    job: F14BoSWestScribe
+    job: F14BoSHeadScribe
 
 - type: entity
   parent: F14IDBrotherhoodOfSteelHolotagBase
@@ -96,6 +96,6 @@
   suffix: Elder
   components:
   - type: PresetIdCard
-    job: F14BoSWestElderCommander
+    job: F14BoSElder
 
 # #Cythisiax Added - HONOR GUARD personal-whitelist holotag.

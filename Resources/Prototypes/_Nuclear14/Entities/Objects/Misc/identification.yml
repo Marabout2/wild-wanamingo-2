@@ -276,7 +276,7 @@
     nameLocId: n14-id-dogtag-name
     fullNameLocId: n14-id-dogtag-full-name
   - type: PresetIdCard
-    job: F14NCRCadet #Misfits Change - was NCRSoldier
+    job: F14NCRTrooper #Misfits Change - was NCRSoldier
   - type: Tag
     tags:
     - F14IdCardNCR  # #Misfits Change - enables NCR shared map in Pip-Boy; all NCR dogtags inherit this via parent
@@ -321,8 +321,7 @@
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ncrdogtag
-  - type: PresetIdCard
-    job: F14NCREngineer
+  - type: PresetIdCard # WW Change - its job (F14NCREngineer) was removed, no map used it
 
 - type: entity
   parent: F14IDNCRDogtag
@@ -335,7 +334,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ncrdogtag
   - type: PresetIdCard
-    job: F14NCRNCO
+    job: F14NCRSquadLeader
 
 - type: entity
   parent: F14IDNCRDogtag
@@ -347,8 +346,7 @@
   - type: Sprite
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ncrdogtag
-  - type: PresetIdCard
-    job: F14NCRExecutiveOfficer
+  - type: PresetIdCard # WW Change - its job (F14NCRExecutiveOfficer) was removed, no map used it
 
 #MARK: Desert Rangers
 
@@ -362,7 +360,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ranger_recruit
   - type: PresetIdCard
-    job: F14NCRPatrolRanger
+    job: F14NCRRanger
   # #Misfits Fix - Tag every ranger badge so the Rangers TacMap Overwatch tab only
   # tracks Ranger personnel, not the whole NCR. This is the base of ALL ranger badges
   # (Desert Ranger, Elite, Chief, Republic Ranger). NOTE: a child Tag component
@@ -383,7 +381,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ranger
   - type: PresetIdCard
-    job: F14NCRFieldRanger #Misfits Change - was NCRRanger
+    job: F14NCRRanger # WW Change - F14NCRFieldRanger was removed (no map used it), closest job kept
 
 - type: entity
   parent: F14IDBadgeNCRDesertRangerRecruit
@@ -426,7 +424,7 @@
   - type: ClothingAddFaction
     faction: F14Townsfolk
   - type: PresetIdCard # Forge-Change
-    job: F14Townsperson # Forge-Change
+    job: F14Townie # Forge-Change
 
 - type: entity
   parent: F14IDPassportTownsfolk
@@ -438,7 +436,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport_presidential
   - type: PresetIdCard
-    job: F14TownShopkeeper
+    job: F14TownMerchant
 
 - type: entity
   parent: F14IDPassportTownsfolk
@@ -450,7 +448,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport_presidential
   - type: PresetIdCard
-    job: F14TownMechanic
+    job: F14TownArtisan
 
 - type: entity
   parent: F14IDPassportTownsfolk
@@ -475,7 +473,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport_presidential
   - type: PresetIdCard
-    job: F14WastelandBartender
+    job: F14TownBarkeep
   - type: ClothingAddFaction
     faction: F14Townsfolk
 
@@ -540,7 +538,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: passport
   - type: PresetIdCard
-    job: F14WastelandFarmer
+    job: F14TownFarmer
 
 #MARK: Raiders / Tribes
 
@@ -554,7 +552,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: sawbone
   - type: PresetIdCard
-    job: F14TribalShaman # #Misfits Fix - updated job ID after TribalHealer was renamed to TribalShaman
+    job: F14WillowersShaman # #Misfits Fix - updated job ID after TribalHealer was renamed to TribalShaman
   # #Misfits Add - enables Tree TacMap tracking without dropping the inherited door tag.
   - type: Tag
     tags:
@@ -573,7 +571,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: raider
   - type: PresetIdCard
-    job: F14Tribal
+    job: F14WillowersTribal
   # #Misfits Add - enables Tree TacMap tracking without dropping the inherited door tag.
   - type: Tag
     tags:
@@ -592,7 +590,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: enforcer
   - type: PresetIdCard
-    job: F14TribalFarmer
+    job: F14WillowersFarmer
   # #Misfits Add - enables Tree TacMap tracking without dropping the inherited door tag.
   - type: Tag
     tags:
@@ -611,7 +609,7 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: boss
   - type: PresetIdCard
-    job: F14TribalElder
+    job: F14WillowersChieftain
   # #Misfits Add - enables Tree TacMap tracking without dropping the inherited door tag.
   - type: Tag
     tags:

@@ -23,7 +23,7 @@ public sealed partial class NCRRankPinProgressionPrototype : IPrototype
     public List<ProtoId<JobPrototype>> Jobs = new();
 
     /// <summary>
-    /// When <see cref="DepartmentTracker"/> is false: a playtime tracker ID (e.g. "F14NCRNCO").
+    /// When <see cref="DepartmentTracker"/> is false: a playtime tracker ID (e.g. "F14NCRSquadLeader").
     /// When <see cref="DepartmentTracker"/> is true: a DepartmentPrototype ID (e.g. "F14NCR")
     /// whose member job times are summed together.
     /// </summary>

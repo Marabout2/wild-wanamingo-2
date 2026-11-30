@@ -5,16 +5,16 @@
 # Misfits' playtime and species requirements are left out for now.
 
 - type: job
-  id: F14NCRCommander
+  id: F14NCRBaseCommander
   name: job-name-ncr-commander
   description: job-description-ncr-commander
-  playTimeTracker: F14NCRCommander
+  playTimeTracker: F14NCRBaseCommander
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRCommanderGear
+  startingGear: F14NCRBaseCommanderGear
   icon: F14JobIconNcrLeader
   supervisors: job-supervisors-ncr-commander
   whitelisted: true
@@ -33,7 +33,7 @@
           - F14NCR
 
 - type: startingGear
-  id: F14NCRCommanderGear
+  id: F14NCRBaseCommanderGear
   equipment:
     head: F14ClothingHeadHatNCRBeretOfficer
     back: F14ClothingBackpackNCR
@@ -133,16 +133,16 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14NCRRO
+  id: F14NCRQuartermaster
   name: job-name-ncr-requisition-officer
   description: job-description-ncr-requisition-officer
-  playTimeTracker: F14NCRRO
+  playTimeTracker: F14NCRQuartermaster
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRRequisitionOfficerGear
+  startingGear: F14NCRQuartermasterGear
   icon: F14JobIconNcrLeader
   supervisors: job-supervisors-ncr-commander
   access:
@@ -159,7 +159,7 @@
           - F14NCR
 
 - type: startingGear
-  id: F14NCRRequisitionOfficerGear
+  id: F14NCRQuartermasterGear
   equipment:
     head: F14ClothingHeadHatNCRBeretOfficer
     back: F14ClothingBackpackNCR
@@ -176,16 +176,16 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14NCRNCO
+  id: F14NCRSquadLeader
   name: job-name-ncr-nco
   description: job-description-ncr-nco
-  playTimeTracker: F14NCRNCO
+  playTimeTracker: F14NCRSquadLeader
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRNCOGear
+  startingGear: F14NCRSquadLeaderGear
   icon: F14JobIconNcrSerg
   supervisors: job-supervisors-ncr-nco
   access:
@@ -200,7 +200,7 @@
           - F14NCR
 
 - type: startingGear
-  id: F14NCRNCOGear
+  id: F14NCRSquadLeaderGear
   equipment:
     back: F14ClothingBackpackNCR
     hands: F14ClothingHandsGlovesCombat
@@ -216,16 +216,16 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14NCRWS
+  id: F14NCRWeaponSpecialist
   name: job-name-ncr-weapon-specialist
   description: job-description-ncr-weapon-specialist
-  playTimeTracker: F14NCRWS
+  playTimeTracker: F14NCRWeaponSpecialist
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRWSGear
+  startingGear: F14NCRWeaponSpecialistGear
   icon: F14JobIconNcrSpec
   supervisors: job-supervisors-ncr-sergeant
   access:
@@ -240,7 +240,7 @@
           - F14NCR
 
 - type: startingGear
-  id: F14NCRWSGear
+  id: F14NCRWeaponSpecialistGear
   equipment:
     head: F14ClothingHeadHatNCRHelmetMetalDesert
     back: F14ClothingBackpackNCR
@@ -294,16 +294,16 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14NCRCadet
+  id: F14NCRTrooper
   name: job-name-ncr-recruit
   description: job-description-ncr-recruit
-  playTimeTracker: F14NCRCadet
+  playTimeTracker: F14NCRTrooper
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14NCRCadetGear
+  startingGear: F14NCRTrooperGear
   icon: F14JobIconNcrCadet
   supervisors: job-supervisors-ncr
   access:
@@ -317,7 +317,7 @@
           - F14NCR
 
 - type: startingGear
-  id: F14NCRCadetGear
+  id: F14NCRTrooperGear
   equipment:
     head: F14ClothingHeadHatNCRSidecap
     back: F14ClothingBackpackNCR

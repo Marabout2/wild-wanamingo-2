@@ -4,15 +4,15 @@
 # Misfits' playtime and species requirements are left out for now.
 
 - type: job
-  id: F14BoSWestElderCommander
+  id: F14BoSElder
   name: job-name-bos-west-elder-comm
   description: job-description-bos-west-elder-comm
-  playTimeTracker: F14BoSWestElderCommander
+  playTimeTracker: F14BoSElder
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14BoSWestElderCommanderGear
+  startingGear: F14BoSElderGear
   icon: F14JobIconBosMCommander
   supervisors: job-supervisors-bos-west-elder
   whitelisted: true
@@ -27,7 +27,7 @@
       - type: PowerArmorProficiency
 
 - type: startingGear
-  id: F14BoSWestElderCommanderGear
+  id: F14BoSElderGear
   equipment:
     jumpsuit: F14ClothingUniformJumpskirtBOSBlack
     back: F14ClothingBackpackMilitary
@@ -43,15 +43,15 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14BoSMidPaladinCommander
+  id: F14BoSHeadPaladin
   name: job-name-bos-mid-paladin-comm
   description: job-description-bos-mid-paladin-comm
-  playTimeTracker: F14BoSMidPaladinCommander
+  playTimeTracker: F14BoSHeadPaladin
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14BoSMidPaladinCommanderGear
+  startingGear: F14BoSHeadPaladinGear
   icon: F14JobIconBosMCommander
   supervisors: job-supervisors-bos-mid-commander
   accessGroups:
@@ -65,7 +65,7 @@
       - type: PowerArmorProficiency
 
 - type: startingGear
-  id: F14BoSMidPaladinCommanderGear
+  id: F14BoSHeadPaladinGear
   equipment:
     jumpsuit: F14ClothingUniformBosRecon
     back: F14ClothingBackpackMilitary
@@ -123,15 +123,15 @@
     - F14IFAKMilitary
 
 - type: job
-  id: F14BoSWestScribe
+  id: F14BoSHeadScribe
   name: job-name-bos-west-scribe
   description: job-description-bos-west-scribe
-  playTimeTracker: F14BoSWestScribe
+  playTimeTracker: F14BoSHeadScribe
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14BoSWestScribeGear
+  startingGear: F14BoSHeadScribeGear
   icon: F14JobIconBosMScriptor
   supervisors: job-supervisors-bos-west
   accessGroups:
@@ -144,7 +144,7 @@
           - F14BrotherhoodOfSteel
 
 - type: startingGear
-  id: F14BoSWestScribeGear
+  id: F14BoSHeadScribeGear
   equipment:
     jumpsuit: F14ClothingUniformJumpskirtBOSBlack
     back: F14ClothingBackpackSatchelMilitary

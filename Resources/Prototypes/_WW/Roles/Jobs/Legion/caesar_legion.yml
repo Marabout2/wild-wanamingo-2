@@ -177,7 +177,7 @@
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14CaesarLegionForgeMasterGear
+  startingGear: F14CaesarLegionForgemasterGear
   icon: F14JobIconlegionerDean
   supervisors: job-name-caesar-legion-supervisors
   accessGroups:
@@ -192,7 +192,7 @@
         accent: F14Latin
 
 - type: startingGear
-  id: F14CaesarLegionForgeMasterGear
+  id: F14CaesarLegionForgemasterGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitLegionnaire
     neck: F14ClothingNeckRedScarf
@@ -206,15 +206,15 @@
     id: F14IDLegionaryMedalForgemaster
 
 - type: job
-  id: F14CaesarLegionDean
+  id: F14CaesarLegionDecanus
   name: job-name-caesar-legion-dean
   description: job-description-caesar-legion-dean
-  playTimeTracker: F14CaesarLegionDean
+  playTimeTracker: F14CaesarLegionDecanus
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14CaesarLegionDeanGear
+  startingGear: F14CaesarLegionDecanusGear
   icon: F14JobIconlegionerDean
   supervisors: job-name-caesar-legion-supervisors
   accessGroups:
@@ -229,7 +229,7 @@
         accent: F14Latin
 
 - type: startingGear
-  id: F14CaesarLegionDeanGear
+  id: F14CaesarLegionDecanusGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitLegionnaire
     neck: F14ClothingNeckRedScarf
@@ -248,15 +248,15 @@
     - F14HealingPowder
 
 - type: job
-  id: F14CaesarLegionLegionnaireRecruit
+  id: F14CaesarLegionRecruitLegionary
   name: job-name-caesar-legion-legionnaire-recruit
   description: job-description-caesar-legionnaire-recruit
-  playTimeTracker: F14CaesarLegionLegionnaireRecruit
+  playTimeTracker: F14CaesarLegionRecruitLegionary
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14CaesarLegionLegionnaireRecruitGear
+  startingGear: F14CaesarLegionRecruitLegionaryGear
   icon: F14JobIconlegionerRecruit
   supervisors: job-name-caesar-legion-other
   accessGroups:
@@ -271,7 +271,7 @@
         accent: F14Latin
 
 - type: startingGear
-  id: F14CaesarLegionLegionnaireRecruitGear
+  id: F14CaesarLegionRecruitLegionaryGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitLegionnaire
     mask: F14ClothingMaskBrownMask
@@ -290,15 +290,15 @@
     - F14BookLegionLaw
 
 - type: job
-  id: F14CaesarLegionLegionnaireWarrior
+  id: F14CaesarLegionPrimeLegionary
   name: job-name-caesar-legion-legionnaire-warrior
   description: job-description-caesar-legion-legionnaire-warrior
-  playTimeTracker: F14CaesarLegionLegionnaireWarrior
+  playTimeTracker: F14CaesarLegionPrimeLegionary
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14CaesarLegionLegionnaireWarriorGear
+  startingGear: F14CaesarLegionPrimeLegionaryGear
   icon: F14JobIconlegionerWarrior
   supervisors: job-name-caesar-legion-other
   accessGroups:
@@ -313,7 +313,7 @@
         accent: F14Latin
 
 - type: startingGear
-  id: F14CaesarLegionLegionnaireWarriorGear
+  id: F14CaesarLegionPrimeLegionaryGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitLegionnaire
     neck: F14ClothingNeckRedScarf
@@ -331,15 +331,15 @@
     - F14HealingPowder
 
 - type: job
-  id: F14CaesarLegionLegionnaireVeteran
+  id: F14CaesarLegionVeteranLegionary
   name: job-name-caesar-legion-legionnaire-veteran
   description: job-description-caesar-legion-legionnaire-veteran
-  playTimeTracker: F14CaesarLegionLegionnaireVeteran
+  playTimeTracker: F14CaesarLegionVeteranLegionary
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
-  startingGear: F14CaesarLegionLegionnaireVeteranGear
+  startingGear: F14CaesarLegionVeteranLegionaryGear
   icon: F14JobIconlegionerVeteran
   supervisors: job-name-caesar-legion-other
   accessGroups:
@@ -354,7 +354,7 @@
         accent: F14Latin
 
 - type: startingGear
-  id: F14CaesarLegionLegionnaireVeteranGear
+  id: F14CaesarLegionVeteranLegionaryGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitLegionnaire
     neck: F14ClothingNeckRedScarf

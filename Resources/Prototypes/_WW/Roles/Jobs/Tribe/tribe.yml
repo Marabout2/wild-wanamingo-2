@@ -4,16 +4,16 @@
 # Misfits' playtime and species requirements are left out for now.
 
 - type: job
-  id: F14TribalElder
+  id: F14WillowersChieftain
   name: job-name-tribal-elder
   description: job-description-tribal-elder
-  playTimeTracker: F14TribalElder
+  playTimeTracker: F14WillowersChieftain
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14TribalElderGear
+  startingGear: F14WillowersChieftainGear
   icon: F14JobIconTribalLeader
   supervisors: job-supervisors-tribal-elder
   access:
@@ -28,7 +28,7 @@
           - F14Tribal
 
 - type: startingGear
-  id: F14TribalElderGear
+  id: F14WillowersChieftainGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTribal
     suitstorage: F14TribalBigClubDecorated
@@ -50,16 +50,16 @@
     - F14ClothingDeathclawHelm
 
 - type: job
-  id: F14Tribal
+  id: F14WillowersTribal
   name: job-name-tribal
   description: job-description-tribal
-  playTimeTracker: F14Tribal
+  playTimeTracker: F14WillowersTribal
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14TribalGear
+  startingGear: F14WillowersTribalGear
   icon: F14JobIconTribal
   supervisors: job-supervisors-tribal
   access:
@@ -73,7 +73,7 @@
           - F14Tribal
 
 - type: startingGear
-  id: F14TribalGear
+  id: F14WillowersTribalGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTribal
     outerClothing: F14ClothingOuterTribalArmor
@@ -93,16 +93,16 @@
     - F14HealingPowder
 
 - type: job
-  id: F14TribalFarmer
+  id: F14WillowersFarmer
   name: job-name-tribal-farmer
   description: job-description-tribal-farmer
-  playTimeTracker: F14TribalFarmer
+  playTimeTracker: F14WillowersFarmer
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14TribalFarmerGear
+  startingGear: F14WillowersFarmerGear
   icon: F14JobIconTribalFarmer
   supervisors: job-supervisors-tribal
   access:
@@ -116,7 +116,7 @@
           - F14Tribal
 
 - type: startingGear
-  id: F14TribalFarmerGear
+  id: F14WillowersFarmerGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTribal
     outerClothing: F14ClothingOuterTribalArmor
@@ -136,16 +136,16 @@
     - Ointment
 
 - type: job
-  id: F14TribalShaman
+  id: F14WillowersShaman
   name: job-name-tribal-shaman
   description: job-description-tribal-shaman
-  playTimeTracker: F14TribalShaman
+  playTimeTracker: F14WillowersShaman
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14TribalShamanGear
+  startingGear: F14WillowersShamanGear
   icon: F14JobIconTribalMedic
   supervisors: job-supervisors-tribal
   access:
@@ -159,7 +159,7 @@
           - F14Tribal
 
 - type: startingGear
-  id: F14TribalShamanGear
+  id: F14WillowersShamanGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitTribal
     outerClothing: F14ClothingOuterTribalArmor

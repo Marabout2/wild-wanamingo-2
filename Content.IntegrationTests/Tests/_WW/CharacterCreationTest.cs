@@ -244,8 +244,8 @@ public sealed class CharacterCreationTest : GameTest
         Assert.Multiple(() =>
         {
             Assert.That(Allowed("F14BoSKnight"), Is.EquivalentTo(new[] { "Human" }));
-            Assert.That(Allowed("F14NCRSoldier"), Is.EquivalentTo(new[] { "Human", "F14Ghoul" }));
-            foreach (var job in new[] { "F14Townsperson", "F14Wastelander" })
+            Assert.That(Allowed("F14NCRTrooper"), Is.EquivalentTo(new[] { "Human", "F14Ghoul" }));
+            foreach (var job in new[] { "F14Townie", "F14Wastelander" })
             {
                 Assert.That(Allowed(job), Does.Contain("F14RobotProtectron").And.Contain("F14RobotMrHandy").And.Contain("F14GhoulGlowing"), job);
             }

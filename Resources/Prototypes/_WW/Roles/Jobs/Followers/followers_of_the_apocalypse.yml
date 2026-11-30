@@ -4,16 +4,16 @@
 # Misfits' playtime and species requirements are left out for now.
 
 - type: job
-  id: F14FollowerDirector
+  id: F14FollowersDirector
   name: job-name-follower-director
   description: job-description-follower-director
-  playTimeTracker: F14FollowerDirector
+  playTimeTracker: F14FollowersDirector
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14FollowerDirectorGear
+  startingGear: F14FollowersDirectorGear
   icon: JobIconPassenger
   supervisors: job-supervisors-follower-director
   accessGroups:
@@ -30,7 +30,7 @@
           - F14Followers
 
 - type: startingGear
-  id: F14FollowerDirectorGear
+  id: F14FollowersDirectorGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitFollowers
     back: ClothingBackpackDuffelSurgeryFilled
@@ -44,16 +44,16 @@
     head: ClothingHeadHatBeretMedic
 
 - type: job
-  id: F14FollowerHead
+  id: F14FollowersHead
   name: job-name-follower-head
   description: job-description-follower-head
-  playTimeTracker: F14FollowerHead
+  playTimeTracker: F14FollowersHead
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14FollowerHeadGear
+  startingGear: F14FollowersHeadGear
   icon: JobIconPassenger
   supervisors: job-supervisors-follower-head
   accessGroups:
@@ -70,7 +70,7 @@
           - F14Followers
 
 - type: startingGear
-  id: F14FollowerHeadGear
+  id: F14FollowersHeadGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitFollowers
     back: ClothingBackpackDuffelSurgeryFilled
@@ -84,16 +84,16 @@
     head: ClothingHeadHatBeretMedic
 
 - type: job
-  id: F14FollowerDoctor
+  id: F14FollowersDoctor
   name: job-name-follower-doctor
   description: job-description-follower-doctor
-  playTimeTracker: F14FollowerDoctor
+  playTimeTracker: F14FollowersDoctor
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14FollowerDoctorGear
+  startingGear: F14FollowersDoctorGear
   icon: JobIconPassenger
   supervisors: job-supervisors-follower-doctor
   accessGroups:
@@ -109,7 +109,7 @@
           - F14Followers
 
 - type: startingGear
-  id: F14FollowerDoctorGear
+  id: F14FollowersDoctorGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitFollowers
     back: ClothingBackpackDuffelSurgeryFilled
@@ -121,16 +121,16 @@
     pocket2: F14HandheldHealthAnalyzer
 
 - type: job
-  id: F14FollowerGuard
+  id: F14FollowersGuard
   name: job-name-follower-guard
   description: job-description-follower-guard
-  playTimeTracker: F14FollowerGuard
+  playTimeTracker: F14FollowersGuard
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14FollowerGuardGear
+  startingGear: F14FollowersGuardGear
   icon: JobIconPassenger
   supervisors: job-supervisors-follower-guard
   accessGroups:
@@ -145,7 +145,7 @@
           - F14Followers
 
 - type: startingGear
-  id: F14FollowerGuardGear
+  id: F14FollowersGuardGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitFollowers
     back: F14ClothingBackpackSatchelMilitary
@@ -164,16 +164,16 @@
     - Brutepack
 
 - type: job
-  id: F14FollowerVolunteer
+  id: F14FollowersVolunteer
   name: job-name-follower-volunteer
   description: job-description-follower-volunteer
-  playTimeTracker: F14FollowerVolunteer
+  playTimeTracker: F14FollowersVolunteer
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
-  startingGear: F14FollowerVolunteerGear
+  startingGear: F14FollowersVolunteerGear
   icon: JobIconPassenger
   supervisors: job-supervisors-follower-volunteer
   accessGroups:
@@ -188,7 +188,7 @@
           - F14Followers
 
 - type: startingGear
-  id: F14FollowerVolunteerGear
+  id: F14FollowersVolunteerGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitFollowers
     back: ClothingBackpackSatchelMedical

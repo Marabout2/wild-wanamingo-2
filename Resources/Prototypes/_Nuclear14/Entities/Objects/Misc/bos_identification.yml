@@ -29,7 +29,7 @@
   suffix: Head Paladin
   components:
   - type: PresetIdCard
-    job: F14BoSMidPaladinCommander
+    job: F14BoSHeadPaladin
 
 ##MARK: Brotherhood Unified Live Jobs
 
@@ -44,4 +44,4 @@
     sprite: Nuclear14/Objects/Misc/identification.rsi
     state: ncrdogtag
   - type: PresetIdCard
-    job: F14NCRWS
+    job: F14NCRWeaponSpecialist

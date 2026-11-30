@@ -128,17 +128,17 @@
     - F14Binoculars
 
 - type: job
-  id: F14WastelandBartender
+  id: F14TownBarkeep
   name: job-name-townbartender
   description: job-description-townbartender
-  playTimeTracker: F14WastelandBartender
+  playTimeTracker: F14TownBarkeep
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
     - F14GhoulGlowing
-  startingGear: F14WastelandBartenderGear
+  startingGear: F14TownBarkeepGear
   icon: JobIconBartender
   supervisors: job-supervisors-townsfolk
   access:
@@ -156,7 +156,7 @@
           - F14Townsfolk
 
 - type: startingGear
-  id: F14WastelandBartenderGear
+  id: F14TownBarkeepGear
   equipment:
     head: ClothingHeadHatTophat
     jumpsuit: F14ClothingUniformJumpsuitBartenderAlt
@@ -170,17 +170,17 @@
     - F14SurvivalKitWastelander
 
 - type: job
-  id: F14WastelandFarmer
+  id: F14TownFarmer
   name: job-name-farmer
   description: job-description-farmer
-  playTimeTracker: F14WastelandFarmer
+  playTimeTracker: F14TownFarmer
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
     - F14GhoulGlowing
-  startingGear: F14FarmerGear
+  startingGear: F14TownFarmerGear
   icon: F14JobIconWastelandFarmer
   supervisors: job-supervisors-wastelander
   access:
@@ -188,7 +188,7 @@
   - F14TownsPerson
 
 - type: startingGear
-  id: F14FarmerGear
+  id: F14TownFarmerGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitBrahminFarmer
     back: F14ClothingBackpackExplorer
@@ -201,17 +201,17 @@
     - F14SurvivalKitWastelander
 
 - type: job
-  id: F14TownMechanic
+  id: F14TownArtisan
   name: job-name-townmechanic
   description: job-description-townmechanic
-  playTimeTracker: F14TownMechanic
+  playTimeTracker: F14TownArtisan
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
     - F14GhoulGlowing
-  startingGear: F14TownMechanicGear
+  startingGear: F14TownArtisanGear
   icon: F14JobIconTownMechanic
   supervisors: job-supervisors-townsfolk
   access:
@@ -226,7 +226,7 @@
           - F14Townsfolk
 
 - type: startingGear
-  id: F14TownMechanicGear
+  id: F14TownArtisanGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitMechanic
     back: F14ClothingBackpackExplorer
@@ -240,17 +240,17 @@
     - F14SurvivalKitWastelander
 
 - type: job
-  id: F14TownShopkeeper
+  id: F14TownMerchant
   name: job-name-townshopkeeper
   description: job-description-townshopkeeper
-  playTimeTracker: F14TownShopkeeper
+  playTimeTracker: F14TownMerchant
   requirements: # WW Change - species as in Misfits
   - !type:SpeciesRequirement
     species:
     - Human
     - F14Ghoul
     - F14GhoulGlowing
-  startingGear: F14TownShopkeeperGear
+  startingGear: F14TownMerchantGear
   icon: F14JobIconTownShopKeeper
   supervisors: job-supervisors-townsfolk
   access:
@@ -265,7 +265,7 @@
           - F14Townsfolk
 
 - type: startingGear
-  id: F14TownShopkeeperGear
+  id: F14TownMerchantGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitMerchant
     back: F14ClothingBackpackHiking
@@ -276,10 +276,10 @@
     - F14SurvivalKitWastelander
 
 - type: job
-  id: F14Townsperson
+  id: F14Townie
   name: job-name-townsperson
   description: job-description-townsperson
-  playTimeTracker: F14Townsperson
+  playTimeTracker: F14Townie
   requirements: # WW Change - robots may join as this for now (user, 2026-11-25)
   - !type:SpeciesRequirement
     species:
@@ -305,7 +305,7 @@
     - F14RobotSecuritronYellow
     - F14RobotSentryBot
     - F14RobotSentryBotLaser
-  startingGear: F14TownspersonGear
+  startingGear: F14TownieGear
   icon: F14JobIconTownPerson
   supervisors: job-supervisors-townsfolk
   access:
@@ -319,7 +319,7 @@
           - F14Townsfolk
 
 - type: startingGear
-  id: F14TownspersonGear
+  id: F14TownieGear
   equipment:
     jumpsuit: F14ClothingUniformJumpsuitSettlerRags
     back: F14ClothingBackpackExplorer
