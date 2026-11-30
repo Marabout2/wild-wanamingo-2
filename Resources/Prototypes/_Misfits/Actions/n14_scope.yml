@@ -3,8 +3,8 @@
 - type: entity
   id: F14ActionToggleScope
   parent: BaseAction
-  name: n14-action-toggle-scope
-  description: n14-action-toggle-scope-description
+  name: Toggle Scope # WW Change - plain text: entity names can't be locale keys (Wizden test)
+  description: Look through the scope to shift your view in the direction you're facing.
   categories: [ HideSpawnMenu ]
   components:
   - type: Action
@@ -22,8 +22,8 @@
 - type: entity
   id: F14ActionCycleZoomLevel
   parent: BaseAction
-  name: n14-action-cycle-zoom
-  description: n14-action-cycle-zoom-description
+  name: Cycle Zoom # WW Change - plain text: entity names can't be locale keys (Wizden test)
+  description: Cycle through available zoom levels on the scope.
   categories: [ HideSpawnMenu ]
   components:
   - type: Action
