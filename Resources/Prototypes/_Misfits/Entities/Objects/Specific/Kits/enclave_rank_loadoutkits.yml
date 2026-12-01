@@ -157,7 +157,7 @@
       - id: F14ClothingBeltMilitary
       - id: F14WeaponLaserRifleWattz2000
       - id: F14WeaponLaserPistol
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: GrenadeFrag
@@ -185,7 +185,7 @@
       - id: F14ClothingBeltMilitary
       - id: F14WeaponLaserRifleAuto
       - id: F14WeaponLaserPistolRecharger
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: GrenadeFrag
       - id: F14Stimpak
@@ -213,7 +213,7 @@
       - id: F14WeaponPlasmaDefender
       - id: F14PowerCellSmall
         amount: 3
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: F14Stimpak
@@ -240,7 +240,7 @@
       - id: F14ClothingBeltMilitary
       - id: F14WeaponLaserRifleRecharger
       - id: F14WeaponLaserPistol
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: F14Stimpak
       - id: F14CleanGauze10
@@ -315,7 +315,7 @@
   - type: SpawnItemsOnUse
     items:
       - id: F14WeaponLaserPistolRecharger
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: F14MedkitRadiationFilled
       - id: F14Stimpak
       - id: F14RadAwayBloodbag
@@ -344,7 +344,7 @@
       - id: F14RadAwayBloodbag
       - id: F14CleanGauze10
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
     sound:
       path: /Audio/Effects/unwrap.ogg
 
@@ -364,7 +364,7 @@
       - id: ToolboxMechanicalFilled
       - id: ToolboxElectricalFilled
       - id: F14MilitaryDetonator # #Misfits Add - long-range initiator for Enclave engineering work
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: F14Stimpak
       - id: F14CleanGauze10
       - id: F14Flare

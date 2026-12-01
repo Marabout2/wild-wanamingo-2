@@ -169,7 +169,7 @@
     belt: F14ClothingBeltNCR
     eyes: ClothingEyesGlassesSunglasses
     pocket1: F14KitNCRQuartermaster
-    pocket2: RadioHandheld
+    pocket2: F14RadioHandheld # WW Change - MS13 sprite
     id: F14IDNCRDogtagNCRRO
   storage:
     back:

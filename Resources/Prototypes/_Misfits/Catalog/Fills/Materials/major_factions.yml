@@ -109,7 +109,7 @@
     - id: BoxFolderRed
     - id: SyndicateWhistle
       amount: 2
-    - id: RadioHandheld
+    - id: F14RadioHandheld # WW Change - MS13 sprite
       amount: 3
     - id: F14WeaponShotgunCaravan
     - id: F14MagazineBox20GaugeBeanbag

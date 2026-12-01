@@ -69,7 +69,7 @@
       - id: F14WeaponPistol9mm
       - id: F14MagazinePistol9mm
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: F14BoxCardboardMREBoxCFilled
       - id: F14Stimpak
@@ -99,7 +99,7 @@
       - id: F14WeaponPistol9mm
       - id: F14MagazinePistol9mm
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: F14BoxCardboardMREBoxCFilled
@@ -129,7 +129,7 @@
       - id: F14WeaponPistol9mm
       - id: F14MagazinePistol9mm
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: F14BoxCardboardMREBoxCFilled
       - id: F14Stimpak
@@ -165,7 +165,7 @@
       - id: F14WeaponPistol9mm
       - id: F14MagazinePistol9mm
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: F14BoxCardboardMREBoxCFilled
       - id: F14Stimpak
@@ -192,7 +192,7 @@
       - id: F14WeaponRifle5mmCarbine
       - id: F14MagazineCarbine5mm
         amount: 3
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: F14Dynamite # #Misfits Fix - GrenadeFrag is a GL-only round (no matching launcher in kit); replaced with throwable dynamite
@@ -222,7 +222,7 @@
       - id: F14WeaponRifle308Battle
       - id: F14ClipMagazine308Rifle
         amount: 6
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: F14Dynamite # #Misfits Fix - GrenadeFrag is a GL-only round (no matching launcher in kit); replaced with throwable dynamite
@@ -253,7 +253,7 @@
       - id: F14WeaponRifleM1GarandRepublicsPride # #Misfits Change: Republic's Pride scoped M1C replaces .50 rifle
       - id: F14Magazine308Rifle # #Misfits Change - replaced GarandEnbloc308
         amount: 2
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
       - id: F14BoxCardboardMREBoxCFilled
       - id: F14Stimpak
@@ -294,7 +294,7 @@
       - id: F14WeaponPistol9mm
       - id: F14MagazinePistol9mm
         amount: 3
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: SmokeGrenade
         amount: 2
       - id: F14Dynamite # #Misfits Fix - GrenadeFrag is a GL-only round (no matching launcher in kit); replaced with throwable dynamite

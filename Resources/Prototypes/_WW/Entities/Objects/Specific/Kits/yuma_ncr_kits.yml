@@ -11,7 +11,7 @@
   - type: SpawnItemsOnUse
     items:
       - id: F14ClothingBeltNCR
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
       - id: F14BoxCardboardMREBoxCFilled
       - id: F14Stimpak
       - id: F14SuperStimpak

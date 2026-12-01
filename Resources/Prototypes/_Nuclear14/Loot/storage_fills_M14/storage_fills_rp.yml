@@ -396,7 +396,7 @@
           prob: 0.01
         - id: GeigerCounter
           prob: 0.04
-        - id: RadioHandheld
+        - id: F14RadioHandheld # WW Change - MS13 sprite
           prob: 0.02
         - id: AcousticGuitarInstrument
           prob: 0.01

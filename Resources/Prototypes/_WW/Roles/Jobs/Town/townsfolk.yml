@@ -34,7 +34,7 @@
     back: F14ClothingBackpackExplorer
     shoes: F14ClothingShoesBrown
     id: F14IDBadgeTownMayor
-    pocket1: RadioHandheld
+    pocket1: F14RadioHandheld # WW Change - MS13 sprite
     pocket2: F14WalkieTalkieTown # WW Change - leaders carry a walkie-talkie instead of an earpiece (batch 5)
   storage:
     back:

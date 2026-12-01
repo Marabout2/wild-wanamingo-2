@@ -525,7 +525,7 @@
   components:
   - type: StorageFill
     contents:
-      - id: RadioHandheld
+      - id: F14RadioHandheld # WW Change - MS13 sprite
         amount: 4
 
 - type: entity

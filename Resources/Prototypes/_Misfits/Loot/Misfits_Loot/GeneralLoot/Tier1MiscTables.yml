@@ -166,7 +166,7 @@
     - !type:EntSelector
       id: GeigerCounter
     - !type:EntSelector
-      id: RadioHandheld
+      id: F14RadioHandheld # WW Change - MS13 sprite
 
 - type: entityTable
   id: F14PartsLootTier1UsablesTools
