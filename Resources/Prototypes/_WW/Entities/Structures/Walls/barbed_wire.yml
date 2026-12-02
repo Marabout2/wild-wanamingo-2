@@ -53,6 +53,19 @@
     damage:
       types:
         Piercing: 5
+  # WW Change start - Misfits-style barbed wire: it rattles, cuts you bleeding, and you scream
+  - type: EmitSoundOnTrigger
+    predicted: true
+    sound:
+      collection: FenceRattle
+  - type: EntityEffectOnTrigger
+    targetUser: true
+    effects:
+    - !type:ModifyBleed
+      amount: 2
+  - type: F14EmoteOnTrigger
+    targetUser: true
+  # WW Change end
   - type: SpeedModifierContacts
     walkSpeedModifier: 0.5
     sprintSpeedModifier: 0.5
@@ -140,6 +153,21 @@
     damage:
       types:
         Piercing: 3
+  # WW Change start - Misfits-style barbed wire: walking into the fence rattles it, cuts you bleeding, and you scream
+  - type: TriggerOnCollide
+    fixtureID: fix1
+  - type: EmitSoundOnTrigger
+    predicted: true
+    sound:
+      collection: FenceRattle
+  - type: EntityEffectOnTrigger
+    targetUser: true
+    effects:
+    - !type:ModifyBleed
+      amount: 2
+  - type: F14EmoteOnTrigger
+    targetUser: true
+  # WW Change end
   - type: InteractionPopup
     interactSuccessString: fence-rattle-success
     messagePerceivedByOthers: fence-rattle-success

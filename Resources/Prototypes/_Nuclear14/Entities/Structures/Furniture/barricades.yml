@@ -42,7 +42,7 @@
 
 # WW Change: MS13 sandbags (WildWanamingo/Structures/Furniture/sandbags.rsi, built by
 # Reports/porter/sprite_team/make_ms13_tables_sandbags.py). They join up into walls, fill the whole tile and can be
-# climbed over. Bullets still pass, as with the old sandbags.
+# climbed over. WW Change - they're cover now: they stop shots unless the shooter is right behind them.
 - type: entity
   id: F14BarricadeSandbagSingle
   parent: BaseStructure
@@ -94,6 +94,8 @@
         - TableMask
         layer:
         - TableLayer
+        - BulletImpassable # WW Change - cover: catches bullets (F14Cover lets shooters right behind it fire out)
+  - type: F14Cover # WW Change
   - type: Climbable
 
 - type: entity
@@ -190,6 +192,15 @@
     damage:
       types:
         Piercing: 5
+  # WW Change start - Misfits-style barbed wire: cuts you bleeding and you scream (the rattle comes from Slippery)
+  - type: EntityEffectOnTrigger
+    targetUser: true
+    effects:
+    - !type:ModifyBleed
+      amount: 2
+  - type: F14EmoteOnTrigger
+    targetUser: true
+  # WW Change end
   - type: SpeedModifierContacts
     walkSpeedModifier: 0.5
     sprintSpeedModifier: 0.5
@@ -248,6 +259,8 @@
         - MachineMask
         layer:
         - TableLayer
+        - BulletImpassable # WW Change - cover: catches bullets (F14Cover lets shooters right behind it fire out)
+  - type: F14Cover # WW Change
   - type: Destructible # Corvax-Change
     thresholds:
     - trigger:

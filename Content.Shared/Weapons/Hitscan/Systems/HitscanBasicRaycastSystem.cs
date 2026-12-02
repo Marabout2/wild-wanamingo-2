@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Shared._WW.Weapons.Cover; // WW Change
 using Content.Shared.Administration.Logs;
 using Content.Shared.Damage.Components;
 using Content.Shared.Database;
@@ -20,6 +21,7 @@ public sealed partial class HitscanBasicRaycastSystem : EntitySystem
     [Dependency] private SharedContainerSystem _container = default!;
     [Dependency] private ISharedAdminLogManager _log = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private F14CoverSystem _cover = default!; // WW Change
 
     [Dependency] private EntityQuery<HitscanBasicVisualsComponent> _visualsQuery = default!;
 
@@ -46,6 +48,10 @@ public sealed partial class HitscanBasicRaycastSystem : EntitySystem
             ? rayCastResults.FirstOrNull()
             : rayCastResults.FirstOrNull(hit => hit.HitEntity == target
                                                 || CompOrNull<RequireProjectileTargetComponent>(hit.HitEntity)?.Active != true);
+
+        // WW Change - sandbags and barricades stop lasers too, unless the shooter is right behind them
+        if (_cover.TryGetBlockingCover(mapCords, args.ShotDirection, result?.Distance ?? ent.Comp.MaxDistance, shooter, target, out var coverHit))
+            result = coverHit;
 
         var distanceTried = result?.Distance ?? ent.Comp.MaxDistance;
 
