@@ -1,4 +1,5 @@
 #nullable enable
+using System.Collections.Generic;
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared._WW.Traps;
@@ -40,6 +41,86 @@ public sealed class CoverAndBarbedWireTest : GameTest
                 var catchesBullets = entMan.GetComponent<Robust.Shared.Physics.FixturesComponent>(ent).Fixtures.Values
                     .Any(f => (f.CollisionLayer & (int) Content.Shared.Physics.CollisionGroup.BulletImpassable) != 0);
                 Assert.That(catchesBullets, $"{id} needs a BulletImpassable fixture to stop projectiles");
+            }
+        });
+    }
+
+    // A sandbag wall along row 0 (x 0..6), the shooter crouched behind its west end, firing at a shallow angle out over
+    // it: the shot crosses bags two to four tiles along, none of them next to the shooter. 2026-12-02 playtest bug:
+    // the second bag along caught the shot. A separate wall further out (x 8, rows 1..3) still stops it.
+    [TestCase(false, false)]
+    [TestCase(true, false)]
+    [TestCase(false, true)]
+    [TestCase(true, true)]
+    public async Task ShallowShotOverOwnWallPasses(bool laser, bool enemyWall)
+    {
+        var server = Pair.Server;
+        var entMan = server.EntMan;
+        var map = await Pair.CreateTestMap();
+        var wall = new List<EntityUid>();
+        EntityUid shooter = default, gun = default, target = default, bystander = default, enemyBag = default;
+        var from = new EntityCoordinates(map.Grid, 0.5f, -0.5f);
+        var aim = new System.Numerics.Vector2(11.5f, 3.5f) - new System.Numerics.Vector2(0.5f, -0.5f);
+        var direction = System.Numerics.Vector2.Normalize(aim);
+
+        await server.WaitPost(() =>
+        {
+            var mapSys = entMan.System<SharedMapSystem>();
+            for (var x = -1; x <= 13; x++)
+            for (var y = -2; y <= 5; y++)
+                mapSys.SetTile(map.Grid, new Vector2i(x, y), map.Tile.Tile);
+
+            for (var x = 0; x <= 6; x++)
+                wall.Add(entMan.SpawnEntity(Sandbags, new EntityCoordinates(map.Grid, x + 0.5f, 0.5f)));
+            if (enemyWall)
+            {
+                for (var y = 1; y <= 3; y++)
+                {
+                    var bag = entMan.SpawnEntity(Sandbags, new EntityCoordinates(map.Grid, 8.5f, y + 0.5f));
+                    if (y == 2)
+                        enemyBag = bag;
+                }
+            }
+
+            shooter = entMan.SpawnEntity("MobHuman", from);
+            if (laser)
+                gun = entMan.SpawnEntity("F14WeaponLaserPistolWattz", from);
+            target = entMan.SpawnEntity("MobHuman", new EntityCoordinates(map.Grid, 11.5f, 3.5f));
+            bystander = entMan.SpawnEntity("MobHuman", new EntityCoordinates(map.Grid, 11.5f, -1.5f));
+        });
+        await server.WaitRunTicks(5);
+
+        await server.WaitAssertion(() =>
+        {
+            if (laser)
+            {
+                var beam = entMan.SpawnEntity("F14MFLaserRed", from);
+                var trace = new HitscanTraceEvent { FromCoordinates = from, ShotDirection = direction, Gun = gun, Shooter = shooter };
+                entMan.EventBus.RaiseLocalEvent(beam, ref trace);
+            }
+            else
+            {
+                var bullet = entMan.SpawnEntity("F14Bullet357", from);
+                entMan.System<SharedGunSystem>().ShootProjectile(bullet, direction, System.Numerics.Vector2.Zero, null, shooter);
+            }
+        });
+        await server.WaitRunTicks(30);
+
+        await server.WaitAssertion(() =>
+        {
+            var damageable = entMan.System<DamageableSystem>();
+            foreach (var bag in wall)
+                Assert.That(damageable.GetTotalDamage((bag, null)).Float(), Is.Zero, "the shot should clear the shooter's own wall");
+
+            var shotDamage = (damageable.GetTotalDamage((target, null)) - damageable.GetTotalDamage((bystander, null))).Float();
+            if (enemyWall)
+            {
+                Assert.That(damageable.GetTotalDamage((enemyBag, null)).Float(), Is.GreaterThan(0f), "a separate wall further out still stops it");
+                Assert.That(shotDamage, Is.Zero.Within(0.01f));
+            }
+            else
+            {
+                Assert.That(shotDamage, Is.GreaterThan(1f), "and hits whoever is out front");
             }
         });
     }

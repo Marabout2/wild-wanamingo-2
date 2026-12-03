@@ -240,13 +240,16 @@ public abstract partial class SharedGunSystem
 
     private void OnBallisticTakeAmmo(Entity<BallisticAmmoProviderComponent> ent, ref TakeAmmoEvent args)
     {
+        // WW Change - shotguns fire in loading order: the factory (unspawned) rounds went in first, then Entities[0].
+        var firstLoadedFirst = HasComp<_WW.Weapons.Ranged.FirstLoadedFirstFiredComponent>(ent);
         for (var i = 0; i < args.Shots; i++)
         {
             EntityUid? ammoEntity = null;
-            if (ent.Comp.Entities.Count > 0)
+            if (ent.Comp.Entities.Count > 0 && !(firstLoadedFirst && ent.Comp.UnspawnedCount > 0)) // WW Change
             {
-                var existingEnt = ent.Comp.Entities[^1];
-                ent.Comp.Entities.RemoveAt(ent.Comp.Entities.Count - 1);
+                var index = firstLoadedFirst ? 0 : ent.Comp.Entities.Count - 1; // WW Change
+                var existingEnt = ent.Comp.Entities[index];
+                ent.Comp.Entities.RemoveAt(index);
                 DirtyField(ent.AsNullable(), nameof(BallisticAmmoProviderComponent.Entities));
                 Containers.Remove(existingEnt, ent.Comp.Container);
                 ammoEntity = existingEnt;

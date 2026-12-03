@@ -114,6 +114,7 @@
       - Sheet
       - RawMaterial
       - Ingot
+      - F14Scrap # WW Change - the surplus/+P ammo grade recipes use scrap, as the weapon bench does
   - type: Lathe
     idleState: icon
     runningState: icon # change this

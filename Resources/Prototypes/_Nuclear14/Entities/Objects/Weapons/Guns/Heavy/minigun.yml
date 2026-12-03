@@ -7,6 +7,7 @@
   id: F14BaseWeaponMinigun
   abstract: true
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty belt
   - type: Sprite
     sprite: Nuclear14/Objects/Weapons/Guns/Heavy/minigun.rsi
     layers:

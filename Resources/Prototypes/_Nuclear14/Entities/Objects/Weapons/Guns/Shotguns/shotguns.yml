@@ -8,6 +8,7 @@
   description: A rooty tooty point and shooty.
   abstract: true
   components:
+  - type: FirstLoadedFirstFired # WW Change - shells fire in the order they were loaded
   - type: Sprite
     layers:
     - state: icon

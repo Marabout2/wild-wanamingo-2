@@ -7,6 +7,7 @@
   id: F14WeaponLMGAutoRifle
   description: An M1918A1 Browning Automatic Rifle. A heavy, low-capacity automatic rifle of the pre-war, chambered in the powerful .308 ammunition.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/autorifle.rsi
   - type: Sprite
@@ -76,6 +77,7 @@
   id: F14WeaponHMGcanadian
   description: A powerfull belt feed machine gun commonly used by the pre-war canadian army, rechambered for .303 British. # WW Change - was 7.62mm
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/canadianhmg.rsi
   - type: Sprite
@@ -145,6 +147,7 @@
   id: F14WeaponLMGchinese
   description: A pre-war chinese light machine gun, chambered in 7.62mm ammunition.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/chineselmg.rsi
   - type: Sprite
@@ -214,6 +217,7 @@
   id: F14WeaponLMG
   description: A light machine gun designed by the NCR for their heavy troops, chambered in 5.56 ammo.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/lmg.rsi
   - type: Sprite
@@ -283,6 +287,7 @@
   id: F14WeaponLMGBren
   description: A high-caliber, high-damage, heavy machine gun mass-produced by the Canadians pre-war, chambered in .303 British ammunition.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/bren.rsi
   - type: Sprite
@@ -352,6 +357,7 @@
   id: F14WeaponM60GPMG
   description: The M60 General Purpose Machine Gun is a pre-war machine gun that has a slow, chugging fire rate. Large, powerful, and loud. # WW Change - Legion mention removed
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty belt
   - type: Clothing
     sprite: Nuclear14/Objects/Weapons/Guns/LMGs/m60.rsi
   - type: Sprite

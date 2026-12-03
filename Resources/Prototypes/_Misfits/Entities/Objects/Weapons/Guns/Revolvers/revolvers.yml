@@ -45,6 +45,7 @@
   id: F14WeaponRevolver357SingleAction
   description: A classic single-action .357 magnum revolver, the kind every other wastelander seems to carry. Loaded one round at a time through the gate. Will also chamber .38 special.
   components:
+  - type: SingleLoad # WW Change - loading gate: one round at a time
   - type: Tag
     tags:
     - Sidearm
@@ -57,12 +58,15 @@
       tags:
         - F14CartridgePistol357
     proto: F14CartridgePistol357
-  - type: Gun
+  - type: Gun # WW Change - hold the trigger to fan the hammer: full-auto, quick, and the spread opens up fast
     minAngle: 1
-    maxAngle: 6
-    angleIncrease: 1
-    angleDecay: 5
-    fireRate: 2
+    maxAngle: 18
+    angleIncrease: 3
+    angleDecay: 8
+    fireRate: 4
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
     soundGunshot: # WW Change - Desert Rose sound
       collection: F14DRGunshot357
   - type: StaticPrice
@@ -74,6 +78,7 @@
   id: F14WeaponRevolver44SingleAction
   description: An old 1851-pattern cap-and-ball revolver converted to fire .44 magnum cartridges. Slow to load one round at a time, but it still hits like a mule.
   components:
+  - type: SingleLoad # WW Change - loading gate: one round at a time
   - type: Tag
     tags:
     - Sidearm
@@ -86,12 +91,15 @@
       tags:
         - F14Cartridge44Magnum
     proto: F14Cartridge44Magnum
-  - type: Gun
+  - type: Gun # WW Change - hold the trigger to fan the hammer: full-auto, quick, and the spread opens up fast
     minAngle: 1
-    maxAngle: 7
-    angleIncrease: 1.5
-    angleDecay: 5
-    fireRate: 1.5
+    maxAngle: 20
+    angleIncrease: 4
+    angleDecay: 8
+    fireRate: 3.5
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
     soundGunshot: # WW Change - Desert Rose sound
       collection: F14DRGunshot44
   - type: StaticPrice
@@ -103,6 +111,7 @@
   id: F14WeaponRevolver45SingleAction
   description: A plain single-action revolver chambered in .45 ACP. Cheap and dependable, loaded one round at a time.
   components:
+  - type: SingleLoad # WW Change - loading gate: one round at a time
   - type: Tag
     tags:
     - Sidearm
@@ -115,12 +124,15 @@
       tags:
         - F14CartridgePistol45
     proto: F14CartridgePistol45
-  - type: Gun
+  - type: Gun # WW Change - hold the trigger to fan the hammer: full-auto, quick, and the spread opens up fast
     minAngle: 1
-    maxAngle: 6
-    angleIncrease: 1
-    angleDecay: 5
-    fireRate: 2
+    maxAngle: 18
+    angleIncrease: 3
+    angleDecay: 8
+    fireRate: 4
+    selectedMode: FullAuto
+    availableModes:
+    - FullAuto
     soundGunshot: # WW Change - Desert Rose sound
       collection: F14DRGunshot45
   - type: StaticPrice

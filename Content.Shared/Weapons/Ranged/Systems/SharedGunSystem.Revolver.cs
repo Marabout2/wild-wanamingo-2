@@ -1,9 +1,11 @@
+using Content.Shared._WW.Weapons.Ranged; // WW Change
 using Content.Shared.Interaction;
 using Content.Shared.Verbs;
 using Content.Shared.Weapons.Ranged.Components;
 using Content.Shared.Weapons.Ranged.Events;
 using Robust.Shared.Containers;
 using Robust.Shared.GameStates;
+using Robust.Shared.Map; // WW Change
 using Robust.Shared.Serialization;
 using Robust.Shared.Utility;
 using System;
@@ -76,7 +78,6 @@ public partial class SharedGunSystem
         if (args.Current is not RevolverAmmoProviderComponentState state)
             return;
 
-        var oldIndex = ent.Comp.CurrentIndex;
         ent.Comp.CurrentIndex = state.CurrentIndex;
         ent.Comp.Chambers = new bool?[state.Chambers.Length];
 
@@ -88,10 +89,9 @@ public partial class SharedGunSystem
         }
 
         // Handle spins
-        if (oldIndex != state.CurrentIndex)
-        {
-            UpdateAmmoCount(ent, prediction: false);
-        }
+        // WW Change - always, not only when the cylinder turned: loading and unloading done by the server
+        // (single-action revolvers load server-side) left the cartridge icons stale
+        UpdateAmmoCount(ent, prediction: false);
     }
 
     public bool TryRevolverInsert(Entity<RevolverAmmoProviderComponent> ent, EntityUid insertEnt, EntityUid? user)
@@ -167,9 +167,17 @@ public partial class SharedGunSystem
         }
 
         // Try to insert the entity directly.
+        var single = HasComp<SingleLoadComponent>(ent); // WW Change
         for (var i = 0; i < ent.Comp.Capacity; i++)
         {
             var index = (ent.Comp.CurrentIndex + i) % ent.Comp.Capacity;
+
+            // WW Change - loading gate: a spent case in the chamber comes out as the new round goes in
+            if (single && ent.Comp.Chambers[index] == false &&
+                EjectRevolverChamber(ent, index, TransformSystem.GetMapCoordinates(ent)))
+            {
+                Audio.PlayPredicted(ent.Comp.SoundEject, ent, user);
+            }
 
             if (ent.Comp.AmmoSlots[index] != null ||
                 ent.Comp.Chambers[index] != null)
@@ -284,42 +292,18 @@ public partial class SharedGunSystem
     {
         var mapCoordinates = TransformSystem.GetMapCoordinates(ent);
         var anyEmpty = false;
+        var single = HasComp<SingleLoadComponent>(ent); // WW Change
 
-        for (var i = 0; i < ent.Comp.Capacity; i++)
+        for (var j = 0; j < ent.Comp.Capacity; j++)
         {
-            var chamber = ent.Comp.Chambers[i];
-            var slot = ent.Comp.AmmoSlots[i];
+            // WW Change - a loading gate empties one chamber per use, starting from the one under the gate
+            var i = single ? (ent.Comp.CurrentIndex + j) % ent.Comp.Capacity : j;
+            if (!EjectRevolverChamber(ent, i, mapCoordinates))
+                continue;
 
-            if (slot == null)
-            {
-                if (chamber == null)
-                    continue;
-
-                // Too lazy to make a new method don't sue me.
-                if (!_netManager.IsClient)
-                {
-                    var uid = Spawn(ent.Comp.FillPrototype, mapCoordinates);
-
-                    if (TryComp<CartridgeAmmoComponent>(uid, out var cartridge))
-                        SetCartridgeSpent(uid, cartridge, !(bool)chamber);
-
-                    EjectCartridge(uid);
-                }
-
-                ent.Comp.Chambers[i] = null;
-                anyEmpty = true;
-            }
-            else
-            {
-                ent.Comp.AmmoSlots[i] = null;
-                Containers.Remove(slot.Value, ent.Comp.AmmoContainer);
-                ent.Comp.Chambers[i] = null;
-
-                if (!_netManager.IsClient)
-                    EjectCartridge(slot.Value);
-
-                anyEmpty = true;
-            }
+            anyEmpty = true;
+            if (single)
+                break;
         }
 
         if (anyEmpty)
@@ -329,6 +313,45 @@ public partial class SharedGunSystem
             UpdateRevolverAppearance(ent);
             Dirty(ent);
         }
+    }
+
+    // WW Change - Wizden's EmptyRevolver loop body, split out so single-action revolvers can eject one chamber.
+    /// <summary>
+    /// Ejects whatever is in chamber <paramref name="i"/> (live round or spent case). False if it was empty.
+    /// </summary>
+    private bool EjectRevolverChamber(Entity<RevolverAmmoProviderComponent> ent, int i, MapCoordinates mapCoordinates)
+    {
+        var chamber = ent.Comp.Chambers[i];
+        var slot = ent.Comp.AmmoSlots[i];
+
+        if (slot == null)
+        {
+            if (chamber == null)
+                return false;
+
+            // Too lazy to make a new method don't sue me.
+            if (!_netManager.IsClient)
+            {
+                var uid = Spawn(ent.Comp.FillPrototype, mapCoordinates);
+
+                if (TryComp<CartridgeAmmoComponent>(uid, out var cartridge))
+                    SetCartridgeSpent(uid, cartridge, !(bool)chamber);
+
+                EjectCartridge(uid);
+            }
+
+            ent.Comp.Chambers[i] = null;
+            return true;
+        }
+
+        ent.Comp.AmmoSlots[i] = null;
+        Containers.Remove(slot.Value, ent.Comp.AmmoContainer);
+        ent.Comp.Chambers[i] = null;
+
+        if (!_netManager.IsClient)
+            EjectCartridge(slot.Value);
+
+        return true;
     }
 
     private void UpdateRevolverAppearance(Entity<RevolverAmmoProviderComponent> ent)

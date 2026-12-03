@@ -184,6 +184,10 @@ binds:
 - function: ActivateItemInHand
   type: State
   key: Z
+# WW Change - cycle a bolt/lever/pump gun; hold it to slam-fire (trench shotgun)
+- function: CycleFirearmAction
+  type: State
+  key: Space
 - function: AltActivateItemInHand
   type: State
   key: Z

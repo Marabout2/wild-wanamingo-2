@@ -400,7 +400,7 @@ public abstract partial class SharedGunSystem
                 }
 
                 // If no more ammo then open bolt.
-                if (relayedArgs.Ammo.Count == 0)
+                if (relayedArgs.Ammo.Count == 0 && !HasComp<_WW.Weapons.Ranged.NoBoltLockComponent>(uid)) // WW Change - machine guns don't lock back
                 {
                     SetBoltClosed(uid, component, false, user: args.User, appearance: appearance);
                 }

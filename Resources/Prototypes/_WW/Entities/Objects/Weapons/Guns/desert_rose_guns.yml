@@ -901,6 +901,7 @@
   id: F14WeaponLMG308M1919
   description: A pre-war Browning belt-fed machine gun, heavy and slow-firing, with .308 belts in a box under the receiver. Uses .308 ammo boxes.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty belt
   - type: Clothing
     sprite: WildWanamingo/Objects/Weapons/Guns/m1919.rsi
   - type: Sprite
@@ -995,6 +996,7 @@
   id: F14WeaponHMG50M2Browning
   description: A pre-war .50 calibre heavy machine gun, meant for a tripod or a vehicle mount. Carrying it is a feat; firing it from the hip is something else. Uses .50 BMG belt boxes.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty belt
   - type: Clothing
     sprite: WildWanamingo/Objects/Weapons/Guns/m2a1.rsi
   - type: Sprite
@@ -1068,6 +1070,7 @@
   id: F14WeaponLMG556M249
   description: A pre-war squad automatic weapon. Feeds from its 55-round box or from standard 5.56mm rifle magazines in a pinch, and has rails for a scope and a thread for a suppressor.
   components:
+  - type: NoBoltLock # WW Change - machine guns don't lock back on an empty magazine
   - type: ContainerContainer  # spawn state
     containers:
       gun_magazine: !type:ContainerSlot

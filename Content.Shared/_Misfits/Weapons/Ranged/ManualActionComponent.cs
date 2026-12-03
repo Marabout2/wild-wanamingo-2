@@ -15,12 +15,27 @@ public sealed partial class ManualActionComponent : Component
     public bool NeedsCycle;
 
     /// <summary>
-    /// Misfits let you hold the cycle key and click to slam-fire. Kept so prototypes load; it has no effect until a
-    /// cycle keybind is added.
+    /// Hold the cycle key (or use-in-hand) and pull the trigger to fire without cycling between shots.
     /// </summary>
     [DataField, AutoNetworkedField]
     public bool SlamFire;
 
+    /// <summary>
+    /// WW Change - fire rate (shots per second) while slam-firing, if faster than the gun's own.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public float SlamFireRate = 4f;
+
     [DataField]
     public SoundSpecifier CycleSound = new SoundPathSpecifier("/Audio/Weapons/Guns/Cock/ltrifle_cock.ogg");
+}
+
+/// <summary>
+/// WW Change (from Misfits): whether the user is holding the cycle key (or use-in-hand), predicted for slam-fire.
+/// </summary>
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+public sealed partial class FirearmCycleInputComponent : Component
+{
+    [DataField, AutoNetworkedField]
+    public bool Held;
 }
