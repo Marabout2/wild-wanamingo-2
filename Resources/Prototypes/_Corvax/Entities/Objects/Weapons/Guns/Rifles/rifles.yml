@@ -61,6 +61,11 @@
   - type: FirearmAttachmentHost # WW Change - attachment overlay placement
     muzzleVisualOffset: 0.875, 0.90625
     bayonetVisualOffset: 0.84375, 0.71875
+  - type: ContainerContainer # WW Change - includes the muzzle slot FirearmAttachmentHost adds on init
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+      weapon_muzzle: !type:ContainerSlot
 
 - type: entity
   name: Bozar
@@ -123,3 +128,8 @@
   - type: FirearmAttachmentHost # WW Change - attachment overlay placement
     muzzleVisualOffset: 0.90625, 0.90625
     bayonetVisualOffset: 0.875, 0.71875
+  - type: ContainerContainer # WW Change - includes the muzzle slot FirearmAttachmentHost adds on init
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+      weapon_muzzle: !type:ContainerSlot

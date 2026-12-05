@@ -15,21 +15,12 @@
       sprite: MojaveSun/Objects/Misc/handcuffs.rsi
       state: icon
 
+# WW (2026-12-04): uses Wizden's handheld radio sprite for now (the MS13 handradio sprite was removed from it;
+# the faction walkie-talkies still use it).
 - type: entity
   parent: RadioHandheld
   id: F14RadioHandheld
   name: handheld radio
-  components:
-  - type: Sprite
-    sprite: MojaveSun/Objects/Devices/handradio.rsi
-    layers:
-    - state: icon
-  - type: Item
-    sprite: MojaveSun/Objects/Devices/handradio.rsi
-    storedSprite:
-      sprite: MojaveSun/Objects/Devices/handradio.rsi
-      state: icon
-    heldPrefix: null
 
 - type: entity
   parent: Medkit

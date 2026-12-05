@@ -21,6 +21,7 @@
   - type: Access
   - type: IdCard
   - type: NanoChatCard # #Misfits Add - PipBoy Hub requires NanoChatCard for number assignment and messaging
+  - type: PipBoyNetwork # WW Change - declared here instead of added on spawn (keeps map saves clean)
   - type: StationRecordKeyStorage
   - type: Tag
     tags:

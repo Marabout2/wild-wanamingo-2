@@ -474,6 +474,8 @@
   components:
     - type: Transform
       anchored: true
+    - type: Physics # WW Change - spawn state: anchored, so static
+      bodyType: Static
     - type: AmbientSound
       range: 4
       volume: -8

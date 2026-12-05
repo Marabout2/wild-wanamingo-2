@@ -39,8 +39,15 @@ public sealed partial class StoreSystemStructuredLoader : EntitySystem
     public void EnsureLoaded(EntityUid uid, NcStoreComponent comp, string reason) =>
         EnsureLoadedInternal(uid, comp, reason, true);
 
-    private void OnStartup(EntityUid uid, NcStoreComponent comp, ComponentStartup args) =>
+    private void OnStartup(EntityUid uid, NcStoreComponent comp, ComponentStartup args)
+    {
+        // WW Change - an entity that hasn't been map-initialized yet (a fresh spawn, or a machine on a mapping map)
+        // loads at MapInit instead, so presets don't fill categories/currencies into map saves.
+        if (LifeStage(uid) < EntityLifeStage.MapInitialized)
+            return;
+
         EnsureLoadedInternal(uid, comp, "Startup", true);
+    }
 
     private void EnsureLoadedInternal(EntityUid uid, NcStoreComponent comp, string reason, bool allowContractsInit)
     {

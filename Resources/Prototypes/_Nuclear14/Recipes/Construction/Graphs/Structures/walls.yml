@@ -201,6 +201,16 @@
               amount: 5
               doAfter: 4
 
+        # WW Change - the tall rough scrap wall recipe had no edge from start
+        - to: RoughScrapWallTall
+          completed:
+            - !type:SnapToGrid
+              southRotation: true
+          steps:
+            - material: F14Scrap
+              amount: 5
+              doAfter: 4
+
     - node: SheetScrapWall
       entity: F14WallScrapSlanted
       edges:

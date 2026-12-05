@@ -83,6 +83,9 @@
           path: /Audio/Effects/Vehicle/vehiclestartup.ogg
           params:
             volume: -3
+  - type: ContainerContainer # WW Change - ItemSlots' key slot, declared so spawning adds nothing
+    containers:
+      key_slot: !type:ContainerSlot
 
 - type: entity
   parent: F14VehicleBikeGreen
@@ -213,6 +216,9 @@
           path: /Audio/Effects/Vehicle/vehiclestartup.ogg
           params:
             volume: -3
+  - type: ContainerContainer # WW Change - ItemSlots' key slot, declared so spawning adds nothing
+    containers:
+      key_slot: !type:ContainerSlot
 
 - type: entity
   parent: F14VehicleBuggyDune
@@ -313,3 +319,4 @@
   - type: ContainerContainer
     containers:
       crate_storage: !type:Container
+      key_slot: !type:ContainerSlot # WW Change - ItemSlots' key slot, declared so spawning adds nothing

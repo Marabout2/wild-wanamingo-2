@@ -7952,3 +7952,7 @@ F14SpawnPointTribalElder: F14SpawnPointWillowersChieftain
 F14SpawnPointTribal: F14SpawnPointWillowersTribal
 F14SpawnPointTribalFarmer: F14SpawnPointWillowersFarmer
 F14SpawnPointTribalHealer: F14SpawnPointWillowersShaman
+
+# WW Change (2026-12-04): F14 IDs for the MS13 metal and wood tables (Wizden Table/TableWood stay as parents).
+Table: F14TableMetal
+TableWood: F14TableWood

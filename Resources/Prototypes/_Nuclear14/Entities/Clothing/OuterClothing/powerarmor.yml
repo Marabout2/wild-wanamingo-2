@@ -58,6 +58,10 @@
       gloves: F14ClothingPAGauntlets
       shoes: F14ClothingPABoots
       back: F14ClothingPowerSystemsBack
+  - type: ContainerContainer # WW Change - MultiToggleableClothing's piece container, declared so spawning adds nothing
+    containers:
+      toggleable-clothing: !type:Container
+        ents: []
   - type: TemperatureProtection
     coefficient: 0.25
   - type: FireProtection

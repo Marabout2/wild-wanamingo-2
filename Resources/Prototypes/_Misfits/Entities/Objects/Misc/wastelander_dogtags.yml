@@ -17,6 +17,7 @@
     nameLocId: n14-id-dogtag-name # #Misfits Add - display "dogtags" instead of default "ID card"
     fullNameLocId: n14-id-dogtag-full-name
   - type: NanoChatCard
+  - type: PipBoyNetwork # WW Change - declared here instead of added on spawn (keeps map saves clean)
   - type: StationRecordKeyStorage
   - type: PresetIdCard
     job: F14Wastelander

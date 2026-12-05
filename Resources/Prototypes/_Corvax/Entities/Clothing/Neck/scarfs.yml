@@ -14,3 +14,6 @@
     requiredSlot:
     - neck
     slot: mask
+  - type: ContainerContainer # WW Change - ToggleableClothing's container, declared so spawning adds nothing
+    containers:
+      toggleable-clothing: !type:ContainerSlot

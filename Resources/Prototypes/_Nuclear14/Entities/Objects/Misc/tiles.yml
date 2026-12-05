@@ -457,6 +457,9 @@
       - F14FloorMS13MetalTile
   - type: Stack
     stackType: F14FloorTileMetalMS13
+  - type: Construction # WW Change - built from iron through the F14TileMetalMS13 graph
+    graph: F14TileMetalMS13
+    node: metaltile
 
 - type: entity
   name: metal grate floor

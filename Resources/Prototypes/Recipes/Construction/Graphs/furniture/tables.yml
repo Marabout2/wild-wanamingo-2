@@ -131,7 +131,7 @@
 
 
     - node: Table
-      entity: Table
+      entity: F14TableMetal # WW Change - F14 ID for the MS13 metal table
       edges:
         - to: TableFrame
           completed:
@@ -217,7 +217,7 @@
               doAfter: 1
 
     - node: TableWood
-      entity: TableWood
+      entity: F14TableWood # WW Change - F14 ID for the MS13 wood table
       edges:
         - to: TableFrame
           completed:

@@ -6,17 +6,18 @@ using Robust.Shared.GameObjects;
 namespace Content.IntegrationTests.Tests._WW;
 
 /// <summary>
-/// 2026-12-04: MS13 connecting wooden tables. TableWood, the settler table (MS13 crude plank table) and the bar counter
+/// 2026-12-04: MS13 connecting wooden tables. F14TableWood (Wizden TableWood's MS13 child), the settler table (MS13 crude plank table) and the bar counter
 /// (MS13 bar table) use WildWanamingo/Structures/Furniture/table_wood*.rsi and join with their own kind.
 /// A table with a neighbour to the east: its SE corner shows state_4 (bit 4 = east), its NE corner state_1 (bit 1 =
 /// east), and the far corners stay state_0.
 /// </summary>
 public sealed class WoodTablesTest : InteractionTest
 {
-    [TestCase("TableWood", "TableWood", true)]
+    [TestCase("F14TableWood", "F14TableWood", true)]
     [TestCase("F14TableWoodSettler", "F14TableWoodSettler", true)]
     [TestCase("F14TableCounterBar", "F14TableCounterBar", true)]
-    [TestCase("F14TableCounterBar", "TableWood", false)]
+    [TestCase("F14TableCounterBar", "F14TableWood", false)]
+    [TestCase("F14TableMetal", "F14TableMetal", true)]
     public async Task TablesJoin(string west, string east, bool joins)
     {
         var grid = MapData.Grid.Owner;

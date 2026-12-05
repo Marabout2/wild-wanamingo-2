@@ -485,6 +485,11 @@
     receiveFrequencyId: BasicDevice
   - type: WirelessNetwork
     range: 200
+  - type: DeviceLinkSink # WW Change - the ports DoorSignalControl adds on init, declared so spawning adds nothing
+    ports:
+      - Open
+      - Close
+      - Toggle
   # - type: DeviceLinkSink
     # ports:
       # - Open

@@ -3,6 +3,21 @@
 # Reports/porter/sprite_team/make_ms13_tables_sandbags.py (corner smoothing, like Wizden's tables).
 # The plain MS13 metal table replaces the look of Wizden's Table (Entities/Structures/Furniture/Tables/tables.yml).
 
+# WW (2026-12-04): F14 IDs for the MS13 metal and wood tables. Wizden's Table / TableWood keep the MS13 look
+# and stay as parents, but building them (Wizden's Table graph), the construction menu and old saves
+# (migration.yml) now give these F14 tables.
+- type: entity
+  parent: Table
+  id: F14TableMetal
+  name: metal table
+  description: A square piece of metal standing on four metal legs.
+
+- type: entity
+  parent: TableWood
+  id: F14TableWood
+  name: wood table
+  description: Do not apply fire to this. Rumour says it burns easily.
+
 # Rounded-edge variant. Joins only with itself; the edges don't line up with the square table.
 - type: entity
   parent: Table
