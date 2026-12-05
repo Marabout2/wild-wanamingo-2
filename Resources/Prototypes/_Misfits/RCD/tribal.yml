@@ -195,7 +195,7 @@
 - type: rcd
   id: F14RCDTribalSettlerTable
   category: TribalFurnishings
-  sprite: { sprite: Nuclear14/Structures/Furniture/Tables/table_settler.rsi, state: full }
+  sprite: { sprite: WildWanamingo/Structures/Furniture/table_wood_crude.rsi, state: full } # WW Change - MS13 crude wood table
   mode: ConstructObject
   prototype: F14TableWoodSettler
   cost: 3

@@ -157,6 +157,7 @@
   description: A secure cabinet for storing guns.
   components:
   - type: Sprite
+    drawdepth: Mobs # WW Change - same depth as the tall walls, so it sorts in front of the wall behind it
     sprite: Nuclear14/Structures/Storage/Closets/guncabinet.rsi
 
 - type: entity
@@ -250,6 +251,7 @@
   description: An old pre-war wooden cabinet.
   components:
   - type: Sprite
+    drawdepth: Mobs # WW Change - same depth as the tall walls, so it sorts in front of the wall behind it
     sprite: Nuclear14/Structures/Storage/Closets/cabinet.rsi
   - type: Damageable
     damageModifierSet: Wood

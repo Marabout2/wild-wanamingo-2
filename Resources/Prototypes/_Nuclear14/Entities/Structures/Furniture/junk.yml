@@ -113,6 +113,7 @@
   description: Once held clothes. Now it's junk.
   components:
   - type: Sprite
+    drawdepth: Mobs # WW Change - same depth as the tall walls, so it sorts in front of the wall behind it
     state: junk_cabinet
 
 - type: entity

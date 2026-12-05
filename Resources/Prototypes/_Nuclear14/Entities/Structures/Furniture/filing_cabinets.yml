@@ -13,6 +13,7 @@
     - 0,0,3,8
     maxItemSize: Huge
   - type: Sprite
+    drawdepth: Mobs # WW Change - same depth as the tall walls, so it sorts in front of the wall behind it
     netsync: false
     sprite: Structures/Storage/cabinets.rsi
     state: filingcabinet

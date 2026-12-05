@@ -447,9 +447,9 @@
   description: Do not apply fire to this. Rumour says it burns easily.
   components:
   - type: Sprite
-    sprite: Structures/Furniture/Tables/wood.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood.rsi # WW Change - MS13 wood table (Wizden's wood.rsi removed)
   - type: Icon
-    sprite: Structures/Furniture/Tables/wood.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood.rsi # WW Change
   - type: Damageable
     damageModifierSet: WoodMod
   - type: Destructible

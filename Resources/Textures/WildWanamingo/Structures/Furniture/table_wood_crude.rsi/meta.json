@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "license": "CC-BY-SA-3.0",
-  "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/a138859aec54b20dac65eb76e94e9db1b2202f55 and modified by Swept",
+  "license": "CC-BY-NC-SA-3.0",
+  "copyright": "Taken from MS13 (https://github.com/Mojave-Sun/mojave-sun-13) mojave/icons/structure/smooth_structures/tables/table_wood_built.dmi, converted to corner smoothing for Wild Wanamingo (Reports/porter/sprite_team/make_ms13_wood_tables.py)",
   "size": {
     "x": 32,
     "y": 32

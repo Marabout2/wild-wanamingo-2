@@ -549,10 +549,18 @@
   name: wooden table
   description: A wooden table used by settlers.
   components:
+  # WW Change start - MS13's crude plank table ("table_wood_built"); joins only with itself
   - type: Sprite
-    sprite: Nuclear14/Structures/Furniture/Tables/table_settler.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood_crude.rsi
   - type: Icon
-    sprite: Nuclear14/Structures/Furniture/Tables/table_settler.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood_crude.rsi
+  - type: IconSmooth
+    key: wwtablewoodcrude
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ wwtablewoodcrude ]
+      base: state_
+  # WW Change end
   - type: Construction
     graph: F14TableRecipes
     node: start
@@ -574,10 +582,18 @@
   name: bar counter
   description: An alcohol stained bartop.
   components:
+  # WW Change start - MS13's bar table ("table_wood_bar"); joins only with itself
   - type: Sprite
-    sprite: Nuclear14/Structures/Furniture/Tables/barcounter.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood_bar.rsi
   - type: Icon
-    sprite: Nuclear14/Structures/Furniture/Tables/barcounter.rsi
+    sprite: WildWanamingo/Structures/Furniture/table_wood_bar.rsi
+  - type: IconSmooth
+    key: wwtablewoodbar
+    states:
+    - !type:CornerSpriteSmoothing
+      mask: [ wwtablewoodbar ]
+      base: state_
+  # WW Change end
   - type: Construction
     graph: F14TableCounterBarRecipes
     node: start
