@@ -27,6 +27,8 @@
         - MachineMask
         layer:
         - TableLayer
+        - BulletImpassable # WW Change - cover: catches bullets (F14Cover lets shooters right behind it fire out)
+  - type: F14Cover # WW Change
   - type: Destructible # Corvax-Change
     thresholds:
     - trigger:

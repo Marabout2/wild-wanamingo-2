@@ -34,7 +34,9 @@ public sealed class CoverAndBarbedWireTest : GameTest
         var map = await Pair.CreateTestMap();
         await Pair.Server.WaitAssertion(() =>
         {
-            foreach (var id in new[] { Sandbags, MetalBarricade })
+            // 2026-12-05: concrete barricades and barriers are cover too
+            foreach (var id in new EntProtoId[] { Sandbags, MetalBarricade, "F14BarricadeConcreteBarrier",
+                         "F14DecorConcreteBarrier", "F14DecorConcreteBarrierDamaged", "F14DecorConcreteBarrierStriped" })
             {
                 var ent = entMan.SpawnEntity(id, map.GridCoords);
                 Assert.That(entMan.HasComponent<F14CoverComponent>(ent), $"{id} should be cover");

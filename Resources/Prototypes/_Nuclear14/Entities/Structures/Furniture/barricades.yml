@@ -316,6 +316,8 @@
         - MachineMask
         layer:
         - TableLayer
+        - BulletImpassable # WW Change - cover: catches bullets (F14Cover lets shooters right behind it fire out)
+  - type: F14Cover # WW Change
 
 - type: entity
   parent: F14DecorConcreteBarrier
@@ -351,12 +353,28 @@
           concrete_barrier_alt: ""
           concrete_barrier_alt_1: ""
 
+# WW Change - parented to the barricade base (was the concrete barrier) so the wooden road barrier isn't cover.
 - type: entity
-  parent: F14DecorConcreteBarrier
+  parent: F14BarricadeBase
   id: F14DecorRoadBarrier
   name: road barrier
   description: An old wooden barrier for stopping traffic.
   components:
   - type: Sprite
+    sprite: Nuclear14/Structures/Decoration/barriers.rsi
     state: road_barrier
+  - type: Construction
+    graph: F14BarricadeConcrete
+    node: Concrete
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.49,-0.10,0.49,-0"
+        density: 1000
+        mask:
+        - MachineMask
+        layer:
+        - TableLayer
   - type: Climbable

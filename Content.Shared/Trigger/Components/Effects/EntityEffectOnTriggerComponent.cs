@@ -13,7 +13,9 @@ public sealed partial class EntityEffectOnTriggerComponent : BaseXOnTriggerCompo
     /// <summary>
     /// The effects to apply.
     /// </summary>
-    [DataField, AutoNetworkedField]
+    // WW Change - not networked: EntityEffect isn't net-serializable, so sending it broke game state for every
+    // client near barbed wire. Clients get the effects from the prototype, like EntityEffectMeleeComponent.
+    [DataField]
     public EntityEffect[] Effects;
 
     /// <summary>
