@@ -134,6 +134,7 @@
     capacity: 10
   - type: SpawnOnTrigger
     proto: F14GrenadeTinExplosion
+  - type: DeleteOnTrigger # WW Change - GrenadeBase doesn't remove the casing, so it lay there after going off
   - type: TriggerOnUse
     keyOut: prime
   - type: TimerTrigger
@@ -280,6 +281,7 @@
     fillPrototype: F14BulletPlasma
     capacity: 16
   - type: PacifismDangerousAttack
+  - type: DeleteOnTrigger # WW Change - GrenadeBase doesn't remove the casing, so it lay there after going off
   - type: TriggerOnUse
     keyOut: prime
   - type: TimerTrigger
@@ -314,6 +316,7 @@
     fillPrototype: F14BoilingWaterShot
     capacity: 20
   - type: PacifismDangerousAttack
+  - type: DeleteOnTrigger # WW Change - GrenadeBase doesn't remove the casing, so it lay there after going off
   - type: TriggerOnUse
     keyOut: prime
   - type: TimerTrigger

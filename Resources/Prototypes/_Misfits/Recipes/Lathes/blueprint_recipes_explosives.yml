@@ -42,7 +42,7 @@
 
 - type: latheRecipe
   id: F14BPLegionGrenadeFragOffensive
-  result: GrenadeShrapnel
+  result: F14GrenadeFragOffensive # WW Change - ported Misfits offensive grenade
   categories:
   - F14BlueprintLegionAmmoT3
   completetime: 10
@@ -69,7 +69,7 @@
 
 - type: latheRecipe
   id: F14BPBoSGrenadeFragOffensive
-  result: GrenadeShrapnel
+  result: F14GrenadeFragOffensive # WW Change - ported Misfits offensive grenade
   categories:
   - F14BlueprintBoSAmmoT3
   completetime: 10
@@ -96,7 +96,7 @@
 
 - type: latheRecipe
   id: F14BPEnclaveGrenadeFragOffensive
-  result: GrenadeShrapnel
+  result: F14GrenadeFragOffensive # WW Change - ported Misfits offensive grenade
   categories:
   - F14BlueprintEnclaveAmmo
   completetime: 10

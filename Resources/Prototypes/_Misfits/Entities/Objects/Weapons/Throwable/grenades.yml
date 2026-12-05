@@ -95,6 +95,47 @@
     maxTileBreak: 0
     tileBreakScale: 0
 
+# WW Change: Misfits' offensive frag grenade (their edit of Wizden's GrenadeShrapnel): a bigger blast and a
+# small spray of fragments, for throwing while advancing. The Legion/BoS/Enclave offensive grenade blueprints made
+# Wizden's GrenadeShrapnel before this was ported.
+- type: entity
+  parent: GrenadeBase
+  id: F14GrenadeFragOffensive
+  name: offensive frag grenade
+  description: A blast-focused hand grenade with a limited spray of lethal fragmentation.
+  components:
+  - type: Sprite
+    sprite: Objects/Weapons/Grenades/shrapnelgrenade.rsi
+    layers:
+    - state: icon
+      map: ["enum.TriggerVisualLayers.Base"]
+  - type: ProjectileGrenade
+    triggerKey: trigger
+    fillPrototype: PelletClusterLethal
+    capacity: 20
+  - type: SpawnOnTrigger # the blast goes off after the fragments are out
+    proto: F14GrenadeFragExplosion
+  - type: DeleteOnTrigger
+  - type: PacifismDangerousAttack
+  - type: TriggerOnUse
+    keyOut: prime
+  - type: TimerTrigger
+    keysIn: [ prime ]
+    keyOut: trigger
+    delay: 3.5
+    beepSound:
+      path: "/Audio/Effects/beep1.ogg"
+      params:
+        volume: 5
+    initialBeepDelay: 0
+    beepInterval: 2
+  - type: EmitSoundOnTrigger
+    sound:
+      path: "/Audio/Weapons/Guns/Gunshots/batrifle.ogg"
+  - type: ContainerContainer
+    containers:
+      cluster-payload: !type:Container
+
 - type: entity
   parent: GrenadeBase
   id: F14GrenadeFragDefensive
@@ -112,6 +153,7 @@
     capacity: 45
   - type: SpawnOnTrigger
     proto: F14GrenadeFragDefensiveExplosion
+  - type: DeleteOnTrigger # WW Change - GrenadeBase doesn't remove the casing, so it lay there after going off
   - type: PacifismDangerousAttack
   - type: TriggerOnUse
     keyOut: prime
